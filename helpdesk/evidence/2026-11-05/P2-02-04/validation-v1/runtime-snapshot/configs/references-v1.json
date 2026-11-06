@@ -1,0 +1,457 @@
+{
+  "references": [
+    {
+      "category": "NETWORK",
+      "description": "Cáp nối máy trạm đã cắm chặt nhưng đèn link trên cổng LAN vẫn tắt; các máy cạnh bên có mạng.",
+      "incident_group_id": "foundation-cable_link",
+      "reference_id": "REF-FND-001-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-001-1",
+      "title": "Đèn cổng mạng không sáng"
+    },
+    {
+      "category": "NETWORK",
+      "description": "Máy đặt IP tĩnh có subnet mask khác dải được cấp nên không tới được gateway nội bộ.",
+      "incident_group_id": "foundation-subnet_mask",
+      "reference_id": "REF-FND-002-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-002-1",
+      "title": "Sai subnet trên máy trạm"
+    },
+    {
+      "category": "NETWORK",
+      "description": "Laptop bắt được SSID khách nhưng trang captive portal cứ quay lại màn đăng nhập mạng.",
+      "incident_group_id": "foundation-wifi_portal",
+      "reference_id": "REF-FND-003-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-003-1",
+      "title": "Wi-Fi mắc ở trang xác thực"
+    },
+    {
+      "category": "NETWORK",
+      "description": "Phần mềm VPN từ chối thiết lập tunnel với thông báo client certificate expired.",
+      "incident_group_id": "foundation-vpn_cert",
+      "reference_id": "REF-FND-004-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-004-1",
+      "title": "VPN báo chứng thư hết hạn"
+    },
+    {
+      "category": "NETWORK",
+      "description": "Tra cứu tên intranet trả NXDOMAIN trên DNS nội bộ, trong khi truy cập bằng IP vẫn được.",
+      "incident_group_id": "foundation-dns_nxdomain",
+      "reference_id": "REF-FND-005-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-005-1",
+      "title": "Tên intranet trả NXDOMAIN"
+    },
+    {
+      "category": "NETWORK",
+      "description": "Máy chỉ có địa chỉ IPv6 link-local và thiếu default gateway v6 nên không đến mạng nội bộ IPv6.",
+      "incident_group_id": "foundation-ipv6_gateway",
+      "reference_id": "REF-FND-006-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-006-1",
+      "title": "Thiếu gateway IPv6"
+    },
+    {
+      "category": "NETWORK",
+      "description": "Máy mới vào phòng lab không nhận lease từ DHCP; màn kiểm tra ghi pool không còn địa chỉ.",
+      "incident_group_id": "foundation-dhcp_pool",
+      "reference_id": "REF-FND-007-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-007-1",
+      "title": "Không lấy được lease DHCP"
+    },
+    {
+      "category": "NETWORK",
+      "description": "Máy trạm đang dùng địa chỉ PAC proxy cũ, mọi website bị đưa tới proxy đã ngừng hoạt động.",
+      "incident_group_id": "foundation-proxy_pac",
+      "reference_id": "REF-FND-008-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-008-1",
+      "title": "Proxy tự động trỏ sai"
+    },
+    {
+      "category": "NETWORK",
+      "description": "Máy bàn báo network cable unplugged và cổng Ethernet không có đèn dù dây đã gắn đủ hai đầu.",
+      "incident_group_id": "foundation-cable_link",
+      "reference_id": "REF-FND-001-2",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-001-2",
+      "title": "Đèn cổng mạng không sáng"
+    },
+    {
+      "category": "NETWORK",
+      "description": "Gateway chỉ liên lạc được sau khi sửa subnet mask của máy IP tĩnh; nhờ kiểm tra cấu hình TCP/IP đang lệch.",
+      "incident_group_id": "foundation-subnet_mask",
+      "reference_id": "REF-FND-002-2",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-002-2",
+      "title": "Sai subnet trên máy trạm"
+    },
+    {
+      "category": "HARDWARE",
+      "description": "Màn hình ngoài không lên khi cắm USB-C, bộ đổi nguồn màn hình không có đèn báo.",
+      "incident_group_id": "foundation-monitor_usbc",
+      "reference_id": "REF-FND-017-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-017-1",
+      "title": "Màn hình USB-C không nhận nguồn"
+    },
+    {
+      "category": "HARDWARE",
+      "description": "Máy trạm tăng nhiệt nhanh, quan sát thấy cụm tản nhiệt CPU bị lỏng khỏi vị trí bắt vít.",
+      "incident_group_id": "foundation-thermal_heatsink",
+      "reference_id": "REF-FND-018-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-018-1",
+      "title": "Máy nóng do cụm tản nhiệt lỏng"
+    },
+    {
+      "category": "HARDWARE",
+      "description": "Công cụ phần cứng ghi SMART critical warning trên SSD và số lỗi media tăng.",
+      "incident_group_id": "foundation-ssd_smart",
+      "reference_id": "REF-FND-019-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-019-1",
+      "title": "SSD có cảnh báo SMART"
+    },
+    {
+      "category": "HARDWARE",
+      "description": "Một cổng USB của docking station bị gãy lẫy nhựa, thiết bị cắm vào không giữ chắc.",
+      "incident_group_id": "foundation-dock_usb",
+      "reference_id": "REF-FND-020-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-020-1",
+      "title": "Cổng USB trên dock bị gãy"
+    },
+    {
+      "category": "HARDWARE",
+      "description": "Máy chỉ kẹt giấy tại cụm duplex khi in hai mặt, in một mặt vẫn kéo giấy bình thường.",
+      "incident_group_id": "foundation-printer_duplex",
+      "reference_id": "REF-FND-021-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-021-1",
+      "title": "Bộ đảo mặt máy in mắc giấy"
+    },
+    {
+      "category": "HARDWARE",
+      "description": "Máy in tem bỏ qua khe giữa hai nhãn và in dồn lệch vị trí cảm biến giấy.",
+      "incident_group_id": "foundation-label_offset",
+      "reference_id": "REF-FND-022-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-022-1",
+      "title": "Máy in tem lệch cảm biến nhãn"
+    },
+    {
+      "category": "HARDWARE",
+      "description": "Laptop mất điện khi rút sạc và đầu nối pin bên trong có dấu hiệu tuột khỏi socket.",
+      "incident_group_id": "foundation-battery_connector",
+      "reference_id": "REF-FND-023-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-023-1",
+      "title": "Đầu nối pin laptop lỏng"
+    },
+    {
+      "category": "HARDWARE",
+      "description": "Quạt phát tiếng rít cơ khí và rung ở ổ trục ngay cả khi máy không tải.",
+      "incident_group_id": "foundation-fan_bearing",
+      "reference_id": "REF-FND-024-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-024-1",
+      "title": "Quạt laptop rung theo vòng quay"
+    },
+    {
+      "category": "HARDWARE",
+      "description": "Bộ nguồn của màn hình USB-C không sáng đèn và màn không bật dù đã thử ổ điện khác.",
+      "incident_group_id": "foundation-monitor_usbc",
+      "reference_id": "REF-FND-017-2",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-017-2",
+      "title": "Màn hình USB-C không nhận nguồn"
+    },
+    {
+      "category": "HARDWARE",
+      "description": "CPU nóng lên ngay sau khi bật máy và khối tản nhiệt có dấu hiệu chưa tiếp xúc chắc với bề mặt.",
+      "incident_group_id": "foundation-thermal_heatsink",
+      "reference_id": "REF-FND-018-2",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-018-2",
+      "title": "Máy nóng do cụm tản nhiệt lỏng"
+    },
+    {
+      "category": "SOFTWARE",
+      "description": "Excel chỉ thoát khi nạp add-in thống kê; mở chế độ không add-in thì hoạt động.",
+      "incident_group_id": "foundation-excel_addin",
+      "reference_id": "REF-FND-033-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-033-1",
+      "title": "Excel lỗi sau khi bật add-in"
+    },
+    {
+      "category": "SOFTWARE",
+      "description": "Sau thay đổi BIOS, Windows dừng ở màn BitLocker recovery; khóa hợp lệ đã được bộ phận IT cung cấp.",
+      "incident_group_id": "foundation-bitlocker_prompt",
+      "reference_id": "REF-FND-034-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-034-1",
+      "title": "Windows hỏi khóa khôi phục BitLocker"
+    },
+    {
+      "category": "SOFTWARE",
+      "description": "Trình duyệt mở được với profile mới nhưng hồ sơ cũ báo profile corrupted rồi đóng.",
+      "incident_group_id": "foundation-browser_profile",
+      "reference_id": "REF-FND-035-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-035-1",
+      "title": "Hồ sơ trình duyệt bị lỗi"
+    },
+    {
+      "category": "SOFTWARE",
+      "description": "Office báo unlicensed product dù mã cấp phép còn hiệu lực và đã được xác nhận quyền sử dụng.",
+      "incident_group_id": "foundation-office_activation",
+      "reference_id": "REF-FND-036-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-036-1",
+      "title": "Office mất kích hoạt bản quyền hợp lệ"
+    },
+    {
+      "category": "SOFTWARE",
+      "description": "Phần mềm nghiệp vụ chỉ hiển thị chữ Việt thành ký tự lỗi sau khi đổi thiết lập mã hóa cục bộ.",
+      "incident_group_id": "foundation-app_encoding",
+      "reference_id": "REF-FND-037-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-037-1",
+      "title": "Ứng dụng hiển thị sai Unicode"
+    },
+    {
+      "category": "SOFTWARE",
+      "description": "Windows Print Spooler tự dừng ngay khi khởi động dịch vụ; máy in vật lý vẫn tự in trang kiểm tra được.",
+      "incident_group_id": "foundation-print_spooler",
+      "reference_id": "REF-FND-038-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-038-1",
+      "title": "Dịch vụ spooler dừng trên Windows"
+    },
+    {
+      "category": "SOFTWARE",
+      "description": "Sau cập nhật driver, Windows ghi lỗi thiết bị âm thanh; nhờ hỗ trợ quay về driver đã được IT cho phép.",
+      "incident_group_id": "foundation-driver_rollback",
+      "reference_id": "REF-FND-039-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-039-1",
+      "title": "Driver âm thanh mới không tương thích"
+    },
+    {
+      "category": "SOFTWARE",
+      "description": "Tệp Excel nội bộ có macro đã được phê duyệt nhưng ứng dụng không nhận trusted location đã cấu hình.",
+      "incident_group_id": "foundation-macro_policy",
+      "reference_id": "REF-FND-040-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-040-1",
+      "title": "Macro đã duyệt vẫn bị khóa"
+    },
+    {
+      "category": "SOFTWARE",
+      "description": "Tiện ích bổ sung thống kê làm Excel đóng lúc khởi chạy, bản safe mode không bị lỗi.",
+      "incident_group_id": "foundation-excel_addin",
+      "reference_id": "REF-FND-033-2",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-033-2",
+      "title": "Excel lỗi sau khi bật add-in"
+    },
+    {
+      "category": "SOFTWARE",
+      "description": "Máy cần hỗ trợ nhập khóa khôi phục BitLocker đã xác minh sau lần cập nhật firmware.",
+      "incident_group_id": "foundation-bitlocker_prompt",
+      "reference_id": "REF-FND-034-2",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-034-2",
+      "title": "Windows hỏi khóa khôi phục BitLocker"
+    },
+    {
+      "category": "ACCOUNT_ACCESS",
+      "description": "Ứng dụng xác thực trên điện thoại chậm vài phút nên mã MFA bị cổng đăng nhập từ chối.",
+      "incident_group_id": "foundation-mfa_clock",
+      "reference_id": "REF-FND-049-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-049-1",
+      "title": "Mã MFA lệch thời gian"
+    },
+    {
+      "category": "ACCOUNT_ACCESS",
+      "description": "Cổng đăng nhập SSO chuyển qua lại giữa hai địa chỉ và không cấp phiên dù tài khoản vẫn active.",
+      "incident_group_id": "foundation-sso_redirect",
+      "reference_id": "REF-FND-050-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-050-1",
+      "title": "Phiên SSO lặp chuyển hướng"
+    },
+    {
+      "category": "ACCOUNT_ACCESS",
+      "description": "Directory ghi account expiration đã qua trong khi người dùng vẫn đang được phép làm việc.",
+      "incident_group_id": "foundation-account_expiry",
+      "reference_id": "REF-FND-051-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-051-1",
+      "title": "Tài khoản bị hết ngày hiệu lực"
+    },
+    {
+      "category": "ACCOUNT_ACCESS",
+      "description": "Yêu cầu đã được chủ dữ liệu duyệt nhưng nhóm ReadOnly mới gán chưa cho phép mở thư mục dự án.",
+      "incident_group_id": "foundation-group_readonly",
+      "reference_id": "REF-FND-052-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-052-1",
+      "title": "Nhóm quyền chỉ đọc chưa áp dụng"
+    },
+    {
+      "category": "ACCOUNT_ACCESS",
+      "description": "Thư mục con bị tắt inheritance nên người đã có quyền ở thư mục cha không đọc được; quyền đọc đã được xác nhận.",
+      "incident_group_id": "foundation-acl_inheritance",
+      "reference_id": "REF-FND-053-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-053-1",
+      "title": "Thư mục con mất kế thừa ACL"
+    },
+    {
+      "category": "ACCOUNT_ACCESS",
+      "description": "Thẻ thông minh được đầu đọc nhận nhưng hệ thống xác thực báo certificate mapping không khớp tài khoản.",
+      "incident_group_id": "foundation-smartcard_login",
+      "reference_id": "REF-FND-054-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-054-1",
+      "title": "Đăng nhập thẻ thông minh bị từ chối"
+    },
+    {
+      "category": "ACCOUNT_ACCESS",
+      "description": "Người dùng đã xác minh danh tính cần thu hồi passkey của điện thoại thất lạc và đăng ký khóa thay thế.",
+      "incident_group_id": "foundation-passkey_recovery",
+      "reference_id": "REF-FND-055-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-055-1",
+      "title": "Cần phục hồi passkey sau mất thiết bị"
+    },
+    {
+      "category": "ACCOUNT_ACCESS",
+      "description": "Phiếu phê duyệt vai trò nhập liệu ERP đã có nhưng user vẫn chỉ thấy quyền xem.",
+      "incident_group_id": "foundation-erp_role",
+      "reference_id": "REF-FND-056-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-056-1",
+      "title": "Vai trò ERP đã duyệt chưa được gán"
+    },
+    {
+      "category": "ACCOUNT_ACCESS",
+      "description": "Đồng hồ điện thoại lệch làm mã một lần không khớp thời gian của hệ thống xác thực.",
+      "incident_group_id": "foundation-mfa_clock",
+      "reference_id": "REF-FND-049-2",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-049-2",
+      "title": "Mã MFA lệch thời gian"
+    },
+    {
+      "category": "ACCOUNT_ACCESS",
+      "description": "Sau xác thực, trang SSO quay về màn login theo vòng redirect thay vì tạo session người dùng.",
+      "incident_group_id": "foundation-sso_redirect",
+      "reference_id": "REF-FND-050-2",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-050-2",
+      "title": "Phiên SSO lặp chuyển hướng"
+    },
+    {
+      "category": "EMAIL_COLLAB",
+      "description": "Thư đến bị rule phía mailbox đưa vào thư mục lưu trữ thay vì Inbox; nhờ kiểm tra rule đang bật.",
+      "incident_group_id": "foundation-mail_rule",
+      "reference_id": "REF-FND-065-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-065-1",
+      "title": "Quy tắc thư chuyển nhầm thư mục"
+    },
+    {
+      "category": "EMAIL_COLLAB",
+      "description": "Quyền hộp thư chung đã xác nhận nhưng Outlook không tải thư mục của mailbox được thêm.",
+      "incident_group_id": "foundation-shared_mailbox",
+      "reference_id": "REF-FND-066-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-066-1",
+      "title": "Outlook không đồng bộ hộp thư chung"
+    },
+    {
+      "category": "EMAIL_COLLAB",
+      "description": "Email từ tên miền công ty bị phía nhận trả lại với thông báo DMARC alignment failed.",
+      "incident_group_id": "foundation-dmarc_bounce",
+      "reference_id": "REF-FND-067-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-067-1",
+      "title": "Thư gửi bị trả lỗi DMARC"
+    },
+    {
+      "category": "EMAIL_COLLAB",
+      "description": "File PST lưu trữ còn trên máy nhưng Outlook báo cannot open data file khi thêm vào profile.",
+      "incident_group_id": "foundation-pst_archive",
+      "reference_id": "REF-FND-068-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-068-1",
+      "title": "Outlook không gắn được file lưu trữ"
+    },
+    {
+      "category": "EMAIL_COLLAB",
+      "description": "Teams luôn chọn thiết bị âm thanh ảo dù người dùng đã đặt tai nghe thật trong mục thiết bị cuộc họp.",
+      "incident_group_id": "foundation-teams_device",
+      "reference_id": "REF-FND-069-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-069-1",
+      "title": "Teams chọn sai thiết bị họp"
+    },
+    {
+      "category": "EMAIL_COLLAB",
+      "description": "Lời mời họp trong lịch cộng tác hiện lệch giờ vì timezone riêng của mailbox không khớp tổ chức.",
+      "incident_group_id": "foundation-calendar_zone",
+      "reference_id": "REF-FND-070-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-070-1",
+      "title": "Lịch cộng tác dùng timezone khác"
+    },
+    {
+      "category": "EMAIL_COLLAB",
+      "description": "Email gửi danh sách nội bộ nằm ở hàng chờ điều phối thư của nhóm, không có thông báo tới người duyệt.",
+      "incident_group_id": "foundation-list_moderation",
+      "reference_id": "REF-FND-071-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-071-1",
+      "title": "Thư tới nhóm chờ moderation"
+    },
+    {
+      "category": "EMAIL_COLLAB",
+      "description": "Các thư mục hộp thư tồn tại trên web nhưng client IMAP chưa đăng ký subscription nên không hiện.",
+      "incident_group_id": "foundation-imap_subscription",
+      "reference_id": "REF-FND-072-1",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-072-1",
+      "title": "Ứng dụng thư IMAP thiếu thư mục"
+    },
+    {
+      "category": "EMAIL_COLLAB",
+      "description": "Hộp thư vẫn nhận mail nhưng một quy tắc chuyển toàn bộ thư mới sang thư mục khác ngoài Inbox.",
+      "incident_group_id": "foundation-mail_rule",
+      "reference_id": "REF-FND-065-2",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-065-2",
+      "title": "Quy tắc thư chuyển nhầm thư mục"
+    },
+    {
+      "category": "EMAIL_COLLAB",
+      "description": "Mailbox dùng chung mở được trên web, riêng Outlook không đồng bộ các thư mục đã được cấp quyền.",
+      "incident_group_id": "foundation-shared_mailbox",
+      "reference_id": "REF-FND-066-2",
+      "source_split": "dev",
+      "ticket_sample_id": "FND-066-2",
+      "title": "Outlook không đồng bộ hộp thư chung"
+    }
+  ],
+  "selection": "dev only; authored categories; no model-based selection",
+  "taxonomy_version": "taxonomy-v1",
+  "version": "references-v1"
+}

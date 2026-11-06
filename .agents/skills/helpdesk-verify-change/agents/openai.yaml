@@ -1,0 +1,4 @@
+interface:
+  display_name: "Helpdesk: kiểm chứng thay đổi"
+  short_description: "Verify changes without altering locked project artifacts"
+  default_prompt: "Dùng $helpdesk-verify-change để chọn và chạy kiểm chứng phù hợp cho thay đổi đã được phép, rồi báo kết quả thực tế."

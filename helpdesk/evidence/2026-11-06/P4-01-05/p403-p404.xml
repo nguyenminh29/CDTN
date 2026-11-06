@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="6" time="5.912" timestamp="2026-11-06T09:39:27.868274+07:00" hostname="minh"><testcase classname="tests.test_p4_mysql" name="test_p403_atomic_command_rollback_and_replay" time="1.997" /><testcase classname="tests.test_p4_mysql" name="test_p403_concurrent_same_key_and_current_authorization" time="0.224" /><testcase classname="tests.test_p4_mysql" name="test_p403_dispatch_lock_serializes_distinct_tickets" time="0.169" /><testcase classname="tests.test_p4_mysql" name="test_p404_workload_reservations_and_shift" time="0.083" /><testcase classname="tests.test_p4_mysql" name="test_p404_resource_apis_skills_auth_and_stale" time="0.762" /><testcase classname="tests.test_p4_mysql" name="test_p404_policy_immutable_activation_and_permissions" time="0.649"><failure message="AssertionError: assert 404 == 405&#10; +  where 404 = &lt;Response [404 Not Found]&gt;.status_code&#10;[+3 more lines; full report in element text]">client = &lt;starlette.testclient.TestClient object at 0x0000021BD6F466F0&gt;
+mysql = Engine(mysql+pymysql://root:***@127.0.0.1:3307/helpdesk_p4_test_bddf3fb672ff?charset=utf8mb4)
+
+    def test_p404_policy_immutable_activation_and_permissions(client,mysql):
+        manager=headers(client,'manager@helpdesk.demo'); admin=headers(client,'admin@helpdesk.demo')
+        assert client.get('/api/v1/policies',headers=admin).status_code==403
+        config=json.loads((APP_ROOT/'configs/policy-v1.json').read_text()); config['version']='policy-acceptance-v2'
+        data={'config':config,'reason':'Create immutable candidate'}
+        assert client.post('/api/v1/policies',headers=keyed(admin),json=data).status_code==403
+        h=keyed(manager)
+        created=client.post('/api/v1/policies',headers=h,json=data)
+        assert created.status_code==201,created.text
+        assert client.post('/api/v1/policies',headers=h,json=data).json()==created.json()
+        pid=created.json()['id']
+        activated=client.post(f'/api/v1/policies/{pid}/activate',headers=keyed(manager),json={'expected_version':1,'reason':'Activate verified config'})
+        assert activated.status_code==200,activated.text
+        assert client.post(f'/api/v1/policies/{pid}/activate',headers=keyed(manager),json={'expected_version':2,'reason':'Try reactivate'}).status_code==409
+&gt;       assert client.put(f'/api/v1/policies/{pid}',headers=keyed(manager),json=data).status_code==405
+E       AssertionError: assert 404 == 405
+E        +  where 404 = &lt;Response [404 Not Found]&gt;.status_code
+E        +    where &lt;Response [404 Not Found]&gt; = put('/api/v1/policies/2', headers={'Authorization': 'Bearer [REDACTED_TEST_TOKEN]', 'Idempotency-Key': 'cd48e388b49449bfa75cb8114496701b'}, json={'config': {'category_defaults': {'ACCOUNT_ACCESS': 'IDENTITY_LOGIN', 'EMAIL_COLLAB': 'EMAIL_SERVICE', 'HARDWARE': 'PC...ore': [0.45, 0.55, 0.65, 0.75]}, 'organization_timezone': 'Asia/Barnaul', ...}, 'reason': 'Create immutable candidate'})
+E        +      where put = &lt;starlette.testclient.TestClient object at 0x0000021BD6F466F0&gt;.put
+E        +      and   {'Authorization': 'Bearer [REDACTED_TEST_TOKEN]', 'Idempotency-Key': 'cd48e388b49449bfa75cb8114496701b'} = keyed({'Authorization': 'Bearer [REDACTED_TEST_TOKEN]'})
+
+tests\test_p4_mysql.py:270: AssertionError</failure></testcase></testsuite></testsuites>

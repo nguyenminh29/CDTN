@@ -1,0 +1,74 @@
+{
+  "evidence_id": "P4-REVIEW-20261106-01",
+  "timestamp_utc": "2026-11-06T03:05:26.352306+00:00",
+  "result": "PASS",
+  "decision": "P4-01 through P4-05 acceptance retained; ready to begin P5-01 through P5-05",
+  "tests": {
+    "total_passed": 217,
+    "p4_real_mysql_passed": 19,
+    "prior_regression_passed": 198,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 43.858
+  },
+  "attempts": [
+    {
+      "log": "pytest.log",
+      "result": "INTERRUPTED",
+      "reason": "Restricted execution stalled during HTTP test; stopped; no pass claimed."
+    },
+    {
+      "log": "pytest-native.log",
+      "junit": "pytest-native.xml",
+      "result": "PASS",
+      "execution": "Local API/MySQL access enabled"
+    }
+  ],
+  "runtime_audit": "runtime-audit.json",
+  "HTTP": "http-smoke.json",
+  "integrity_before_document_update": "integrity-before-doc-update.json",
+  "schema_revision": "p4_002",
+  "schema_table_count": 21,
+  "schema_model_drift": false,
+  "duplicate_active_owners": 0,
+  "main_database_row_counts_unchanged": true,
+  "temporary_test_schemas_remaining": 0,
+  "application_source_changed": false,
+  "configuration_changed": false,
+  "original_evidence_changed": false,
+  "documentation_changes": [
+    "research/10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md"
+  ],
+  "final_test_content_accessed": false,
+  "P5_started": false,
+  "worker_started": false,
+  "retained_core_done": 23,
+  "core_total": 51,
+  "gates": {
+    "G0": "RETAINED",
+    "G1": "RETAINED",
+    "G2": "RETAINED",
+    "G3": "NOT_ACCEPTED",
+    "G4": "NOT_ACCEPTED",
+    "G5": "NOT_ACCEPTED"
+  },
+  "limitations": [
+    "P5 worker, integrated NLP/dispatch and atomic proposal commit remain unimplemented.",
+    "NLP-QUAL-01 and ENGINE-QUAL-01 remain OPEN; final holdout remains locked.",
+    "P4 grouped tests do not replace P8 end-to-end concurrency/restart/lifecycle acceptance.",
+    "Legacy DB connection remains unavailable; only project MySQL schema verified.",
+    "One existing Starlette TestClient/httpx deprecation warning retained."
+  ],
+  "plan_sha256": "1c5645e87cc0dddddabb0c4884d0f963be36b94f5d92eec9f91583d912f6a174",
+  "artifacts_sha256": {
+    "http-api.log": "cae55c4f0038a1f259d6665a20c5575c97405717bdf95722686da45ba1de4438",
+    "http-smoke.json": "c6936d7ab03aea733129f1966cfba8e72f711f24317dffe8a02d9ede635ae37f",
+    "integrity-before-doc-update.json": "cd58b2faeded19799a813806f9f6dec6fdbdd97785ca216fa3b5d41fd33a16b7",
+    "openapi.json": "25376617d4f1feb66fbb8c0099ba19f794b180df4a8e2c70f51f8f5de9ca4920",
+    "pytest-native.log": "30a89a74207fe22d1a2c2755e0db99c5f47bd0640e482dbb40daa3305c81dca7",
+    "pytest-native.xml": "9a9de2c65e8533ba57ee67ebba8f3ec30da79afe324379069a6f9c655a3c8ac1",
+    "pytest.log": "64362b62012d2fc58952bb0d969484c62605783ac30b6bb53b8e84807e377860",
+    "runtime-audit.json": "1633ff6afbe099c64f497a59cd1a5bfdad6dad850640c08c2d95c928c1ae6de8"
+  }
+}

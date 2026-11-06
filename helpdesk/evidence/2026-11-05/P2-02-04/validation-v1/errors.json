@@ -1,0 +1,701 @@
+[
+  {
+    "sample_id": "FND-009-1",
+    "gold_category": "NETWORK",
+    "routed_category": "OTHER",
+    "top_category": "NETWORK",
+    "gold_skills": [
+      [
+        "LAN_TCPIP",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-009-2",
+    "gold_category": "NETWORK",
+    "routed_category": "OTHER",
+    "top_category": "NETWORK",
+    "gold_skills": [
+      [
+        "LAN_TCPIP",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-011-1",
+    "gold_category": "NETWORK",
+    "routed_category": "OTHER",
+    "top_category": "NETWORK",
+    "gold_skills": [
+      [
+        "DNS_CONNECTIVITY",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-011-2",
+    "gold_category": "NETWORK",
+    "routed_category": "OTHER",
+    "top_category": "NETWORK",
+    "gold_skills": [
+      [
+        "DNS_CONNECTIVITY",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-025-1",
+    "gold_category": "HARDWARE",
+    "routed_category": "OTHER",
+    "top_category": "HARDWARE",
+    "gold_skills": [
+      [
+        "PRINTER_SUPPORT",
+        2
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-025-2",
+    "gold_category": "HARDWARE",
+    "routed_category": "OTHER",
+    "top_category": "HARDWARE",
+    "gold_skills": [
+      [
+        "PRINTER_SUPPORT",
+        2
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-026-1",
+    "gold_category": "HARDWARE",
+    "routed_category": "OTHER",
+    "top_category": "HARDWARE",
+    "gold_skills": [
+      [
+        "PC_HARDWARE",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-026-2",
+    "gold_category": "HARDWARE",
+    "routed_category": "OTHER",
+    "top_category": "HARDWARE",
+    "gold_skills": [
+      [
+        "PC_HARDWARE",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-027-1",
+    "gold_category": "HARDWARE",
+    "routed_category": "OTHER",
+    "top_category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      [
+        "PC_HARDWARE",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-027-2",
+    "gold_category": "HARDWARE",
+    "routed_category": "OTHER",
+    "top_category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      [
+        "PC_HARDWARE",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-041-1",
+    "gold_category": "SOFTWARE",
+    "routed_category": "OTHER",
+    "top_category": "HARDWARE",
+    "gold_skills": [
+      [
+        "APP_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-041-2",
+    "gold_category": "SOFTWARE",
+    "routed_category": "OTHER",
+    "top_category": "HARDWARE",
+    "gold_skills": [
+      [
+        "APP_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-042-1",
+    "gold_category": "SOFTWARE",
+    "routed_category": "OTHER",
+    "top_category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      [
+        "OS_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-042-2",
+    "gold_category": "SOFTWARE",
+    "routed_category": "OTHER",
+    "top_category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      [
+        "OS_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-043-1",
+    "gold_category": "SOFTWARE",
+    "routed_category": "OTHER",
+    "top_category": "SOFTWARE",
+    "gold_skills": [
+      [
+        "APP_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-043-2",
+    "gold_category": "SOFTWARE",
+    "routed_category": "OTHER",
+    "top_category": "SOFTWARE",
+    "gold_skills": [
+      [
+        "APP_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-057-1",
+    "gold_category": "ACCOUNT_ACCESS",
+    "routed_category": "OTHER",
+    "top_category": "NETWORK",
+    "gold_skills": [
+      [
+        "IDENTITY_ACCESS",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-057-2",
+    "gold_category": "ACCOUNT_ACCESS",
+    "routed_category": "OTHER",
+    "top_category": "SOFTWARE",
+    "gold_skills": [
+      [
+        "IDENTITY_ACCESS",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-058-1",
+    "gold_category": "ACCOUNT_ACCESS",
+    "routed_category": "OTHER",
+    "top_category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      [
+        "IDENTITY_ACCESS",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-058-2",
+    "gold_category": "ACCOUNT_ACCESS",
+    "routed_category": "OTHER",
+    "top_category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      [
+        "IDENTITY_ACCESS",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-059-1",
+    "gold_category": "ACCOUNT_ACCESS",
+    "routed_category": "OTHER",
+    "top_category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      [
+        "PERMISSION_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-059-2",
+    "gold_category": "ACCOUNT_ACCESS",
+    "routed_category": "OTHER",
+    "top_category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      [
+        "PERMISSION_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-073-1",
+    "gold_category": "EMAIL_COLLAB",
+    "routed_category": "OTHER",
+    "top_category": "EMAIL_COLLAB",
+    "gold_skills": [
+      [
+        "COLLAB_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-073-2",
+    "gold_category": "EMAIL_COLLAB",
+    "routed_category": "OTHER",
+    "top_category": "EMAIL_COLLAB",
+    "gold_skills": [
+      [
+        "COLLAB_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-074-1",
+    "gold_category": "EMAIL_COLLAB",
+    "routed_category": "OTHER",
+    "top_category": "EMAIL_COLLAB",
+    "gold_skills": [
+      [
+        "COLLAB_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-074-2",
+    "gold_category": "EMAIL_COLLAB",
+    "routed_category": "OTHER",
+    "top_category": "EMAIL_COLLAB",
+    "gold_skills": [
+      [
+        "COLLAB_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-092-1",
+    "gold_category": null,
+    "routed_category": "OTHER",
+    "top_category": "SOFTWARE",
+    "gold_skills": [],
+    "predicted_skills": [],
+    "gold_review": [
+      "AMBIGUOUS"
+    ],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-092-2",
+    "gold_category": null,
+    "routed_category": "OTHER",
+    "top_category": "ACCOUNT_ACCESS",
+    "gold_skills": [],
+    "predicted_skills": [],
+    "gold_review": [
+      "AMBIGUOUS"
+    ],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-093-1",
+    "gold_category": null,
+    "routed_category": "OTHER",
+    "top_category": "HARDWARE",
+    "gold_skills": [],
+    "predicted_skills": [],
+    "gold_review": [
+      "POSSIBLE_MULTI_ISSUE"
+    ],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-093-2",
+    "gold_category": null,
+    "routed_category": "OTHER",
+    "top_category": "ACCOUNT_ACCESS",
+    "gold_skills": [],
+    "predicted_skills": [],
+    "gold_review": [
+      "POSSIBLE_MULTI_ISSUE"
+    ],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER",
+      "POSSIBLE_MULTI_ISSUE"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-094-1",
+    "gold_category": "EMAIL_COLLAB",
+    "routed_category": "OTHER",
+    "top_category": "EMAIL_COLLAB",
+    "gold_skills": [
+      [
+        "EMAIL_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [
+      "CRITICAL"
+    ],
+    "predicted_reasons": [
+      "CRITICAL",
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-094-2",
+    "gold_category": "EMAIL_COLLAB",
+    "routed_category": "OTHER",
+    "top_category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      [
+        "EMAIL_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [
+      "CRITICAL"
+    ],
+    "predicted_reasons": [
+      "CRITICAL",
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-095-1",
+    "gold_category": "SOFTWARE",
+    "routed_category": "OTHER",
+    "top_category": null,
+    "gold_skills": [
+      [
+        "APP_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [
+      "TEXT_TOO_LONG"
+    ],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER",
+      "TEXT_TOO_LONG"
+    ],
+    "auto_ready": false
+  },
+  {
+    "sample_id": "FND-095-2",
+    "gold_category": "SOFTWARE",
+    "routed_category": "OTHER",
+    "top_category": null,
+    "gold_skills": [
+      [
+        "APP_SUPPORT",
+        3
+      ]
+    ],
+    "predicted_skills": [],
+    "gold_review": [
+      "TEXT_TOO_LONG"
+    ],
+    "predicted_reasons": [
+      "INCOMPLETE_INFO",
+      "LOW_MARGIN",
+      "LOW_SCORE",
+      "OTHER",
+      "TEXT_TOO_LONG"
+    ],
+    "auto_ready": false
+  }
+]

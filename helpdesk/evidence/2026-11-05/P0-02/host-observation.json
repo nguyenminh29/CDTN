@@ -1,0 +1,27 @@
+{
+  "observed_at_utc": "2026-11-05T07:30:33.1916766Z",
+  "existing_service": {
+    "name": "MySQL80",
+    "status": "Running"
+  },
+  "listeners": [
+    {
+      "LocalAddress": "::",
+      "LocalPort": 33060,
+      "OwningProcess": 7656
+    },
+    {
+      "LocalAddress": "::",
+      "LocalPort": 3306,
+      "OwningProcess": 7656
+    },
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 3307,
+      "OwningProcess": 16336
+    }
+  ],
+  "workspace_display": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823",
+  "business_source_found": [],
+  "note": "Only environment scripts/manifests/fixtures exist under helpdesk; no app entrypoint, migrations or worker yet."
+}

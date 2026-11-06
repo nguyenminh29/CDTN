@@ -1,0 +1,139 @@
+{
+  "evidence_id": "BACKEND-P4-20261106-v1",
+  "timestamp_utc": "2026-11-06T02:55:25.571069+00:00",
+  "result": "PASS",
+  "completed_tasks": [
+    "P4-01",
+    "P4-02",
+    "P4-03",
+    "P4-04",
+    "P4-05"
+  ],
+  "core_done": 23,
+  "core_total": 51,
+  "gates": {
+    "G0": "RETAINED",
+    "G1": "RETAINED",
+    "G2": "RETAINED",
+    "G3": "NOT_ACCEPTED",
+    "G4": "NOT_ACCEPTED",
+    "G5": "NOT_ACCEPTED"
+  },
+  "tests": {
+    "total_passed": 217,
+    "p4_real_mysql_passed": 19,
+    "prior_regression_passed": 198,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 32.133,
+    "mysql_clean_schema_install": true,
+    "mysql_schema_model_drift": false,
+    "concurrent_unique_key_and_dispatch_lock": true,
+    "fault_rollback_ticket_job_event_notification_response": true,
+    "test_schema_isolated_and_dropped": true
+  },
+  "real_http_smoke": {
+    "result": "PASS",
+    "transport": "HTTP loopback; temporary API process",
+    "ready": {
+      "status": "ok",
+      "scope": "api_database",
+      "components": {
+        "api": "up",
+        "database": "up",
+        "worker": "not_implemented",
+        "model": "not_implemented",
+        "policy": "up"
+      }
+    },
+    "accounts": [
+      {
+        "account": "requester",
+        "roles": [
+          "REQUESTER"
+        ],
+        "me_status": 200,
+        "workload_status": 403
+      },
+      {
+        "account": "requester2",
+        "roles": [
+          "REQUESTER",
+          "TECHNICIAN"
+        ],
+        "me_status": 200,
+        "workload_status": 200
+      },
+      {
+        "account": "tech2",
+        "roles": [
+          "TECHNICIAN"
+        ],
+        "me_status": 200,
+        "workload_status": 200
+      },
+      {
+        "account": "supervisor",
+        "roles": [
+          "SUPERVISOR"
+        ],
+        "me_status": 200,
+        "workload_status": 200
+      },
+      {
+        "account": "manager",
+        "roles": [
+          "IT_MANAGER"
+        ],
+        "me_status": 200,
+        "workload_status": 200
+      },
+      {
+        "account": "admin",
+        "roles": [
+          "SYSTEM_ADMINISTRATOR"
+        ],
+        "me_status": 200,
+        "workload_status": 403
+      }
+    ],
+    "route_count": 15,
+    "ticket_writes": false,
+    "worker_started": false,
+    "model_loaded": false
+  },
+  "db_final": "db-final.json",
+  "integrity": {
+    "prior_files_checked": 44,
+    "prior_changes": [
+      "backend/app/main.py",
+      "backend/app/core/config.py",
+      "backend/app/core/database.py"
+    ],
+    "engine_source_unchanged": true,
+    "locked_configuration_unchanged": true,
+    "holdout_files_hash_checked": 3,
+    "final_test_parsed_or_predicted": false,
+    "synced_sources_unchanged": true,
+    "source_cache_temp_evidence_on_D": true,
+    "local_links_checked": 176,
+    "P5_started": false,
+    "worker_started": false,
+    "assignment_auto_committed": false,
+    "NLP_or_solver_called_in_write_transaction": false
+  },
+  "artifact_manifest_sha256": "b590c562c1176f34d8cf9baf006d8e51d23b0367935dfefd38c6958ee5ed2244",
+  "redacted_temporary_test_tokens_in_failed_logs": [],
+  "known_limits": [
+    "NLP-QUAL-01 remains OPEN: synthetic validation gate 4/40, not production safety evidence.",
+    "ENGINE-QUAL-01 remains OPEN: weighted objective/projection can underperform greedy.",
+    "No legacy DB connection: only project MySQL fresh installation accepted; no claim about old data.",
+    "No P5 worker/integrated NLP/automatic dispatch or P6 ticket UI; no G3/G4/G5 acceptance.",
+    "Nineteen grouped P4 tests do not replace P8 lifecycle, restart/lease and end-to-end concurrency acceptance.",
+    "Starlette/httpx test deprecation warning retained; dependency lock unchanged.",
+    "Expired idempotency rows are bounded-cleaned on command traffic; no background sweeper while application idle."
+  ],
+  "next_phase": "P5 dependencies P4-05/P2-04/P3-04 DONE; begin P5-01 only in the next authorized scope",
+  "git_commit": null
+}

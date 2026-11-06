@@ -1,0 +1,103 @@
+{
+  "categories": [
+    {
+      "code": "NETWORK",
+      "id": 1,
+      "skills": [
+        "NET_BASIC",
+        "LAN_TCPIP",
+        "WIFI_VPN",
+        "DNS_CONNECTIVITY"
+      ]
+    },
+    {
+      "code": "HARDWARE",
+      "id": 2,
+      "skills": [
+        "PC_HARDWARE",
+        "PRINTER_SUPPORT"
+      ]
+    },
+    {
+      "code": "SOFTWARE",
+      "id": 3,
+      "skills": [
+        "OS_SUPPORT",
+        "APP_SUPPORT"
+      ]
+    },
+    {
+      "code": "ACCOUNT_ACCESS",
+      "id": 4,
+      "skills": [
+        "IDENTITY_ACCESS",
+        "PERMISSION_SUPPORT"
+      ]
+    },
+    {
+      "code": "EMAIL_COLLAB",
+      "id": 5,
+      "skills": [
+        "EMAIL_SUPPORT",
+        "COLLAB_SUPPORT"
+      ]
+    },
+    {
+      "code": "OTHER",
+      "id": 6,
+      "skills": []
+    }
+  ],
+  "skills": [
+    {
+      "code": "NET_BASIC",
+      "id": 1
+    },
+    {
+      "code": "LAN_TCPIP",
+      "id": 2
+    },
+    {
+      "code": "WIFI_VPN",
+      "id": 3
+    },
+    {
+      "code": "DNS_CONNECTIVITY",
+      "id": 4
+    },
+    {
+      "code": "PC_HARDWARE",
+      "id": 5
+    },
+    {
+      "code": "PRINTER_SUPPORT",
+      "id": 6
+    },
+    {
+      "code": "OS_SUPPORT",
+      "id": 7
+    },
+    {
+      "code": "APP_SUPPORT",
+      "id": 8
+    },
+    {
+      "code": "IDENTITY_ACCESS",
+      "id": 9
+    },
+    {
+      "code": "PERMISSION_SUPPORT",
+      "id": 10
+    },
+    {
+      "code": "EMAIL_SUPPORT",
+      "id": 11
+    },
+    {
+      "code": "COLLAB_SUPPORT",
+      "id": 12
+    }
+  ],
+  "source": "prototype_from_doc01_section4",
+  "version": "taxonomy-v1"
+}

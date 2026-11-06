@@ -1,0 +1,54 @@
+{
+  "reviewedOn": "2026-11-04",
+  "projectId": "g-p-6ac071b07cb88191927555708c8dd823",
+  "projectTitle": "Chuyên đề tốt nghiệp",
+  "activeHistoryReviewed": {
+    "codexComplete": true,
+    "chatgptComplete": true,
+    "chatgptArchivedPageEmpty": true
+  },
+  "keep": [
+    {
+      "id": "01a14910-90f4-7431-9c5e-08f25dcef3dc",
+      "title": "Phân tích và làm rõ bài toán BA",
+      "reason": "Current coordination chat; contains approval of current Markdown baseline and implementation plan."
+    }
+  ],
+  "outsideProjectUnchanged": [
+    {
+      "id": "01a1a5f1-5ea4-7751-ab03-6e6d30647d3b",
+      "title": "Viết tiến độ và kế hoạch 4 tuần",
+      "reason": "Recent BM03 report drafting chat has no project membership; left unchanged. Reported progress is not technical evidence of application completion."
+    }
+  ],
+  "archive": [
+    {
+      "id": "6acefc1b-5594-83ec-820a-861fbc7ed2cd",
+      "source": "chatgpt",
+      "title": "Chức năng OR Tools",
+      "reason": "Historical comparison of alternative architectures; older Top-3 recommendation, confidence and title examples have been superseded by baseline 00–05 and 09."
+    },
+    {
+      "id": "6acf0a59-fc7c-83ec-a263-892a16d6e263",
+      "source": "chatgpt",
+      "title": "Lập kế hoạch triển khai",
+      "reason": "Historical BM01/BM02 and original documentation drafting; later actor-merging suggestion is not current five-role baseline. History and form links preserved by archiving."
+    },
+    {
+      "id": "01a148c1-4d1c-7720-9890-f87d23eeacf3",
+      "source": "codex",
+      "hostId": "local",
+      "title": "Tạo folder quản lý file",
+      "reason": "Completed document import, feasibility report and teaching-lab work. Current artifacts remain in research; proposal 07 remains unapproved."
+    },
+    {
+      "id": "01a1491f-d6a4-71c1-93b6-145c123c5e0e",
+      "source": "codex",
+      "hostId": "local",
+      "title": "Tìm lệnh cài OR-Tools",
+      "reason": "Resolved one-off installation/PATH discussion for older lab environment; implementation runtime is governed by file 09."
+    }
+  ],
+  "action": "Archive only; no deletion of conversations, project files, sources, or artifacts.",
+  "handoff": "research/START_HERE.md"
+}

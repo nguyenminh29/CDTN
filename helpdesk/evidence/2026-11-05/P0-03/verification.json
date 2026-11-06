@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "evidence_id": "SCAFFOLD-20261105-v1",
+  "timestamp_utc": "2026-11-05T08:02:25.863646+00:00",
+  "checks": {
+    "api_tests": "7 passed",
+    "http_mysql_proxy": "PASS",
+    "browser_success_error_retry": "PASS",
+    "typescript_vite_build": "PASS",
+    "dependency_locks_unchanged": "PASS",
+    "secret_scan": "PASS",
+    "local_links": "PASS"
+  },
+  "baseline_hashes_checked": 84,
+  "baseline_changes": [
+    "research/10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md"
+  ],
+  "pilot_files_unchanged": 41,
+  "sources_files_changed": 0,
+  "prior_P0_02_evidence_unchanged": true,
+  "core_tasks_done": 3,
+  "core_task_count": 51,
+  "artifact_count": 44,
+  "artifact_manifest": "artifact-manifest.json",
+  "next_task": "P0-04",
+  "git_commit": null,
+  "limits": [
+    "API/DB scaffold readiness only",
+    "Legacy DB unaudited",
+    "No business schema/auth/worker/pipeline acceptance",
+    "G0 not reached"
+  ]
+}

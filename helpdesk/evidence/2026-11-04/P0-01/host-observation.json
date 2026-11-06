@@ -1,0 +1,53 @@
+{
+  "captured_at": "2026-11-04T17:21:31.1228079+07:00",
+  "mode": "read-only host metadata; no service/database changes",
+  "service": {
+    "status": "OK",
+    "value": [
+      {
+        "Name": "MySQL80",
+        "Status": "Running"
+      }
+    ]
+  },
+  "computer": {
+    "status": "OK",
+    "value": [
+      {
+        "Manufacturer": "Dell Inc.",
+        "Model": "Precision 5530",
+        "TotalPhysicalMemory": 16875843584,
+        "NumberOfLogicalProcessors": 12
+      }
+    ]
+  },
+  "os": {
+    "status": "OK",
+    "value": [
+      {
+        "Caption": "Microsoft Windows 11 Pro",
+        "Version": "10.0.26200",
+        "OSArchitecture": "64-bit"
+      }
+    ]
+  },
+  "mysql_listeners": {
+    "status": "OK",
+    "value": [
+      {
+        "LocalAddress": "::",
+        "LocalPort": 33060,
+        "OwningProcess": 6860
+      },
+      {
+        "LocalAddress": "::",
+        "LocalPort": 3306,
+        "OwningProcess": 6860
+      }
+    ]
+  },
+  "mysql_schema_directories": {
+    "status": "UNAVAILABLE",
+    "error": "Access to the path 'C:\\ProgramData\\MySQL\\MySQL Server 8.0\\Data' is denied."
+  }
+}

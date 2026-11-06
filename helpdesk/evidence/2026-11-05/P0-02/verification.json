@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "evidence_id": "ENV-20261105-v1",
+  "timestamp_utc": "2026-11-05T07:40:20.974990+00:00",
+  "checks": {
+    "runtime_smoke": "PASS",
+    "db_restart": "PASS",
+    "python_pins": "PASS",
+    "npm_lock": "PASS",
+    "frontend_build": "PASS",
+    "secret_scan": "PASS",
+    "links": "PASS",
+    "scope": "P0-02 only"
+  },
+  "reference_files_checked": 65,
+  "reference_changes": [
+    "research/10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md"
+  ],
+  "pilot_files_unchanged": 41,
+  "sources_files_changed": 0,
+  "core_tasks_done": 2,
+  "core_task_count": 51,
+  "artifact_manifest": "artifact-manifest.json",
+  "artifact_count": 35,
+  "limits": [
+    "No legacy DB audit without connection",
+    "No business schema/app/worker acceptance",
+    "No NLP accuracy/thresholds, engine implementation or final experiment acceptance",
+    "G0 not reached"
+  ]
+}

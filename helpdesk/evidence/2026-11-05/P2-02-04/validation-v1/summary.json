@@ -1,0 +1,307 @@
+{
+  "run_id": "NLP-P2-VALIDATION-20261105-v1",
+  "split": "validation",
+  "timestamp_utc": "2026-11-05T09:30:15.083328+00:00",
+  "input_sha256": "5c738b38ac8b4811b831a421ffb90008c9c02e2119ec33e2b95ccd88afbe2953",
+  "label_sha256": "0945375ed08e9fad43fc47123b24ae0bac4ad7b2c45849458295a784c402e116",
+  "sample_count": 40,
+  "incident_groups": 20,
+  "runtime_hashes": {
+    "backend\\app\\nlp\\__init__.py": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3",
+    "backend\\app\\nlp\\encoder.py": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf",
+    "backend\\app\\nlp\\model-lock.json": "42ca80a246b220a8e596bb484f3f27abfe5d7fbc2244548937654f3a6eed55e7",
+    "backend\\app\\nlp\\policy.py": "27b8583aa751ffe34aa5776b3221ca03ffa388e88cb17401e993fd81ba4db305",
+    "backend\\app\\nlp\\preprocess.py": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9",
+    "backend\\app\\nlp\\ranking.py": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e",
+    "backend\\app\\nlp\\rules.py": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105",
+    "backend\\app\\nlp\\service.py": "33503d3baf5351b3d8ee7e676842bd49f368b60aee893c330c06eb462124a2da",
+    "backend\\app\\schemas\\nlp.py": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368",
+    "configs\\nlp-rules-v1.json": "dd1c380de255c8b1a86766e117f700e97e38fbf5973670118124ed55b9e3f04e",
+    "configs\\policy-v1.json": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+    "configs\\references-v1.json": "d135cc094092c2137ce8b8fc6dd043d4e6975d0364dcd2eaad9ac74cc13bc523",
+    "configs\\taxonomy-v1.json": "ac1aef6d1fa237567339f38793f62f3634ad7843ac51c8d839c640defcb459d6"
+  },
+  "selection_protocol": {
+    "version": "nlp-selection-v1",
+    "grid": {
+      "tau_margin": [
+        0.03,
+        0.07,
+        0.12
+      ],
+      "tau_score": [
+        0.45,
+        0.55,
+        0.65,
+        0.75
+      ]
+    },
+    "defined_before_validation": true,
+    "eligibility": "zero unsafe_auto_count and zero auto_critical_count on validation",
+    "unsafe_auto": "gold review required OR routed category wrong OR mandatory skill/min_level set wrong OR policy priority wrong",
+    "selection": "eligible max auto_count; ties higher tau_margin, then higher tau_score",
+    "no_eligible_candidate": "do not write candidate or close G1; return to dev in a new version",
+    "test_access": "No paths in test/ may be opened for content; existing hashes only",
+    "limits": "Synthetic single-author grouped validation, not an operational risk guarantee; P9 remains locked"
+  },
+  "selected": {
+    "key": "0.75-0.12",
+    "tau_score": 0.75,
+    "tau_margin": 0.12,
+    "total": 40,
+    "auto_count": 4,
+    "coverage": 0.1,
+    "information_pass_count": 4,
+    "unsafe_auto_count": 0,
+    "unsafe_auto_ids": [],
+    "selective_error": 0.0,
+    "auto_category_errors": 0,
+    "auto_skill_errors": 0,
+    "auto_critical_count": 0,
+    "critical_gold_count": 2,
+    "critical_detected_count": 2,
+    "critical_recall": 1.0,
+    "critical_false_positive_count": 0,
+    "review_gold_count": 10,
+    "review_gold_routed_to_review": 10,
+    "category_accuracy": 0.16666666666666666,
+    "category_correct": 6,
+    "category_denominator_nonnull_gold": 36,
+    "ambiguous_null_gold_count": 4,
+    "raw_top_specialist_correct": 23,
+    "raw_top_specialist_denominator": 34,
+    "raw_top_specialist_accuracy": 0.6764705882352942,
+    "category_f1_by_class": {
+      "NETWORK": 0.5,
+      "HARDWARE": 0.0,
+      "SOFTWARE": 0.0,
+      "ACCOUNT_ACCESS": 0.0,
+      "EMAIL_COLLAB": 0.4,
+      "OTHER": 0.11764705882352941
+    },
+    "category_macro_f1": 0.16960784313725488,
+    "skill_tp": 4,
+    "skill_fp": 0,
+    "skill_fn": 30,
+    "skill_precision": 1.0,
+    "skill_recall": 0.11764705882352941,
+    "skill_exact_count": 4,
+    "skill_exact_denominator_specialist_gold": 34,
+    "reason_counts": {
+      "INCOMPLETE_INFO": 36,
+      "LOW_SCORE": 36,
+      "OTHER": 36,
+      "LOW_MARGIN": 20,
+      "POSSIBLE_MULTI_ISSUE": 1,
+      "CRITICAL": 2,
+      "TEXT_TOO_LONG": 2
+    }
+  },
+  "reported_thresholds": {
+    "tau_score": 0.75,
+    "tau_margin": 0.12
+  },
+  "reported_metrics": {
+    "key": "0.75-0.12",
+    "tau_score": 0.75,
+    "tau_margin": 0.12,
+    "total": 40,
+    "auto_count": 4,
+    "coverage": 0.1,
+    "information_pass_count": 4,
+    "unsafe_auto_count": 0,
+    "unsafe_auto_ids": [],
+    "selective_error": 0.0,
+    "auto_category_errors": 0,
+    "auto_skill_errors": 0,
+    "auto_critical_count": 0,
+    "critical_gold_count": 2,
+    "critical_detected_count": 2,
+    "critical_recall": 1.0,
+    "critical_false_positive_count": 0,
+    "review_gold_count": 10,
+    "review_gold_routed_to_review": 10,
+    "category_accuracy": 0.16666666666666666,
+    "category_correct": 6,
+    "category_denominator_nonnull_gold": 36,
+    "ambiguous_null_gold_count": 4,
+    "raw_top_specialist_correct": 23,
+    "raw_top_specialist_denominator": 34,
+    "raw_top_specialist_accuracy": 0.6764705882352942,
+    "category_f1_by_class": {
+      "NETWORK": 0.5,
+      "HARDWARE": 0.0,
+      "SOFTWARE": 0.0,
+      "ACCOUNT_ACCESS": 0.0,
+      "EMAIL_COLLAB": 0.4,
+      "OTHER": 0.11764705882352941
+    },
+    "category_macro_f1": 0.16960784313725488,
+    "skill_tp": 4,
+    "skill_fp": 0,
+    "skill_fn": 30,
+    "skill_precision": 1.0,
+    "skill_recall": 0.11764705882352941,
+    "skill_exact_count": 4,
+    "skill_exact_denominator_specialist_gold": 34,
+    "reason_counts": {
+      "INCOMPLETE_INFO": 36,
+      "LOW_SCORE": 36,
+      "OTHER": 36,
+      "LOW_MARGIN": 20,
+      "POSSIBLE_MULTI_ISSUE": 1,
+      "CRITICAL": 2,
+      "TEXT_TOO_LONG": 2
+    }
+  },
+  "error_rows": 34,
+  "reference_cache": {
+    "key": "b80a88b5e20f1f62d6c50eb965fc56a8f43f3a401ae406de3ea0c8dc487cefdb",
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\helpdesk\\.local\\nlp-references\\b80a88b5e20f1f62d6c50eb965fc56a8f43f3a401ae406de3ea0c8dc487cefdb.npz",
+    "cache_hit": true,
+    "metadata": {
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "model_files": [
+        {
+          "path": "README.md",
+          "bytes": 3888,
+          "sha256": "1e98ea05b0de579fcaad3d625b62ea55647142ed674d5f5ebf1440e4bbbb6f23",
+          "upstream_lfs_sha256": null
+        },
+        {
+          "path": "config.json",
+          "bytes": 645,
+          "sha256": "6300193cb75e01cf80c96decef7187dfb33094d97cc1490b7ead6ff134476e4e",
+          "upstream_lfs_sha256": null
+        },
+        {
+          "path": "config_sentence_transformers.json",
+          "bytes": 122,
+          "sha256": "b8c64b5cece00d8424b4896ea75b512b6008576088497609dfeb6bd63e6d36b8",
+          "upstream_lfs_sha256": null
+        },
+        {
+          "path": "modules.json",
+          "bytes": 229,
+          "sha256": "8f4b264b80206c830bebbdcae377e137925650a433b689343a63bdc9b3145460",
+          "upstream_lfs_sha256": null
+        },
+        {
+          "path": "sentence_bert_config.json",
+          "bytes": 53,
+          "sha256": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f",
+          "upstream_lfs_sha256": null
+        },
+        {
+          "path": "1_Pooling/config.json",
+          "bytes": 190,
+          "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+          "upstream_lfs_sha256": null
+        },
+        {
+          "path": "special_tokens_map.json",
+          "bytes": 239,
+          "sha256": "378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d",
+          "upstream_lfs_sha256": null
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 9081518,
+          "sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+          "upstream_lfs_sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 526,
+          "sha256": "5036ea374ffedd706e3bef33e2e0d6953cb868ef8a490e76e32ba0faa37a6b9b",
+          "upstream_lfs_sha256": null
+        },
+        {
+          "path": "sentencepiece.bpe.model",
+          "bytes": 5069051,
+          "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+          "upstream_lfs_sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+        },
+        {
+          "path": "model.safetensors",
+          "bytes": 470641600,
+          "sha256": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b",
+          "upstream_lfs_sha256": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b"
+        }
+      ],
+      "reference_version": "references-v1",
+      "reference_sha256": "d135cc094092c2137ce8b8fc6dd043d4e6975d0364dcd2eaad9ac74cc13bc523",
+      "preprocess_version": "nfc-whitespace-v1",
+      "template_version": "title-description-v1",
+      "normalized": true
+    },
+    "cache_sha256": "6a7fe5f45efb837d8df521e4dd715eb180e559ee7c3ce0088bdd25f506084cec"
+  },
+  "versions": {
+    "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "reference_version": "references-v1",
+    "rule_version": "nlp-rule-v1",
+    "taxonomy_version": "taxonomy-v1",
+    "preprocess_version": "nfc-whitespace-v1",
+    "template_version": "title-description-v1"
+  },
+  "inference_seconds_per_sample": [
+    0.05311439999786671,
+    0.02121229999465868,
+    0.02170549999573268,
+    0.023842499998863786,
+    0.02272179999272339,
+    0.018703499998082407,
+    0.019618200007244013,
+    0.023325000001932494,
+    0.02470559999346733,
+    0.02413759999035392,
+    0.021280100001604296,
+    0.02232489999732934,
+    0.022881600001710467,
+    0.02057640001294203,
+    0.02115270000649616,
+    0.021713800000725314,
+    0.02410989999771118,
+    0.022947200006456114,
+    0.023181500000646338,
+    0.018491599999833852,
+    0.01789259999350179,
+    0.02419890000601299,
+    0.031965000001946464,
+    0.027404799999203533,
+    0.020833000002312474,
+    0.02199789999576751,
+    0.02104749999125488,
+    0.020132499994360842,
+    0.02021709999826271,
+    0.019990300002973527,
+    0.018460600011167116,
+    0.018693699996219948,
+    0.025052500001038425,
+    0.02245020000555087,
+    0.022519899997860193,
+    0.022193299999344163,
+    0.02702530000533443,
+    0.021963599996524863,
+    0.009864000006928109,
+    0.015185299998847768
+  ],
+  "holdout_content_access": "denied by Python audit hook; no test predictions or labels opened",
+  "dataset_content_opened_by_runner": [
+    "datasets\\foundation-v1\\validation\\inputs.jsonl",
+    "datasets\\foundation-v1\\validation\\labels.jsonl"
+  ],
+  "post_import_dataset_opens": [
+    "datasets\\foundation-v1\\validation\\inputs.jsonl",
+    "datasets\\foundation-v1\\validation\\labels.jsonl"
+  ],
+  "offline": true,
+  "limits": [
+    "P2 development/validation only, not P9 final experiment",
+    "Synthetic single-annotator labels; paired/grouped examples are not independent enterprise observations",
+    "Zero observed selective errors is not a guarantee; false reviews and missed signals remain possible"
+  ]
+}

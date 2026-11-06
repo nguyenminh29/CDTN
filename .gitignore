@@ -1,0 +1,64 @@
+# Local environments and dependencies (including historical labs)
+.venv/
+venv/
+.runtime/
+.local/
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Generated caches and build/test output; keep historical evidence logs
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.smoke-dist/
+dist/
+build/
+htmlcov/
+coverage/
+.coverage
+.coverage.*
+*.tsbuildinfo
+
+# Downloaded model caches; do not ignore backend/app/models (SQLAlchemy schema)
+/helpdesk/models/
+/work/feasibility-20261017/model/
+
+# Local temporary work and document render intermediates
+/work/feasibility-20261017/tmp/
+/outputs/bm03-work/reference-render/
+/outputs/bm03-work/*.pdf
+/outputs/bm03-work/*.png
+/outputs/bm03-work/reference.docx
+/finish-drive-migration.ps1
+
+# Synced, read-only originals; curated research and deliverables stay versioned
+/sources/
+
+# Credentials and private environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+
+# Local Codex state; keep project config, rules and repository skills
+/.codex/auth.json
+/.codex/history.jsonl
+/.codex/sessions/
+/.codex/log/
+/.codex/*.sqlite*
+
+# CodeGraph is a local index; retain its ignore policy
+/.codegraph/*
+!/.codegraph/.gitignore
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+desktop.ini

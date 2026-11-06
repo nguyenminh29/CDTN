@@ -1,0 +1,111 @@
+flowchart LR
+  n0["helpdesk/backend/app/api/resources.py"]
+  n1["helpdesk/backend/app/core/auth.py"]
+  n2["helpdesk/backend/app/schemas/http.py"]
+  n3["helpdesk/backend/app/services/commands.py"]
+  n4["helpdesk/backend/app/services/resources.py"]
+  n5["helpdesk/backend/app/api/routes.py"]
+  n6["helpdesk/backend/app/api/tickets.py"]
+  n7["helpdesk/backend/app/schemas/contracts.py"]
+  n8["helpdesk/backend/app/schemas/enums.py"]
+  n9["helpdesk/backend/app/services/tickets.py"]
+  n10["helpdesk/backend/app/assignment/baselines.py"]
+  n11["helpdesk/backend/app/assignment/snapshot.py"]
+  n12["helpdesk/backend/app/assignment/cpsat.py"]
+  n13["helpdesk/backend/app/assignment/engine.py"]
+  n14["helpdesk/backend/app/schemas/configuration.py"]
+  n15["helpdesk/backend/app/assignment/sla.py"]
+  n16["helpdesk/backend/app/assignment/validator.py"]
+  n17["helpdesk/backend/app/core/config.py"]
+  n18["helpdesk/backend/app/main.py"]
+  n19["helpdesk/backend/app/core/database.py"]
+  n20["helpdesk/backend/app/nlp/encoder.py"]
+  n21["helpdesk/backend/app/nlp/policy.py"]
+  n22["helpdesk/backend/app/schemas/nlp.py"]
+  n23["helpdesk/backend/app/nlp/ranking.py"]
+  n24["helpdesk/backend/app/nlp/preprocess.py"]
+  n25["helpdesk/backend/app/nlp/rules.py"]
+  n26["helpdesk/backend/app/nlp/service.py"]
+  n27["helpdesk/backend/app/schemas/dataset.py"]
+  n28["helpdesk/backend/app/services/seed.py"]
+  n29["helpdesk/frontend/src/App.tsx"]
+  n30["helpdesk/frontend/src/api.ts"]
+  n31["helpdesk/frontend/src/main.tsx"]
+  n0 --> n1
+  n0 --> n2
+  n0 --> n3
+  n0 --> n4
+  n5 --> n1
+  n6 --> n7
+  n6 --> n2
+  n6 --> n8
+  n6 --> n1
+  n6 --> n3
+  n6 --> n9
+  n10 --> n11
+  n12 --> n11
+  n13 --> n14
+  n13 --> n7
+  n13 --> n8
+  n13 --> n12
+  n13 --> n15
+  n13 --> n11
+  n13 --> n16
+  n15 --> n8
+  n15 --> n11
+  n11 --> n7
+  n11 --> n8
+  n16 --> n7
+  n16 --> n8
+  n1 --> n17
+  n18 --> n17
+  n18 --> n19
+  n18 --> n5
+  n20 --> n17
+  n21 --> n7
+  n21 --> n8
+  n21 --> n22
+  n23 --> n7
+  n23 --> n8
+  n23 --> n24
+  n25 --> n7
+  n25 --> n8
+  n25 --> n24
+  n26 --> n17
+  n26 --> n14
+  n26 --> n7
+  n26 --> n8
+  n26 --> n22
+  n26 --> n20
+  n26 --> n21
+  n26 --> n24
+  n26 --> n23
+  n26 --> n25
+  n14 --> n7
+  n14 --> n8
+  n7 --> n8
+  n27 --> n7
+  n27 --> n8
+  n2 --> n7
+  n2 --> n8
+  n2 --> n14
+  n22 --> n7
+  n22 --> n8
+  n3 --> n1
+  n3 --> n28
+  n4 --> n1
+  n4 --> n3
+  n4 --> n28
+  n4 --> n14
+  n4 --> n17
+  n28 --> n17
+  n28 --> n14
+  n28 --> n8
+  n9 --> n17
+  n9 --> n1
+  n9 --> n3
+  n9 --> n4
+  n9 --> n28
+  n9 --> n8
+  n29 --> n30
+  n31 --> n29

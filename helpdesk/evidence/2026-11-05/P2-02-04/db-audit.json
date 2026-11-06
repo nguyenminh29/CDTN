@@ -1,0 +1,18 @@
+{
+  "status": "CONNECTED",
+  "metadata": {
+    "server_version": "8.4.13",
+    "port": 3307,
+    "db": "helpdesk_dev",
+    "account": "helpdesk_app@127.0.0.1",
+    "session_timezone": "+00:00",
+    "transaction_isolation": "REPEATABLE-READ",
+    "datadir_matches_project": true
+  },
+  "tables": [],
+  "constraints": [],
+  "indexes": [],
+  "database_writes": false,
+  "transaction": "READ ONLY; ROLLBACK",
+  "legacy_database": "NOT_AUDITED_NO_CONNECTION"
+}

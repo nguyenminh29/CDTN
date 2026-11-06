@@ -1,0 +1,3506 @@
+{
+  "cases": [
+    {
+      "covers": [
+        "S-01"
+      ],
+      "expected": {
+        "assigned_count": 1,
+        "assignments": null,
+        "description": "Một ticket thường đủ dữ liệu/nguồn lực được giao; chưa kiểm UI/lifecycle.",
+        "must_reject": false,
+        "must_remain_unassigned": [],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S01-normal",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S01-normal",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-01",
+        "S-10"
+      ],
+      "expected": {
+        "assigned_count": 1,
+        "assignments": null,
+        "description": "Assignment cũ giữ owner; chỉ ticket chưa giao là biến quyết định.",
+        "must_reject": false,
+        "must_remain_unassigned": [],
+        "must_retry": false,
+        "preserved_owners": [
+          [
+            901,
+            1
+          ]
+        ],
+        "reasons": [],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S01-existing-fixed",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 901,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": false,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 30,
+            "technician_id": 1,
+            "ticket_id": 901,
+            "ticket_status": "IN_PROGRESS"
+          }
+        ],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S01-existing-fixed",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-02"
+      ],
+      "expected": {
+        "assigned_count": 2,
+        "assignments": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "description": "Hai ticket cạnh tranh slot: chỉ T1→B, T2→A giao được cả hai; estimate là giả định scenario 60 phút.",
+        "must_reject": false,
+        "must_remain_unassigned": [],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S02-rare-skill",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S02-rare-skill",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "90e218f178912a3f1b670637c9ec0920128ea4f083dd454202cf2d5ed60d6d20",
+              "estimated_minutes": 60,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          },
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "ACCOUNT_ACCESS",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "764b846a1361e4280f9b2e28af5238c6979db9ef049b32283d14bc98788d6264",
+              "estimated_minutes": 60,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "IDENTITY_ACCESS",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 4,
+                  "skill_id": 9,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 2,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-03"
+      ],
+      "expected": {
+        "assigned_count": 1,
+        "assignments": [
+          [
+            1,
+            1
+          ]
+        ],
+        "description": "Một slot: weighted unassigned chọn P2 thay P4, không gọi đây là strict priority tổng quát.",
+        "must_reject": false,
+        "must_remain_unassigned": [
+          2
+        ],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S03-priority-capacity",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S03-priority-capacity",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "ecb7b33575bd7531f514d7690205b31083b4998c2b5df7714511c008fd3ffe76",
+              "estimated_minutes": 60,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P2_HIGH",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "HIGH",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          },
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "2b752cc81dc4c3ce4595bf90498d90ab20108230ecc8824ab121e4bbfaacf1d3",
+              "estimated_minutes": 60,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P4_LOW",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 2,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-04"
+      ],
+      "expected": {
+        "assigned_count": 1,
+        "assignments": null,
+        "description": "Không có DNS skill trong A/B; ticket NET khác vẫn được giao.",
+        "must_reject": false,
+        "must_remain_unassigned": [
+          2
+        ],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [
+          "NO_SKILL_CANDIDATE"
+        ],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S04-one-no-skill",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S04-one-no-skill",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          },
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "defe77d61a5bb6b8c8bc81be1201b61b33634316aa2d49a49a96610f355ae8a3",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "DNS_CONNECTIVITY",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 4,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 2,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-04"
+      ],
+      "expected": {
+        "assigned_count": 0,
+        "assignments": null,
+        "description": "Tập nguồn lực rỗng vẫn có phương án all-unassigned, không suy SLA risk từ all(empty).",
+        "must_reject": false,
+        "must_remain_unassigned": [
+          1
+        ],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [
+          "NO_AVAILABLE_TECH"
+        ],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S04-no-resources",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S04-no-resources",
+        "technicians": [],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-05"
+      ],
+      "expected": {
+        "assigned_count": 0,
+        "assignments": null,
+        "description": "Chưa vào ca, không nhận assignment mới.",
+        "must_reject": false,
+        "must_remain_unassigned": [
+          1
+        ],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [
+          "NO_AVAILABLE_TECH"
+        ],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S05-off-shift",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S05-off-shift",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T07:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T07:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-05"
+      ],
+      "expected": {
+        "assigned_count": 0,
+        "assignments": null,
+        "description": "Nghỉ phép và manual unavailable đều bị loại.",
+        "must_reject": false,
+        "must_remain_unassigned": [
+          1
+        ],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [
+          "NO_AVAILABLE_TECH"
+        ],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S05-leave-unavailable",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S05-leave-unavailable",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": true,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": false,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-03"
+      ],
+      "expected": {
+        "assigned_count": 0,
+        "assignments": null,
+        "description": "61 phút lớn hơn capacity 60 của mọi người; queue không vượt hard constraint.",
+        "must_reject": false,
+        "must_remain_unassigned": [
+          1
+        ],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [
+          "NO_CAPACITY"
+        ],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-minutes-short",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-minutes-short",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "00aa0003a4406bd78e23119e3951024c0d7325b4c222d84921114fbbdaf5d543",
+              "estimated_minutes": 61,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-03"
+      ],
+      "expected": {
+        "assigned_count": 0,
+        "assignments": null,
+        "description": "Còn phút nhưng cả hai đã dùng hết active slot; không giao mới.",
+        "must_reject": false,
+        "must_remain_unassigned": [
+          1
+        ],
+        "must_retry": false,
+        "preserved_owners": [
+          [
+            901,
+            1
+          ],
+          [
+            902,
+            2
+          ]
+        ],
+        "reasons": [
+          "NO_ACTIVE_SLOT"
+        ],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-slots-full",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 901,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": false,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 1,
+            "technician_id": 1,
+            "ticket_id": 901,
+            "ticket_status": "IN_PROGRESS"
+          },
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 902,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": false,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 1,
+            "technician_id": 2,
+            "ticket_id": 902,
+            "ticket_status": "IN_PROGRESS"
+          }
+        ],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-slots-full",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-06"
+      ],
+      "expected": {
+        "assigned_count": null,
+        "assignments": null,
+        "description": "Có cặp đủ hard constraints nhưng risk=round(1000*(60-10)/240)=208; dưới ngưỡng 250 trước giải, projection hoàn tất sau hạn phải mở SLA_RISK và rebuild; không thêm deadline hard constraint.",
+        "must_reject": false,
+        "must_remain_unassigned": [
+          1
+        ],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [
+          "SLA_RISK"
+        ],
+        "stage": "review"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S06-near-deadline",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S06-near-deadline",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-05T02:10:00Z",
+              "effective_data_hash": "2e492ebc053fdf5b5000d400a51e8df7a1a727c0d6d739ab3f386ffde93d2f53",
+              "estimated_minutes": 60,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-06",
+        "S-04"
+      ],
+      "expected": {
+        "assigned_count": null,
+        "assignments": null,
+        "description": "Quá hạn mở blocker riêng dù cũng thiếu DNS skill; reason không bị all(empty) tạo giả.",
+        "must_reject": false,
+        "must_remain_unassigned": [
+          1
+        ],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [
+          "SLA_BREACHED",
+          "NO_SKILL_CANDIDATE"
+        ],
+        "stage": "review"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S06-breached-no-skill",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S06-breached-no-skill",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-05T01:59:00Z",
+              "effective_data_hash": "bba1959f22c929cc875738a0c1656fe35d285ed670a2bb64a659a25848be9e7f",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "DNS_CONNECTIVITY",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 4,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-07"
+      ],
+      "expected": {
+        "assigned_count": null,
+        "assignments": null,
+        "description": "Input mơ hồ phải review; effective trong fixture là dữ liệu giả định chưa được xác minh, không đưa vào auto.",
+        "must_reject": false,
+        "must_remain_unassigned": [
+          1
+        ],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [
+          "AMBIGUOUS"
+        ],
+        "stage": "review"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S07-information-review",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S07-information-review",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "REVIEW_REQUIRED",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [
+              "AMBIGUOUS"
+            ],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-07",
+        "S-10"
+      ],
+      "expected": {
+        "assigned_count": null,
+        "assignments": null,
+        "description": "NO_CAPACITY review không blocker; sau resolve giải phóng tải thì lượt quét xét lại được mà không cần duyệt.",
+        "must_reject": false,
+        "must_remain_unassigned": [],
+        "must_retry": true,
+        "preserved_owners": [],
+        "reasons": [
+          "NO_CAPACITY"
+        ],
+        "stage": "command"
+      },
+      "mutation": {
+        "operation": "resolve_existing_then_rescan",
+        "resource_review_blocker": false,
+        "ticket_id": 901
+      },
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S07-resource-retry",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 901,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": false,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 60,
+            "technician_id": 1,
+            "ticket_id": 901,
+            "ticket_status": "IN_PROGRESS"
+          },
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 902,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": false,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 60,
+            "technician_id": 2,
+            "ticket_id": 902,
+            "ticket_status": "IN_PROGRESS"
+          }
+        ],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S07-resource-retry",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-08"
+      ],
+      "expected": {
+        "assigned_count": null,
+        "assignments": null,
+        "description": "Critical cần alert/review ngay; không vào normal auto dù đủ NET skill và phút.",
+        "must_reject": false,
+        "must_remain_unassigned": [
+          1
+        ],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [
+          "CRITICAL"
+        ],
+        "stage": "review"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S08-critical",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S08-critical",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "REVIEW_REQUIRED",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "0e239ce7ffbe44e3aef0a9438ef464a3af875e4127b07eaeb77535f6c87189d7",
+              "estimated_minutes": 30,
+              "impact": "HIGH",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P1_CRITICAL",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "HIGH",
+              "validation": null
+            },
+            "review_blockers": [
+              "CRITICAL"
+            ],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-09"
+      ],
+      "expected": {
+        "assigned_count": null,
+        "assignments": null,
+        "description": "Unable mở review và giữ owner/reservation cũ cho tới quyết định reassign hợp lệ.",
+        "must_reject": false,
+        "must_remain_unassigned": [],
+        "must_retry": false,
+        "preserved_owners": [
+          [
+            901,
+            1
+          ]
+        ],
+        "reasons": [
+          "TECHNICIAN_UNABLE"
+        ],
+        "stage": "command"
+      },
+      "mutation": {
+        "expected_version": 1,
+        "operation": "unable",
+        "reason": "Giả định technician không thể xử lý",
+        "ticket_id": 901
+      },
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S09-unable-owner-kept",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 901,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": false,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 30,
+            "technician_id": 1,
+            "ticket_id": 901,
+            "ticket_status": "IN_PROGRESS"
+          }
+        ],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S09-unable-owner-kept",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": []
+      }
+    },
+    {
+      "covers": [
+        "S-09"
+      ],
+      "expected": {
+        "assigned_count": null,
+        "assignments": null,
+        "description": "Người mới không đủ skill bắt buộc: từ chối reassign, old owner còn nguyên; không kiểm transaction thật trong P1.",
+        "must_reject": true,
+        "must_remain_unassigned": [],
+        "must_retry": false,
+        "preserved_owners": [
+          [
+            901,
+            1
+          ]
+        ],
+        "reasons": [],
+        "stage": "command"
+      },
+      "mutation": {
+        "operation": "reassign",
+        "remaining_minutes": 30,
+        "required_skill_override": "IDENTITY_ACCESS",
+        "technician_id": 2,
+        "ticket_id": 901
+      },
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S09-reassign-reject",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 901,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": false,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 30,
+            "technician_id": 1,
+            "ticket_id": 901,
+            "ticket_status": "IN_PROGRESS"
+          }
+        ],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S09-reassign-reject",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": []
+      }
+    },
+    {
+      "covers": [
+        "S-10"
+      ],
+      "expected": {
+        "assigned_count": null,
+        "assignments": null,
+        "description": "dispatch version thay trong khi solve: proposal cũ STALE, rollback và chụp lại.",
+        "must_reject": true,
+        "must_remain_unassigned": [],
+        "must_retry": true,
+        "preserved_owners": [],
+        "reasons": [
+          "STALE_SNAPSHOT"
+        ],
+        "stage": "commit"
+      },
+      "mutation": {
+        "from": 1,
+        "operation": "change_dispatch_version",
+        "to": 2
+      },
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S10-stale-version",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S10-stale-version",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-10"
+      ],
+      "expected": {
+        "assigned_count": 1,
+        "assignments": null,
+        "description": "Key scope user/operation/resource; cùng payload trả kết quả cũ, khác hash 409; không tạo owner thứ hai.",
+        "must_reject": false,
+        "must_remain_unassigned": [],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [],
+        "stage": "command"
+      },
+      "mutation": {
+        "different_payload_status": 409,
+        "operation": "replay_same_key",
+        "same_payload_response": "cached"
+      },
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S10-idempotency",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S10-idempotency",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-05",
+        "S-10"
+      ],
+      "expected": {
+        "assigned_count": null,
+        "assignments": null,
+        "description": "Thời gian qua hết ca dù version không đổi: revalidate từ chối nhận mới.",
+        "must_reject": true,
+        "must_remain_unassigned": [],
+        "must_retry": false,
+        "preserved_owners": [],
+        "reasons": [],
+        "stage": "commit"
+      },
+      "mutation": {
+        "commit_at": "2026-11-05T10:00:00Z",
+        "dispatch_version_unchanged": true,
+        "operation": "advance_clock"
+      },
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S10-shift-expires",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S10-shift-expires",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-11"
+      ],
+      "expected": {
+        "assigned_count": 1,
+        "assignments": [
+          [
+            1,
+            2
+          ]
+        ],
+        "description": "A quá tải cũ: residual clamp 0, model vẫn nhận B và giữ A làm owner cũ.",
+        "must_reject": false,
+        "must_remain_unassigned": [],
+        "must_retry": false,
+        "preserved_owners": [
+          [
+            901,
+            1
+          ]
+        ],
+        "reasons": [
+          "OVERLOAD"
+        ],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S11-existing-overload",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 901,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": false,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 90,
+            "technician_id": 1,
+            "ticket_id": 901,
+            "ticket_status": "IN_PROGRESS"
+          }
+        ],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S11-existing-overload",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-11"
+      ],
+      "expected": {
+        "assigned_count": 1,
+        "assignments": [
+          [
+            1,
+            2
+          ]
+        ],
+        "description": "WAITING_REQUESTER vẫn giữ phút/slot; chỉ B nhận việc mới.",
+        "must_reject": false,
+        "must_remain_unassigned": [],
+        "must_retry": false,
+        "preserved_owners": [
+          [
+            901,
+            1
+          ]
+        ],
+        "reasons": [],
+        "stage": "dispatch"
+      },
+      "mutation": null,
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S11-waiting-reservation",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 901,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": false,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 60,
+            "technician_id": 1,
+            "ticket_id": 901,
+            "ticket_status": "WAITING_REQUESTER"
+          }
+        ],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S11-waiting-reservation",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": [
+          {
+            "created_at": "2026-11-05T02:00:00Z",
+            "dispatch_status": "READY",
+            "effective": {
+              "category": "NETWORK",
+              "due_at": "2026-11-06T02:00:00Z",
+              "effective_data_hash": "dc0de0264f1a2937a2d8ffb4ce6d60622e64f9d3107e305b20e8b7437c96190d",
+              "estimated_minutes": 30,
+              "impact": "LOW",
+              "information_source": "NLP_POLICY",
+              "input_revision": 1,
+              "policy_version": "policy-v1",
+              "priority": "P3_MEDIUM",
+              "required_skills": [
+                {
+                  "code": "NET_BASIC",
+                  "evidence": null,
+                  "importance": 1.0,
+                  "mandatory": true,
+                  "min_level": 3,
+                  "skill_id": 1,
+                  "source": "TASK_POLICY"
+                }
+              ],
+              "row_version": 1,
+              "urgency": "MEDIUM",
+              "validation": null
+            },
+            "review_blockers": [],
+            "ticket_id": 1,
+            "ticket_status": "OPEN"
+          }
+        ]
+      }
+    },
+    {
+      "covers": [
+        "S-12"
+      ],
+      "expected": {
+        "assigned_count": null,
+        "assignments": null,
+        "description": "Resume cần 30 phút nhưng owner đã hết slot/phút: giữ pending, không tăng tải, chặn close và giữ hạn/attempt.",
+        "must_reject": true,
+        "must_remain_unassigned": [],
+        "must_retry": false,
+        "preserved_owners": [
+          [
+            901,
+            1
+          ],
+          [
+            902,
+            1
+          ]
+        ],
+        "reasons": [
+          "REOPEN_REQUEST",
+          "NO_CAPACITY"
+        ],
+        "stage": "command"
+      },
+      "mutation": {
+        "can_confirm_close": false,
+        "deadline_must_not_reset": true,
+        "operation": "RESUME_REOPEN",
+        "remaining_minutes": 30,
+        "ticket_id": 901
+      },
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S12-reopen-no-capacity",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 901,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": true,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 0,
+            "technician_id": 1,
+            "ticket_id": 901,
+            "ticket_status": "RESOLVED"
+          },
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 902,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": false,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 60,
+            "technician_id": 1,
+            "ticket_id": 902,
+            "ticket_status": "IN_PROGRESS"
+          }
+        ],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S12-reopen-no-capacity",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": []
+      }
+    },
+    {
+      "covers": [
+        "S-12"
+      ],
+      "expected": {
+        "assigned_count": null,
+        "assignments": null,
+        "description": "IT xác nhận remaining 30, owner đủ nguồn lực: reserve một lần, IN_PROGRESS, giữ attempt và hạn gốc.",
+        "must_reject": false,
+        "must_remain_unassigned": [],
+        "must_retry": false,
+        "preserved_owners": [
+          [
+            901,
+            1
+          ]
+        ],
+        "reasons": [],
+        "stage": "command"
+      },
+      "mutation": {
+        "deadline_must_not_reset": true,
+        "expected_status": "IN_PROGRESS",
+        "operation": "RESUME_REOPEN",
+        "remaining_minutes": 30,
+        "ticket_id": 901
+      },
+      "purpose": "development_fixture_not_experiment_result",
+      "scenario_id": "F-S12-reopen-resume",
+      "snapshot": {
+        "as_of": "2026-11-05T02:00:00Z",
+        "config_hash": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+        "contract_version": "contract-v1",
+        "department_id": 1,
+        "dispatch_version": 1,
+        "existing_assignments": [
+          {
+            "assigned_at": "2026-11-05T01:50:00Z",
+            "assignment_id": 901,
+            "due_at": "2026-11-05T10:00:00Z",
+            "pending_reopen": true,
+            "priority": "P3_MEDIUM",
+            "remaining_minutes": 0,
+            "technician_id": 1,
+            "ticket_id": 901,
+            "ticket_status": "RESOLVED"
+          }
+        ],
+        "horizon_end": "2026-11-05T06:00:00Z",
+        "policy_version": "policy-v1",
+        "snapshot_id": "F-S12-reopen-resume",
+        "technicians": [
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "IDENTITY_ACCESS",
+                "level": 4,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "PERMISSION_SUPPORT",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 1,
+            "user_id": 101
+          },
+          {
+            "account_active": true,
+            "available": true,
+            "capacity_minutes": 60,
+            "department_id": 1,
+            "max_active": 1,
+            "on_leave": false,
+            "resource_version": 1,
+            "roles": [
+              "TECHNICIAN"
+            ],
+            "shift_end": "2026-11-05T10:00:00Z",
+            "shift_start": "2026-11-05T02:00:00Z",
+            "skills": [
+              {
+                "code": "NET_BASIC",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              },
+              {
+                "code": "LAN_TCPIP",
+                "level": 3,
+                "verified_at": "2026-11-05T01:00:00Z",
+                "verified_by": 900
+              }
+            ],
+            "technician_id": 2,
+            "user_id": 102
+          }
+        ],
+        "tickets": []
+      }
+    }
+  ],
+  "not_claimed": [
+    "solver performance",
+    "production engine validation",
+    "API/DB transaction acceptance",
+    "AT-01..29 PASS"
+  ],
+  "scenario_count": 24,
+  "separate_from": [
+    "foundation-v1 NLP samples",
+    "historical pilot",
+    "final engine test"
+  ],
+  "source": "synthetic_development_fixtures",
+  "task": "P1-04",
+  "version": "scenarios-v1"
+}

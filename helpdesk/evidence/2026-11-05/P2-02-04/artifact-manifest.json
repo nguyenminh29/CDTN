@@ -1,0 +1,467 @@
+[
+  {
+    "path": "helpdesk\\backend\\app\\nlp\\__init__.py",
+    "bytes": 74,
+    "sha256": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\nlp\\encoder.py",
+    "bytes": 5108,
+    "sha256": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\nlp\\model-lock.json",
+    "bytes": 2891,
+    "sha256": "42ca80a246b220a8e596bb484f3f27abfe5d7fbc2244548937654f3a6eed55e7"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\nlp\\policy.py",
+    "bytes": 4242,
+    "sha256": "27b8583aa751ffe34aa5776b3221ca03ffa388e88cb17401e993fd81ba4db305"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\nlp\\preprocess.py",
+    "bytes": 565,
+    "sha256": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\nlp\\ranking.py",
+    "bytes": 3625,
+    "sha256": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\nlp\\rules.py",
+    "bytes": 3085,
+    "sha256": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\nlp\\service.py",
+    "bytes": 7397,
+    "sha256": "33503d3baf5351b3d8ee7e676842bd49f368b60aee893c330c06eb462124a2da"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\schemas\\nlp.py",
+    "bytes": 1199,
+    "sha256": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368"
+  },
+  {
+    "path": "helpdesk\\configs\\nlp-candidate-v1.json",
+    "bytes": 4576,
+    "sha256": "eab63626caa566b504aca767cc1d76c59caf00593d12315cf5f5a5517ee93cf0"
+  },
+  {
+    "path": "helpdesk\\configs\\nlp-rules-v1.json",
+    "bytes": 4248,
+    "sha256": "dd1c380de255c8b1a86766e117f700e97e38fbf5973670118124ed55b9e3f04e"
+  },
+  {
+    "path": "helpdesk\\docs\\implementation\\nlp-model.md",
+    "bytes": 8459,
+    "sha256": "3f788fea9bbed37b5563c2ca06d5bfb21cb2990f82d7288b610f2db57bcfcfde"
+  },
+  {
+    "path": "helpdesk\\docs\\implementation\\nlp-service.md",
+    "bytes": 11661,
+    "sha256": "b743f8d019463d17c46c11f1736711c2ddf6335b177bb7c73bedc90c3e046a78"
+  },
+  {
+    "path": "helpdesk\\docs\\runbook.md",
+    "bytes": 6445,
+    "sha256": "30df0559e962d128239229d773639b3e4b1be5bf39c70b76a488c4bd05099461"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\artifact-check.json",
+    "bytes": 2261,
+    "sha256": "fdff20dc1770b2f1f2a1af47fd36c477b6b1aa9ba8e5e1330b7dd30807b2756d"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\before-hashes.json",
+    "bytes": 14642,
+    "sha256": "a613328e80da4e19940451fbec8967486cea0cd07e8f1d93665b962a5de8af78"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\db-audit.json",
+    "bytes": 474,
+    "sha256": "e1c140e66bfb3b0520c7c19e089adb70e8a1f4eb1a638e0127dd79a8c2b34c8e"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-run.log",
+    "bytes": 1664,
+    "sha256": "fc4d41f82b2761d2d5549de3f37b6c897358d67f983de846e85f678f9736c543"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\errors.json",
+    "bytes": 5636,
+    "sha256": "18f42a1c637369b040cc8ffb5bf05b37ea7152541207cbc5a503c7af90f3a227"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\freeze.json",
+    "bytes": 2318,
+    "sha256": "1ce9149fc23675cc88c010b13a56a7ad209bec32795c23dd593f613218eb45ee"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\grid-predictions.jsonl",
+    "bytes": 2861590,
+    "sha256": "77b2b7c30e3931ce99bfdd91e2cc846d35bcc9df9e87fdb7b7a31801ad9ada7a"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\predictions.jsonl",
+    "bytes": 235325,
+    "sha256": "b03f5f7703d70782d880239e844ba201a9c90b65813f7df1bea8b275acecc5b8"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\backend\\app\\nlp\\__init__.py",
+    "bytes": 74,
+    "sha256": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\backend\\app\\nlp\\encoder.py",
+    "bytes": 5108,
+    "sha256": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\backend\\app\\nlp\\model-lock.json",
+    "bytes": 2891,
+    "sha256": "42ca80a246b220a8e596bb484f3f27abfe5d7fbc2244548937654f3a6eed55e7"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\backend\\app\\nlp\\policy.py",
+    "bytes": 3967,
+    "sha256": "231b3bf7aacfdd7cd381a25829640b9d3669147aadb400c18961e254e6c4c94e"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\backend\\app\\nlp\\preprocess.py",
+    "bytes": 565,
+    "sha256": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\backend\\app\\nlp\\ranking.py",
+    "bytes": 3625,
+    "sha256": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\backend\\app\\nlp\\rules.py",
+    "bytes": 3085,
+    "sha256": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\backend\\app\\nlp\\service.py",
+    "bytes": 6685,
+    "sha256": "c6fc938ca8b069e999edf5e4332fc0eef4203d7113bdc2b7b1c4e6643622c131"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\backend\\app\\schemas\\nlp.py",
+    "bytes": 1199,
+    "sha256": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\configs\\nlp-rules-v1.json",
+    "bytes": 4236,
+    "sha256": "ac270ea7fdb3c9472724794809822ffcc08fafb9d6160d3624e53b968f4626cf"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\configs\\policy-v1.json",
+    "bytes": 6923,
+    "sha256": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\configs\\references-v1.json",
+    "bytes": 20620,
+    "sha256": "d135cc094092c2137ce8b8fc6dd043d4e6975d0364dcd2eaad9ac74cc13bc523"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\runtime-snapshot\\configs\\taxonomy-v1.json",
+    "bytes": 1678,
+    "sha256": "ac1aef6d1fa237567339f38793f62f3634ad7843ac51c8d839c640defcb459d6"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\selection-protocol.json",
+    "bytes": 847,
+    "sha256": "ef9fde2747bf283bec1895e915e0226854f534d7b75727094ea78ffb3d042ff3"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\summary.json",
+    "bytes": 13302,
+    "sha256": "afbcbd98db52955d10781cbcd65961da722b098dde5118d1407abab1b6046651"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\threshold-grid.csv",
+    "bytes": 663,
+    "sha256": "b49fc200b0f14b98f4a03a69a765a80b72f1b6840f2f3074e109421a89185768"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v1\\threshold-grid.json",
+    "bytes": 19326,
+    "sha256": "441bb0f43effa24ed60c5fa661679552953012457b94f4062910040173cc8a13"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\errors.json",
+    "bytes": 5217,
+    "sha256": "047a46510bacd5c37b3c3a54c3938b1f8498f9f6926ff8b6bf378b97266267ea"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\freeze.json",
+    "bytes": 2318,
+    "sha256": "407a579f769b12191ad8c7febf2aaff3dd97029a918699f13a4e49abdd1277a1"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\grid-predictions.jsonl",
+    "bytes": 2859250,
+    "sha256": "666688b2ed81997f6b984482602950c58d6d0d016d969cd4b875838895bd9e91"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\predictions.jsonl",
+    "bytes": 235130,
+    "sha256": "c057262000205c5c8fb38350c54cacc91a252f418d46582d11d561a5406f5aab"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\backend\\app\\nlp\\__init__.py",
+    "bytes": 74,
+    "sha256": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\backend\\app\\nlp\\encoder.py",
+    "bytes": 5108,
+    "sha256": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\backend\\app\\nlp\\model-lock.json",
+    "bytes": 2891,
+    "sha256": "42ca80a246b220a8e596bb484f3f27abfe5d7fbc2244548937654f3a6eed55e7"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\backend\\app\\nlp\\policy.py",
+    "bytes": 4242,
+    "sha256": "27b8583aa751ffe34aa5776b3221ca03ffa388e88cb17401e993fd81ba4db305"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\backend\\app\\nlp\\preprocess.py",
+    "bytes": 565,
+    "sha256": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\backend\\app\\nlp\\ranking.py",
+    "bytes": 3625,
+    "sha256": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\backend\\app\\nlp\\rules.py",
+    "bytes": 3085,
+    "sha256": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\backend\\app\\nlp\\service.py",
+    "bytes": 7397,
+    "sha256": "33503d3baf5351b3d8ee7e676842bd49f368b60aee893c330c06eb462124a2da"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\backend\\app\\schemas\\nlp.py",
+    "bytes": 1199,
+    "sha256": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\configs\\nlp-rules-v1.json",
+    "bytes": 4248,
+    "sha256": "dd1c380de255c8b1a86766e117f700e97e38fbf5973670118124ed55b9e3f04e"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\configs\\policy-v1.json",
+    "bytes": 6923,
+    "sha256": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\configs\\references-v1.json",
+    "bytes": 20620,
+    "sha256": "d135cc094092c2137ce8b8fc6dd043d4e6975d0364dcd2eaad9ac74cc13bc523"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\runtime-snapshot\\configs\\taxonomy-v1.json",
+    "bytes": 1678,
+    "sha256": "ac1aef6d1fa237567339f38793f62f3634ad7843ac51c8d839c640defcb459d6"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\selection-protocol.json",
+    "bytes": 847,
+    "sha256": "ef9fde2747bf283bec1895e915e0226854f534d7b75727094ea78ffb3d042ff3"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\summary.json",
+    "bytes": 13295,
+    "sha256": "9935e67b60b6994d47b42823034a6f099e14b17b719085c0f8c32358f6f6ee00"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\threshold-grid.csv",
+    "bytes": 685,
+    "sha256": "b6e47ac96016f12f9492ca5440a0f28b83d37160f5d526bbdc2d0e691d806fbb"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2\\threshold-grid.json",
+    "bytes": 19348,
+    "sha256": "6566611a94ab413e2ff154157a4c63cb382cc005b8f7b1e1083207a4c43055df"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\dev-v2-run.log",
+    "bytes": 1663,
+    "sha256": "5616e3a63fe7ab029b3724566a5a31460470812eefba8610cd02be99e2b1e553"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\input-audit.json",
+    "bytes": 1531,
+    "sha256": "7799aae86be1e9c5426997fb8401101bdde96bc86a2df4b5b75e61c873ccea31"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\pytest-final.log",
+    "bytes": 7576,
+    "sha256": "614ecd1e4d128791e24d18680a6fdc72984181355ff6f00761ee827f397681b9"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\pytest-initial.log",
+    "bytes": 102,
+    "sha256": "a6678a7a4b56a84e914d897503bf50abc87933d5600b6cee0b8eb47686b96ca3"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\reference-embeddings.npz",
+    "bytes": 86554,
+    "sha256": "6a7fe5f45efb837d8df521e4dd715eb180e559ee7c3ce0088bdd25f506084cec"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\standalone-smoke.json",
+    "bytes": 5484,
+    "sha256": "39d291891d3d3608a3d5e77b293073011238602584736bb444ea59d03be015ca"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-run.log",
+    "bytes": 1598,
+    "sha256": "729b7b9d40353891a0d3ccd4c1af09d9153adc893c22078c6c31ab3cc6954555"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\candidate.json",
+    "bytes": 4576,
+    "sha256": "eab63626caa566b504aca767cc1d76c59caf00593d12315cf5f5a5517ee93cf0"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\errors.json",
+    "bytes": 14251,
+    "sha256": "411fe40726ab86177b4fa560cd189d7952dbb7b4a95fccc72790c12c21380829"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\freeze.json",
+    "bytes": 2318,
+    "sha256": "407a579f769b12191ad8c7febf2aaff3dd97029a918699f13a4e49abdd1277a1"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\grid-predictions.jsonl",
+    "bytes": 1000725,
+    "sha256": "131f11639b415fd28c20c2ca8b3e8b4507c31b77c6f9386a1fc0629a2e6fc4b1"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\predictions.jsonl",
+    "bytes": 75651,
+    "sha256": "c7afafa81d4df25575c27b1a4ef4cbd76b2f3c24898738a31dceab24303624cf"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\backend\\app\\nlp\\__init__.py",
+    "bytes": 74,
+    "sha256": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\backend\\app\\nlp\\encoder.py",
+    "bytes": 5108,
+    "sha256": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\backend\\app\\nlp\\model-lock.json",
+    "bytes": 2891,
+    "sha256": "42ca80a246b220a8e596bb484f3f27abfe5d7fbc2244548937654f3a6eed55e7"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\backend\\app\\nlp\\policy.py",
+    "bytes": 4242,
+    "sha256": "27b8583aa751ffe34aa5776b3221ca03ffa388e88cb17401e993fd81ba4db305"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\backend\\app\\nlp\\preprocess.py",
+    "bytes": 565,
+    "sha256": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\backend\\app\\nlp\\ranking.py",
+    "bytes": 3625,
+    "sha256": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\backend\\app\\nlp\\rules.py",
+    "bytes": 3085,
+    "sha256": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\backend\\app\\nlp\\service.py",
+    "bytes": 7397,
+    "sha256": "33503d3baf5351b3d8ee7e676842bd49f368b60aee893c330c06eb462124a2da"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\backend\\app\\schemas\\nlp.py",
+    "bytes": 1199,
+    "sha256": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\configs\\nlp-rules-v1.json",
+    "bytes": 4248,
+    "sha256": "dd1c380de255c8b1a86766e117f700e97e38fbf5973670118124ed55b9e3f04e"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\configs\\policy-v1.json",
+    "bytes": 6923,
+    "sha256": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\configs\\references-v1.json",
+    "bytes": 20620,
+    "sha256": "d135cc094092c2137ce8b8fc6dd043d4e6975d0364dcd2eaad9ac74cc13bc523"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\runtime-snapshot\\configs\\taxonomy-v1.json",
+    "bytes": 1678,
+    "sha256": "ac1aef6d1fa237567339f38793f62f3634ad7843ac51c8d839c640defcb459d6"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\selection-protocol.json",
+    "bytes": 847,
+    "sha256": "ef9fde2747bf283bec1895e915e0226854f534d7b75727094ea78ffb3d042ff3"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\summary.json",
+    "bytes": 11597,
+    "sha256": "194382d8bf86407ceed9250c9ed27b4cd0c722d72cb3ae39f5edf979b68e4c59"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\threshold-grid.csv",
+    "bytes": 740,
+    "sha256": "23980a9f9323225a7c7874651622bed22bceb8cc8d6792065951f4d065f44bc7"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P2-02-04\\validation-v1\\threshold-grid.json",
+    "bytes": 20334,
+    "sha256": "0aac18cd2bac599548cc51987f9199bde6dbc34c5c733209252dbc199ed0a06f"
+  },
+  {
+    "path": "helpdesk\\scripts\\run-nlp-validation.py",
+    "bytes": 15205,
+    "sha256": "a15d59765e05f0e0720e301094328f7577b93b226617eb7e4e790528ea4063e0"
+  },
+  {
+    "path": "helpdesk\\scripts\\verify-nlp-stage.py",
+    "bytes": 8392,
+    "sha256": "d7edf2f72f98aee34564f41438595fa0a7658ac9c2c209cb70a66d3b9c9f2d1c"
+  },
+  {
+    "path": "helpdesk\\tests\\test_nlp_service.py",
+    "bytes": 12764,
+    "sha256": "ed946a5bf8dee9cecf8ccf1accae0a9d84562adb499d6c5a5af10289ce074c6f"
+  },
+  {
+    "path": "research\\10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md",
+    "bytes": 86995,
+    "sha256": "b158159ef88d9008bd1a77a89960428b134bc64e0604e390aa2d49186d16a2f6"
+  }
+]

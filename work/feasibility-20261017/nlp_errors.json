@@ -1,0 +1,207 @@
+[
+  {
+    "text": "Ổ SSD không xuất hiện trong BIOS sau khi khởi động.",
+    "method": "max_reference",
+    "id": "P097",
+    "split": "test",
+    "raw_category": "SOFTWARE",
+    "category": "OTHER",
+    "score": 0.39923781156539917,
+    "margin": 0.09554880857467651,
+    "skills": [
+      "APP_SUPPORT"
+    ],
+    "flags": [
+      "LOW_SCORE"
+    ],
+    "auto_pass": false,
+    "tokens": 15,
+    "gold_category": "HARDWARE",
+    "gold_review": false,
+    "gold_skills": [
+      "PC_HARDWARE"
+    ]
+  },
+  {
+    "text": "User của tôi báo disabled trên màn hình đăng nhập.",
+    "method": "max_reference",
+    "id": "P113",
+    "split": "test",
+    "raw_category": "HARDWARE",
+    "category": "HARDWARE",
+    "score": 0.5803639888763428,
+    "margin": 0.04020702838897705,
+    "skills": [
+      "PC_HARDWARE"
+    ],
+    "flags": [],
+    "auto_pass": true,
+    "tokens": 13,
+    "gold_category": "ACCOUNT_ACCESS",
+    "gold_review": false,
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ]
+  },
+  {
+    "text": "Tôi muốn đăng ký nghỉ phép tuần sau.",
+    "method": "max_reference",
+    "id": "P142",
+    "split": "test",
+    "raw_category": "ACCOUNT_ACCESS",
+    "category": "ACCOUNT_ACCESS",
+    "score": 0.5025389790534973,
+    "margin": 0.09162598848342896,
+    "skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "flags": [],
+    "auto_pass": true,
+    "tokens": 11,
+    "gold_category": "OTHER",
+    "gold_review": true,
+    "gold_skills": []
+  },
+  {
+    "text": "Ổ SSD không xuất hiện trong BIOS sau khi khởi động.",
+    "method": "mean_top3",
+    "id": "P097",
+    "split": "test",
+    "raw_category": "SOFTWARE",
+    "category": "OTHER",
+    "score": 0.32526645064353943,
+    "margin": 0.037724077701568604,
+    "skills": [
+      "APP_SUPPORT"
+    ],
+    "flags": [
+      "LOW_SCORE"
+    ],
+    "auto_pass": false,
+    "tokens": 15,
+    "gold_category": "HARDWARE",
+    "gold_review": false,
+    "gold_skills": [
+      "PC_HARDWARE"
+    ]
+  },
+  {
+    "text": "Nhờ cài ứng dụng ký số được bộ phận IT phê duyệt.",
+    "method": "mean_top3",
+    "id": "P102",
+    "split": "test",
+    "raw_category": "ACCOUNT_ACCESS",
+    "category": "OTHER",
+    "score": 0.29924216866493225,
+    "margin": 0.021857023239135742,
+    "skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "flags": [
+      "LOW_SCORE",
+      "LOW_MARGIN"
+    ],
+    "auto_pass": false,
+    "tokens": 16,
+    "gold_category": "SOFTWARE",
+    "gold_review": false,
+    "gold_skills": [
+      "APP_SUPPORT"
+    ]
+  },
+  {
+    "text": "User của tôi báo disabled trên màn hình đăng nhập.",
+    "method": "mean_top3",
+    "id": "P113",
+    "split": "test",
+    "raw_category": "HARDWARE",
+    "category": "OTHER",
+    "score": 0.5057619214057922,
+    "margin": 0.004606485366821289,
+    "skills": [
+      "PC_HARDWARE"
+    ],
+    "flags": [
+      "LOW_MARGIN"
+    ],
+    "auto_pass": false,
+    "tokens": 13,
+    "gold_category": "ACCOUNT_ACCESS",
+    "gold_review": false,
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ]
+  },
+  {
+    "text": "Tên miền phần mềm nội bộ phân giải sang địa chỉ máy chủ cũ.",
+    "method": "centroid",
+    "id": "P089",
+    "split": "test",
+    "raw_category": "SOFTWARE",
+    "category": "OTHER",
+    "score": 0.3644500970840454,
+    "margin": 0.019536375999450684,
+    "skills": [
+      "APP_SUPPORT"
+    ],
+    "flags": [
+      "LOW_SCORE",
+      "LOW_MARGIN"
+    ],
+    "auto_pass": false,
+    "tokens": 17,
+    "gold_category": "NETWORK",
+    "gold_review": false,
+    "gold_skills": [
+      "DNS_CONNECTIVITY"
+    ]
+  },
+  {
+    "text": "Ổ SSD không xuất hiện trong BIOS sau khi khởi động.",
+    "method": "centroid",
+    "id": "P097",
+    "split": "test",
+    "raw_category": "SOFTWARE",
+    "category": "OTHER",
+    "score": 0.3089573383331299,
+    "margin": 0.007994234561920166,
+    "skills": [
+      "APP_SUPPORT"
+    ],
+    "flags": [
+      "LOW_SCORE",
+      "LOW_MARGIN"
+    ],
+    "auto_pass": false,
+    "tokens": 15,
+    "gold_category": "HARDWARE",
+    "gold_review": false,
+    "gold_skills": [
+      "PC_HARDWARE"
+    ]
+  },
+  {
+    "text": "Nhờ cài ứng dụng ký số được bộ phận IT phê duyệt.",
+    "method": "centroid",
+    "id": "P102",
+    "split": "test",
+    "raw_category": "ACCOUNT_ACCESS",
+    "category": "OTHER",
+    "score": 0.35107335448265076,
+    "margin": 0.028531938791275024,
+    "skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "flags": [
+      "LOW_SCORE",
+      "LOW_MARGIN"
+    ],
+    "auto_pass": false,
+    "tokens": 16,
+    "gold_category": "SOFTWARE",
+    "gold_review": false,
+    "gold_skills": [
+      "APP_SUPPORT"
+    ]
+  }
+]

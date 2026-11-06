@@ -1,0 +1,207 @@
+[
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\assignment_experiment.py",
+    "bytes": 13662,
+    "sha256": "201cfdfe3926e9a4d530f92d13ba3b02a4c8c0a2d6e99e9bece9d7e61c51e474"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\assignment_outcomes.json",
+    "bytes": 1083838,
+    "sha256": "d0637529077e09148b2135a247714259fd6e294079bb2501f11b4d7d9d5ad5c0"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\assignment_results.json",
+    "bytes": 24587,
+    "sha256": "e32b2d2496b44a85908f1fb8aa6c4347e449efd68656856a887a248e9beb1de0"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\assignment_run.log",
+    "bytes": 24770,
+    "sha256": "de80dc2b81e5acf47917e4cbe014837433fd488eee1cd95a947ffa5f94169655"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\assignment_snapshots.json",
+    "bytes": 317237,
+    "sha256": "47eef3e61649834ac3097467c7256d8be0c91d9531ad1f6a1d9972ea9aaf97f9"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\build_dataset.py",
+    "bytes": 14895,
+    "sha256": "65bab9b9fb7fbb8bc73ff9e59fd776d50d6dc921be15c9ea7913ced38686c5ad"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\build_report.py",
+    "bytes": 54850,
+    "sha256": "24b4b45ed8114fec13b011b78c97332ff8bd100a6587a22cd41e168cd4ffdd10"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\check_deliverables.py",
+    "bytes": 1812,
+    "sha256": "37a57dcb3512e72239acb28ff6723c4c4f51070891ee3b440d8fe1664d631934"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\dataset.json",
+    "bytes": 71437,
+    "sha256": "8dd0021fc83da3d825b681d4f37f305e86364742eddfccca12f3f6c8b9ac0477"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\duration_sensitivity.json",
+    "bytes": 33291,
+    "sha256": "9b9ce3520d723789e2a1062c2bc38b4a7730e07b59382be0fa6a5dc3472f1c46"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\edge_verification.py",
+    "bytes": 1241,
+    "sha256": "ce9c0bead59cde0e4494cfca3581292c058c30c599d294450cfca47d32b85167"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\edge_verification_results.json",
+    "bytes": 509,
+    "sha256": "f6083245ef3ba63697845423260d41a1a55fa97e1fbf883a87d4dc15b20d1d97"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\embeddings.npy",
+    "bytes": 230528,
+    "sha256": "1aff9788224d6048bff28a30b8574fb919762af421e9c9e1d9e96765848daaab"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\environment.json",
+    "bytes": 227,
+    "sha256": "d0f1e519cbd9ad57878ab684b6a38230a221f53e137b5b8c695e6d2a35e29c95"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\existing_document_hashes.json",
+    "bytes": 708,
+    "sha256": "4d7efddfa558852ab5d678084e89db34f66cea58298db002ff0454f86cd3c984"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\experiment_manifest.json",
+    "bytes": 2299,
+    "sha256": "1f8aaf3f10a19608662b8eb906f739dac9fc2bc5d852ef6f4d091a6ab35973c7"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\fetch_model.py",
+    "bytes": 2829,
+    "sha256": "e000b4c7e1f28b0b2958ceafd0a6b12ada370117e17248e30156330849f31b63"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\guard_experiment.py",
+    "bytes": 3772,
+    "sha256": "68a59213296ce5d57ab66c0b75290aed9105994505220f99191cd37712ddccff"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\guard_run.log",
+    "bytes": 5638,
+    "sha256": "2944053e6f90c640cb98317af48a45ab8333b5bdc9026fcc5e0369502ba46b70"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\guarded_assignment_outcomes.json",
+    "bytes": 890573,
+    "sha256": "6971b5ca034f5109b2023f3f93df555478d8b987a3cce6f857a9714b91319fb0"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\guarded_assignment_results.json",
+    "bytes": 5783,
+    "sha256": "8b525605e82d67517a3ae8f73501d6a3d1aa5cf05bbe6175d4bd86dcfe01bcb6"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\locked_nlp_config.json",
+    "bytes": 1552,
+    "sha256": "a58157e5cc9346e28ed45ed257590933db6c339636a645c53b3deafe5b78c74c"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\model_download_verified.log",
+    "bytes": 1358,
+    "sha256": "5e4b762b89c3236cfe8d2b17db7882e7a3b196e026c6db74fc6879af5ba71b66"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\model_manifest.json",
+    "bytes": 1356,
+    "sha256": "c74300b2ed59835ef12a51b4b6e51d0a2e5b97b9e004b2ae796f7d1e9c56d6d3"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\nlp_errors.json",
+    "bytes": 4900,
+    "sha256": "07a337869b48dee4f433accf580b84b1295efa5438312922d0906efd23abde4e"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\nlp_experiment.py",
+    "bytes": 9523,
+    "sha256": "888be342e403764d63a53990400584e9cb67c9fe52dd2771933b94831edba3d8"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\nlp_predictions.json",
+    "bytes": 80033,
+    "sha256": "b98e95e7e6c8ddd5e8d5a6dba4c2177703f62ebecb14b15234a525ebda13f581"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\nlp_results.json",
+    "bytes": 4920,
+    "sha256": "424ddaccaaac18bad685116fd9cbccd1dbbfc4914b3acbe8f8394255f0de780e"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\nlp_run.log",
+    "bytes": 4922,
+    "sha256": "128ab42428f3f1b78e848c461ffe2fa9e9a19456d01aba263458e4faa673aad8"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\nlp_validation_grid.json",
+    "bytes": 15539,
+    "sha256": "2e2f3e88d103b6e2c10b980130b6b2c80894a86ca6f07d95408d00aea51550ba"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\pipeline_and_verify.py",
+    "bytes": 7799,
+    "sha256": "5291292dfb534bbaf0b4982f4e331b9cf852988ef9503bbd158cae62731a2580"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\pipeline_outcomes.json",
+    "bytes": 36123,
+    "sha256": "456dd8c9a7584b14a8d158a3e2498e5d91cf203a20fd41df549bdf6770bd1352"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\pipeline_results.json",
+    "bytes": 5016,
+    "sha256": "be60fc78f44a5fadb66eae8981c1c91426b2a8939243e74fe1bcd47628d7c710"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\pipeline_run.log",
+    "bytes": 5449,
+    "sha256": "d0ee7ec5ae89f0de29c5de114f608c3f54e0ce2bfd0887e6d094651269f76514"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\queue_candidate_experiment.py",
+    "bytes": 2143,
+    "sha256": "61c5d14a11b29c289a29ce0aac8387154229357aeb998c63f7cb6c818cdb0229"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\queue_candidate_guarded_outcomes.json",
+    "bytes": 59270,
+    "sha256": "ebbd68616e4aaff5f333754f1c4aada22d6aace8975a47e8d5103ca28ae3f59d"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\queue_candidate_raw_outcomes.json",
+    "bytes": 74610,
+    "sha256": "322f3d218af52b6bd1f4ca67d145231701a0651cd58dc6046e1f896e8b61081a"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\queue_candidate_results.json",
+    "bytes": 10039,
+    "sha256": "32de104a0b87cfea46ea03bcc328af5f7d3bb381c4c2d9dab95b56c1293ff44f"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\queue_candidate_run.log",
+    "bytes": 10041,
+    "sha256": "4b7d98f56394648f64302b82c412f73b451bb91d62674bc5e6c1c8a54ec07cb7"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\verification_queue_results.json",
+    "bytes": 4691,
+    "sha256": "186729516216fb078ddae758523614f78e3e10390f77267314afa56b93be5e26"
+  },
+  {
+    "path": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\verification_results.json",
+    "bytes": 4671,
+    "sha256": "9094d4ade2f294716d5fd970ee3968b771eaadad62922e77e3509a04d730dc56"
+  }
+]

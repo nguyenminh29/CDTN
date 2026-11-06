@@ -1,0 +1,262 @@
+[
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\00_Muc_luc_va_Doi_chieu_BM02.md",
+    "sha256": "1C98537E55F35EC7DD325134CCAA10E73AEE32ABB8B65B78B04651F7C8BDD830"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\01_Nghiep_vu_Use_Case_UI_UX.md",
+    "sha256": "C6D25F8A36E6A67343EAB824297D2E3375AB08DAEDAF89C71A3EDFC31A32F066"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\02_Kien_truc_Du_lieu_API.md",
+    "sha256": "96292A7993E82CCDCD7FD9A61AAB5C34601D730E27A42298489B61EBF9B969E5"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\03_NLP_Service.md",
+    "sha256": "022BEE06EDA7A6CDA6690A73BF83641730A4A024D33F2F923FA290D89526223A"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\04_Assignment_Engine_OR_Tools.md",
+    "sha256": "A3E679AA904812E49898AB601534068391B49499BFD53565A7CF6F29493E2042"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\05_Kiem_thu_Thuc_nghiem_Tien_do.md",
+    "sha256": "4A4C193F4A915DDF3D5736F11816E7D36AA3E321824D23989207E6C864FC123E"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\07_Phan_tich_kha_thi_NLP_OR_Tools_va_Sandbox_CHO_DUYET.md",
+    "sha256": "CEE10275DA041930BDB2CEBCE4DC5CAA8BD92EC4793A1034C436C80F613CE071"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\09_Thiet_ke_Ky_thuat_Chi_tiet_PoC.md",
+    "sha256": "52CF46BCD4CD3F9E3233D1FEB0E8B377E2E60EA9AF9B16BF6DCE22FD308F821F"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md",
+    "sha256": "BA56FDDEA2ED134090A6B0568744C47A6FE541B921767C378DD0F83FEF128FCC"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\README.md",
+    "sha256": "98A306CD1E029AC1504FE550475DB05664B29E29C1CD08A1D0C4A9DB5DDE8204"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\START_HERE.md",
+    "sha256": "374270ED5A6D3B1782F93314DFB23A0289470B3D40503A3E08844FC570A2D651"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\01_NEN_TANG_OR_TOOLS.md",
+    "sha256": "61D19150B960A2BD240176E91ED7DB71EB922A8315E07B85172C0C48CEFDA027"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\02_CAU_HOI_TU_KIEM_TRA.md",
+    "sha256": "FC8C14F9BD660DDEF6131A2A18E522314C19A3839938F4F6C3AE4DFA0D0F37A6"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\03_DAP_AN_TU_KIEM_TRA.md",
+    "sha256": "F1017650839864246DBC0E62AE1EEE9153B05A52809041D68C33204BF4A9EAD6"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\BONUS_STATUS.md",
+    "sha256": "C01F8F5B9497593F108AD53258D7C6009922B019DF86EADD77C84232E09E3EFF"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\bonus_status.py",
+    "sha256": "9440A4532C3D4D4D1DD90A38457003787B365BFE5CF4D22743B6A1DEAB187BDA"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\CHAY_LABS.ps1",
+    "sha256": "36AF3ABDD7B5B85860A07E24278E1B1FCA98EBC9F2F4030739B909153094CC17"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\KET_QUA_DA_CHAY.md",
+    "sha256": "60E889F20ECCE93F13F6044F13B1506E42DBFFE99E624EFD5F5FCE05C9C2BC71"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\MANIFEST.json",
+    "sha256": "7410A25F97FC1658F9276270C1C16CE45E7083AF01EDEADF193880671EBF256E"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\README.md",
+    "sha256": "C1B2D6CC8511C5DE863586CE539065496BB49C5D948378AEEF0694EA8F83AFDB"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\requirements.txt",
+    "sha256": "672C02EA3F723BEA4A8E39643CAAB8C57C513418C812767096EBED55224240CF"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\run_all.py",
+    "sha256": "0CEAA748280012D4E7758E907AEC9418F52E58F5926966D42C2D67E2C1102AB8"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\lab_01.json",
+    "sha256": "829A36F967481F278C0F9A8ABB3EB9699D21130BF0E2CA1F6AD0C7A5AC781219"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\lab_02.json",
+    "sha256": "5CF7D500CAAF5F8C57B391018E34F5BC92B7F4B3D59996F6119445381AF7846D"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\lab_03.json",
+    "sha256": "8CC20994BC174DF3AE5C5ABE471D157EBA22D83420B548638FABDFD3AB45ADFA"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\lab_04.json",
+    "sha256": "A8DA1AD0DF3572D212FE768A20ECDFCEA9A49B7B4A96971F8F1E8E4257926A2F"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\lab_05.json",
+    "sha256": "731735CC65244571A11C42B0075698A0F1931D38F646092C9330C3AE2BFB3260"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\lab_06.json",
+    "sha256": "7F3A9E6860449BAEB1E6F7F4748F9E48C38DF30A593E5C41D435030138B6AA4F"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\lab_07.json",
+    "sha256": "208108D6E646CB679C84A90FD504170BEDDEEF373418DCA6DE055B7F8B2E9124"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\lab_08.json",
+    "sha256": "ACD9C10313FEB87996108D2D790F9F9995D2BF82E8F81D859366A5647374375B"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\lab_09.json",
+    "sha256": "41324B0D91D628FD35BD821EEF20816AE01BD272637E20AA7AC417095BFD9C8F"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\lab_10.json",
+    "sha256": "398225E815E43B80FD8E732168B3A5FBD1A836AE42205043699FA9B2CC677DCD"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\lab_bonus_status.json",
+    "sha256": "42BFF86261BF43C73FC1D293C7766E4E618236D9BD529F05362BB9BA4B062002"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\summary_all.json",
+    "sha256": "8018F75B12A1EA711D83A41D3B1E4728A1E06EE8A54E84D5A2A97397A4652034"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\tinh_tay_tong_hop.json",
+    "sha256": "676A3F48A3590D89624EA2E19731D8ED42FD71D3525205175F723AB139C164E1"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\01_bien_nhi_phan\\lab.py",
+    "sha256": "B2E235E05FD6B437563AB98E287F02A3159CF525C7C074CBA4194E8427E94766"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\01_bien_nhi_phan\\LOI_GIAI.md",
+    "sha256": "F9AD6F4316A1EF39639614A60A7202C7B47B43B3C492FBF6C507A24C0F217A45"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\01_bien_nhi_phan\\README.md",
+    "sha256": "9DDBD83A63037C701A6C5421D7F0258EC51CAB57E89DFA9E4261248E51281D8B"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\02_dieu_kien_bat_buoc\\lab.py",
+    "sha256": "9B6EB11A4815E9CDB33BD011468C5DC1ECAECEB3A4B381F25E92C4C17772A1E7"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\02_dieu_kien_bat_buoc\\LOI_GIAI.md",
+    "sha256": "517A0A8994E6B09CC8677E901DF02EED8624DAFFDA1BDA05B139FAB168E19938"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\02_dieu_kien_bat_buoc\\README.md",
+    "sha256": "06FE2738FCD7761C99C4CB48CB5D1BB031707EC0570F7A818FEA01A15AC36B87"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\03_phut_so_viec_va_chua_giao\\lab.py",
+    "sha256": "69CBCF1F693D0C1D8B80A770A030FAB0902D50DCC51BF483BB5D931441AEFEA5"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\03_phut_so_viec_va_chua_giao\\LOI_GIAI.md",
+    "sha256": "6800F3A24FDCF32CC5E1A3EF73FBD6C44F53DCDE506593C97DF2FD612EB5A361"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\03_phut_so_viec_va_chua_giao\\README.md",
+    "sha256": "F05A53BDF3642476A616D4030060053222AA9C9ED53211EC3EDDEF2A24EE3A36"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\04_batch_va_greedy\\lab.py",
+    "sha256": "97C2F9091DF68253EDB0AACEEE9AB5F06B67BB7FC0F0B835F9B72CA243B534A8"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\04_batch_va_greedy\\LOI_GIAI.md",
+    "sha256": "9C03322DAC15C104CE49ECDA111977D178AC82B0437D0AC0A3132EC5279B9487"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\04_batch_va_greedy\\README.md",
+    "sha256": "170C8C7EDBF0648DD5C09FDE74C7AB7F108931A5B02211443B2EAFEF0F0AA8FB"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\05_skill_cost_va_so_nguyen\\lab.py",
+    "sha256": "03BD5567813E203F09144B6656C094447B5DCC11044631B2AEF1D024F30E9740"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\05_skill_cost_va_so_nguyen\\LOI_GIAI.md",
+    "sha256": "B674793C1377EBD7A946D640769A569E3CF64FA2FDE419C24AF93C60181AEC12"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\05_skill_cost_va_so_nguyen\\README.md",
+    "sha256": "77050890B65E68F34915C098768F4841ECBEA3515D2550622DDC5345A56E1406"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\06_can_bang_tai\\lab.py",
+    "sha256": "F47E582CAF83243F8C4FD94A47A6D11A11C58A6492CA504872F574D7B342FB92"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\06_can_bang_tai\\LOI_GIAI.md",
+    "sha256": "83DC56AF7A293A13505A588A6280A2378BC2411396B3410DE1F88F7D41EA6B5D"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\06_can_bang_tai\\README.md",
+    "sha256": "B5E5B8E558E659770896726A449A3DAD30783217448D5B309F5ACC8DFF14D78F"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\07_uu_tien_trong_so\\lab.py",
+    "sha256": "422C3B925B8E01D22B91DB51D292C1A52FBD8A166DFECAD8264B97BD848FE212"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\07_uu_tien_trong_so\\LOI_GIAI.md",
+    "sha256": "68E00D3BFC90D560BF39DD8B97E9F14DEB74B4DB7844FA97AD677B1EC0E0ED9E"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\07_uu_tien_trong_so\\README.md",
+    "sha256": "F6884397A825EA0E1F962E0621ABBDC5239B46BBCD66FB51B480A548C60AC8E7"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\08_he_so_M\\lab.py",
+    "sha256": "810CAB779B6F35D113F2DEA1581771D7953F84848C8FF47CEE60673D2603E8AC"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\08_he_so_M\\LOI_GIAI.md",
+    "sha256": "FB4C6D08C2705AD375DB2B12E2321639BD95100D89DF3735A2D19F679F322D31"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\08_he_so_M\\README.md",
+    "sha256": "310A887446F51B364D9235C29F0D9A748FC5960DB0A7D09D2E527B57FFE6016F"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\09_sla_risk_proxy\\lab.py",
+    "sha256": "DE3EDF7A0ABA0BDBF21CCC60011D87525C1DDF509FAF57C0B415BDC329CAAC93"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\09_sla_risk_proxy\\LOI_GIAI.md",
+    "sha256": "03580DCB7BA10DBB1C1854743459363A5E9E44D33719025625F1D2D0C8A63999"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\09_sla_risk_proxy\\README.md",
+    "sha256": "0150F55842606D51326934DD18F979EEB6CB4D112FFAF3820BE46E7C6E7C2ADB"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\10_deadline_theo_hang_doi\\lab.py",
+    "sha256": "3C16BAB248A7E0FB47638A626DDF953AD69C0263DA4926FFF82C851EA150A6A5"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\10_deadline_theo_hang_doi\\LOI_GIAI.md",
+    "sha256": "BDCAB469574842E099D5B204825660A271CB77F1E5BAEEE715EE7990ADFCBB4F"
+  },
+  {
+    "path": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\10_deadline_theo_hang_doi\\README.md",
+    "sha256": "A51B14B76F8D992DF08A1F5D50BB66B7C768D26F4CF74E1CC181059764991E70"
+  }
+]

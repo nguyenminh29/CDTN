@@ -1,0 +1,44 @@
+{
+  "config": {
+    "priority_weights": {
+      "P2_HIGH": 9,
+      "P3_MEDIUM": 3,
+      "P4_LOW": 1
+    },
+    "alpha": 1,
+    "beta": 2,
+    "gamma": 2,
+    "ratio_scale_Q": 1000,
+    "risk_scale_minutes_H": 240,
+    "risk_threshold": 250,
+    "block_sla_risk": true,
+    "max_rebuilds_per_wakeup": 2,
+    "time_limit_seconds": 2.0,
+    "search_workers": 1,
+    "seed": 20261105,
+    "objective": "M*U+V",
+    "M_rule": "bounded_V_max_plus_one",
+    "deadline_hard_constraint": false
+  },
+  "ortools_version": "9.15.6755",
+  "scenario_sha256": "3a59d59282320b0346df43d3cac1c3a3472ba550ec5b62dff0a4e5a52e67260e",
+  "policy_sha256": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+  "files_sha256": {
+    "backend/app/assignment/__init__.py": "d158da9bbaf7db5299622e7d521a484acc75e38e75f0d723b64ba0b3eb745e7f",
+    "backend/app/assignment/baselines.py": "fb1f18acf8a9a47c578cbe54faa6b4318d0ac372a237559a3b34d606f62b7e13",
+    "backend/app/assignment/cpsat.py": "4a5593dbbadd02a85b44ed274a3e23f2c63f9c2fc2283007e1bc4d4a4c2627cb",
+    "backend/app/assignment/engine.py": "47e7c15fd4f87451777d9933a4c8be3ba5c3fc029e060d256c28408af1274496",
+    "backend/app/assignment/sla.py": "7964c7028e1004c42ede8e756462a14dbd003e42a4da908a9b5acde18b61027e",
+    "backend/app/assignment/snapshot.py": "5e17d72dbeed03969b5d23d43e062fe61dba79af226ff4c67064dc9ba8fae8f2",
+    "backend/app/assignment/validator.py": "55799acfbe8ff6f5a6ad32aa54e39b2fde551e301dffb1dbcbcc60bbac15f4bf"
+  },
+  "outputs_sha256": {
+    "comparisons.json": "644ddc784f036eede18f557cc69f392685c549994cc0adb6d63e5f851763c4b5",
+    "development-counterexamples.json": "e0fa2eb14c0d571b5e587a66ab5f19ea0c1bca3c35230ade4a181efd7b40c5b9",
+    "oracle-checks.json": "4bd83f58e6a786a47561bf0b7c3021f80c588670c513315baa6a92259d3fb41a",
+    "outcomes.json": "58494519264c6fcfa330ef029a8330eaa1a7f0ca6b8f932b6cdf7c958a2d2874",
+    "sensitivity.json": "cfb144c3b2abfbc66fa15749dac62df2640cc659acf74c8a183b02367568e1e9",
+    "snapshots.json": "ef17b8f1435eee5fdc49594103c0a1b39b205efefbdc024d5821c771325cc751",
+    "summary.json": "f42db0282e48316bc16eabf57e2f3df0a19bfee2e7bab5f94afab6f08c1bd71f"
+  }
+}

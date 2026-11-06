@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-04",
+  "reviewedActiveProjectChatCount": 5,
+  "remainingActiveProjectChats": [
+    {
+      "id": "01a14910-90f4-7431-9c5e-08f25dcef3dc",
+      "title": "Phân tích và làm rõ bài toán BA"
+    }
+  ],
+  "archiveChecks": [
+    {
+      "title": "Chức năng OR Tools",
+      "id": "6acefc1b-5594-83ec-820a-861fbc7ed2cd",
+      "absentFromActive": true,
+      "presentInArchived": true
+    },
+    {
+      "title": "Lập kế hoạch triển khai",
+      "id": "6acf0a59-fc7c-83ec-a263-892a16d6e263",
+      "absentFromActive": true,
+      "presentInArchived": true
+    },
+    {
+      "title": "Tạo folder quản lý file",
+      "id": "01a148c1-4d1c-7720-9890-f87d23eeacf3",
+      "absentFromActive": true,
+      "presentInArchived": true
+    },
+    {
+      "title": "Tìm lệnh cài OR-Tools",
+      "id": "01a1491f-d6a4-71c1-93b6-145c123c5e0e",
+      "absentFromActive": true,
+      "presentInArchived": true
+    }
+  ],
+  "handoff": {
+    "path": "research/START_HERE.md",
+    "exists": true,
+    "localLinksValid": true,
+    "readmeLinksHandoff": true
+  },
+  "noConversationPermanentlyDeleted": true,
+  "noProjectSourcesDeleted": true,
+  "outsideProjectChatsUnchanged": true
+}

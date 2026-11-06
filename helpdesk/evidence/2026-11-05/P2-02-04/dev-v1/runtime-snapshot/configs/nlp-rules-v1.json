@@ -1,0 +1,120 @@
+{
+  "version": "nlp-rule-v1",
+  "source_split": "dev",
+  "taxonomy_version": "taxonomy-v1",
+  "provenance": "Authored from foundation-v1 dev inputs/labels and doc01/doc03; no validation/test text used to write rules",
+  "negation_policy": "Match clauses separately; preserve failure negation; exclude explicit healthy/not-applicable mentions. This dictionary is incomplete, not general negation understanding.",
+  "tasks": [
+    {
+      "task": "LAN_CONNECTION",
+      "patterns": [
+        "\\b(?:lan|ethernet|tcp/ip|subnet|ipv6|gateway v6)\\b|cáp mạng|cổng mạng|đèn link"
+      ],
+      "exclude": [
+        "(?:không|chưa) (?:dùng|sử dụng|cần).*\\b(?:lan|ethernet)\\b",
+        "\\blan\\b.*(?:bình thường|hoạt động tốt)"
+      ]
+    },
+    {
+      "task": "VPN_ACCESS",
+      "patterns": [
+        "\\bvpn\\b|đường hầm"
+      ],
+      "exclude": [
+        "(?:không|chưa) (?:dùng|sử dụng|cần).*vpn",
+        "vpn.*(?:bình thường|vẫn hoạt động|hoạt động tốt)"
+      ]
+    },
+    {
+      "task": "DNS_RESOLUTION",
+      "patterns": [
+        "\\bdns\\b|nxdomain|phân giải tên|tra cứu tên"
+      ],
+      "exclude": [
+        "(?:không|chưa) (?:dùng|sử dụng|cần).*dns",
+        "dns.*(?:bình thường|hoạt động tốt)"
+      ]
+    },
+    {
+      "task": "PRINT_DEVICE",
+      "patterns": [
+        "máy in|\\bduplex\\b|kẹt giấy|cảm biến (?:giấy|nhãn)|print(?:er)?"
+      ],
+      "exclude": [
+        "print spooler|spooler|máy in.*(?:vẫn tự in|hoạt động tốt|bình thường)",
+        "không (?:dùng|sử dụng).*máy in"
+      ]
+    },
+    {
+      "task": "OS_SUPPORT",
+      "patterns": [
+        "\\bwindows\\b|bitlocker|\\bdriver\\b|spooler|hệ điều hành"
+      ],
+      "exclude": [
+        "windows.*(?:bình thường|hoạt động tốt)"
+      ]
+    },
+    {
+      "task": "ACCESS_PERMISSION",
+      "patterns": [
+        "\\bacl\\b|inheritance|nhóm (?:quyền|readonly)|vai trò|phiếu phê duyệt|quyền (?:đọc|xem)|cấp quyền"
+      ],
+      "exclude": [
+        "quyền.*(?:đã xác nhận|đã được xác nhận).*outlook"
+      ]
+    },
+    {
+      "task": "COLLAB_SERVICE",
+      "patterns": [
+        "\\bteams\\b|lịch (?:cộng tác|họp)|lời mời họp|cuộc họp|timezone"
+      ],
+      "exclude": [
+        "không (?:dùng|sử dụng).*teams"
+      ]
+    }
+  ],
+  "signals": {
+    "out_of_scope": {
+      "patterns": [
+        "căn tin|suất ăn|thực đơn|điều hòa|máy lạnh|cơ sở vật chất|hoàn ứng|vé.*công tác"
+      ]
+    },
+    "ambiguous": {
+      "patterns": [
+        "chưa rõ (?:lỗi|thiết bị|nguyên nhân)|không biết (?:lỗi|thiết bị)|chưa có thông báo lỗi"
+      ]
+    },
+    "incomplete": {
+      "patterns": [
+        "thiết bị.*(?:có vấn đề|trục trặc).*chưa rõ|chưa (?:cung cấp|khai) (?:phạm vi|mức độ)|^mô tả: (?:lỗi|hỏng|giúp tôi|giúp với)$"
+      ]
+    },
+    "multi_issue": {
+      "patterns": [
+        "hai (?:sự cố|vấn đề|việc) (?:độc lập|riêng)|đồng thời.*(?:thư gửi|thư.*trả lại)|bàn phím.*gãy.*thư"
+      ]
+    },
+    "critical": {
+      "patterns": [
+        "(?:toàn công ty|toàn bộ công ty|mọi nhân viên).*(?:không|gián đoạn|ngừng|mất|bị.*từ chối)",
+        "(?:ransomware|nghi.*(?:mã hóa|mất dữ liệu|rò rỉ)|dữ liệu.*(?:biến mất|bị mã hóa))"
+      ],
+      "exclude": [
+        "không (?:có|phải).*ransomware|không.*mất dữ liệu|toàn công ty.*(?:bình thường|hoạt động tốt)"
+      ]
+    },
+    "urgency_low": {
+      "patterns": [
+        "không gấp|chưa gấp|không khẩn cấp|có thể (?:chờ|đợi)"
+      ]
+    },
+    "urgency_high": {
+      "patterns": [
+        "đang bị chặn|không (?:có|còn) (?:workaround|đường truy cập thay thế|cách.*thay thế)|không thể tiếp tục công việc"
+      ],
+      "exclude": [
+        "không bị chặn|vẫn làm việc|vẫn tiếp tục"
+      ]
+    }
+  }
+}

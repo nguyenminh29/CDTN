@@ -1,0 +1,81 @@
+{
+  "result": "PASS",
+  "engine_version": "assignment-p3-v1",
+  "scenario_count": 16,
+  "not_engine_acceptance": [
+    {
+      "scenario_id": "F-S07-resource-retry",
+      "stage": "command",
+      "reason": "requires later command/commit/DB work; not an engine acceptance"
+    },
+    {
+      "scenario_id": "F-S09-unable-owner-kept",
+      "stage": "command",
+      "reason": "requires later command/commit/DB work; not an engine acceptance"
+    },
+    {
+      "scenario_id": "F-S09-reassign-reject",
+      "stage": "command",
+      "reason": "requires later command/commit/DB work; not an engine acceptance"
+    },
+    {
+      "scenario_id": "F-S10-stale-version",
+      "stage": "commit",
+      "reason": "requires later command/commit/DB work; not an engine acceptance"
+    },
+    {
+      "scenario_id": "F-S10-idempotency",
+      "stage": "command",
+      "reason": "requires later command/commit/DB work; not an engine acceptance"
+    },
+    {
+      "scenario_id": "F-S10-shift-expires",
+      "stage": "commit",
+      "reason": "requires later command/commit/DB work; not an engine acceptance"
+    },
+    {
+      "scenario_id": "F-S12-reopen-no-capacity",
+      "stage": "command",
+      "reason": "requires later command/commit/DB work; not an engine acceptance"
+    },
+    {
+      "scenario_id": "F-S12-reopen-resume",
+      "stage": "command",
+      "reason": "requires later command/commit/DB work; not an engine acceptance"
+    }
+  ],
+  "runs": 224,
+  "oracle_checks": 17,
+  "hard_violations": 0,
+  "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sensitivity_runs": 60,
+  "comparison_counts": {
+    "cp_vs_baseline_assigned": {
+      "equal": 60,
+      "better": 4
+    },
+    "cp_vs_baseline_weight": {
+      "equal": 60,
+      "better": 4
+    }
+  },
+  "runtime_cp_ms_median": 0.5490500043379143,
+  "runtime_baselines_ms_median": 0.10279999696649611,
+  "limits": [
+    "Synthetic development/gold fixtures, not final experiment or enterprise results.",
+    "Pair risk and queue projection are estimates, not observed SLA breach.",
+    "Independent oracle is a separate implementation, not an independent human reviewer.",
+    "No NLP changes, final test access, DB, API, worker, commit or P4+ implementation."
+  ]
+}

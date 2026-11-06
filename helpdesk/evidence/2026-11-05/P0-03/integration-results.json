@@ -1,0 +1,66 @@
+{
+  "evidence_id": "SCAFFOLD-20261105-v1",
+  "timestamp_utc": "2026-11-05T07:57:44.504908+00:00",
+  "status": "PASS",
+  "mysql": {
+    "server_version": "8.4.13",
+    "port": 3307,
+    "db": "helpdesk_dev",
+    "account": "helpdesk_app@127.0.0.1",
+    "tables_before": [],
+    "tables_after": []
+  },
+  "http": {
+    "live": {
+      "url": "http://127.0.0.1:8000/health/live",
+      "http_status": 200,
+      "body": {
+        "status": "ok",
+        "service": "helpdesk-api"
+      }
+    },
+    "ready": {
+      "url": "http://127.0.0.1:8000/health/ready",
+      "http_status": 200,
+      "body": {
+        "status": "ok",
+        "scope": "api_database",
+        "components": {
+          "api": "up",
+          "database": "up",
+          "worker": "not_implemented",
+          "model": "not_implemented",
+          "policy": "not_implemented"
+        }
+      }
+    },
+    "ui_proxy_ready": {
+      "url": "http://127.0.0.1:5173/health/ready",
+      "http_status": 200,
+      "body": {
+        "status": "ok",
+        "scope": "api_database",
+        "components": {
+          "api": "up",
+          "database": "up",
+          "worker": "not_implemented",
+          "model": "not_implemented",
+          "policy": "not_implemented"
+        }
+      }
+    }
+  },
+  "ui_html": "PASS",
+  "openapi_paths": [
+    "/health/live",
+    "/health/ready"
+  ],
+  "cors": "PASS",
+  "business_endpoint_absent": true,
+  "database_writes": false,
+  "limits": [
+    "Readiness scope is API/DB only",
+    "Legacy DB not audited",
+    "No business schema/worker/model/policy acceptance"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "evidence_id": "NLP-P2-20261105-v1",
+  "timestamp_utc": "2026-11-05T09:40:48.170769+00:00",
+  "result": "PASS",
+  "completed_tasks": [
+    "P2-02",
+    "P2-03",
+    "P2-04"
+  ],
+  "retained_done": [
+    "P0-01..05",
+    "P1-01..04",
+    "P2-01"
+  ],
+  "core_done_count": 13,
+  "core_total": 51,
+  "gate": "G1 FUNCTIONAL ACCEPTANCE; G0 retained; no later gates accepted",
+  "pytest": {
+    "passed": 66,
+    "seconds": 22.59,
+    "warnings": 0
+  },
+  "standalone_default_candidate": "analyze and run PASS on dev; no assignment",
+  "candidate": {
+    "version": "nlp-candidate-v1",
+    "thresholds": {
+      "tau_score": 0.75,
+      "tau_margin": 0.12
+    },
+    "validation_total": 40,
+    "auto": 4,
+    "auto_groups": 2,
+    "coverage": 0.1,
+    "unsafe_auto": 0,
+    "critical_detected": 2,
+    "critical_total": 2,
+    "test_used": false,
+    "runtime_hashes_match_frozen_validation": true
+  },
+  "integrity": {
+    "original_encoder_contract_policy_taxonomy_reference_dataset_dependency_locks_unchanged": true,
+    "holdout_hashes_unchanged_and_no_predictions": true,
+    "baseline_research_unchanged_except_plan": true,
+    "independent_24_grid_aggregate_check": "PASS",
+    "all_pipeline_rows_contract_catalog_policy_check": "PASS",
+    "reference_embeddings": [
+      50,
+      384
+    ]
+  },
+  "changed_preexisting_files": [
+    "research\\10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md",
+    "helpdesk\\docs\\runbook.md",
+    "helpdesk\\docs\\implementation\\nlp-model.md"
+  ],
+  "artifact_manifest": "artifact-manifest.json",
+  "artifact_manifest_sha256": "e82f5b6ba12a8daf5f0d5c3a9e9115bb9639c4d90cfc3f2f30ecf2c74247dbdc",
+  "artifact_count": 93,
+  "git_commit": null,
+  "quality_issue": "NLP-QUAL-01 OPEN: validation coverage 10%; 0/4 error not operational assurance; synthetic single-author grouped labels",
+  "not_implemented": [
+    "P3 onward",
+    "solver/assignment",
+    "DB schema or migration",
+    "worker/API integration",
+    "supervisor authorization/commands",
+    "P9 final experiment"
+  ],
+  "next": "Stop before P3 as requested; hand off functional G1 and quality limitation; keep test locked"
+}

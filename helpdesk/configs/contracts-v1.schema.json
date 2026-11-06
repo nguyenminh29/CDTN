@@ -1,0 +1,5895 @@
+{
+  "contract_version": "contract-v1",
+  "enums": {
+    "Category": [
+      "NETWORK",
+      "HARDWARE",
+      "SOFTWARE",
+      "ACCOUNT_ACCESS",
+      "EMAIL_COLLAB",
+      "OTHER"
+    ],
+    "DispatchStatus": [
+      "PENDING_ANALYSIS",
+      "ANALYZING",
+      "REVIEW_REQUIRED",
+      "READY",
+      "QUEUED",
+      "ASSIGNED",
+      "FINISHED"
+    ],
+    "Level": [
+      "LOW",
+      "MEDIUM",
+      "HIGH"
+    ],
+    "Priority": [
+      "P1_CRITICAL",
+      "P2_HIGH",
+      "P3_MEDIUM",
+      "P4_LOW"
+    ],
+    "Reason": [
+      "INCOMPLETE_INFO",
+      "AMBIGUOUS",
+      "OTHER",
+      "UNKNOWN_SKILL",
+      "TEXT_TOO_LONG",
+      "POSSIBLE_MULTI_ISSUE",
+      "URGENCY_CONFLICT",
+      "LOW_SCORE",
+      "LOW_MARGIN",
+      "CRITICAL",
+      "NLP_ERROR",
+      "NO_SKILL_CANDIDATE",
+      "NO_AVAILABLE_TECH",
+      "NO_CAPACITY",
+      "NO_ACTIVE_SLOT",
+      "DEFERRED_BY_BATCH",
+      "SLA_RISK",
+      "SLA_BREACHED",
+      "TECHNICIAN_UNABLE",
+      "DATA_CHANGED_AFTER_ASSIGNMENT",
+      "REOPEN_REQUEST",
+      "OVERLOAD",
+      "STALE_SNAPSHOT",
+      "SOLVER_UNKNOWN",
+      "SOLVER_INFEASIBLE",
+      "SOLVER_MODEL_INVALID"
+    ],
+    "RequirementSource": [
+      "CATEGORY_POLICY",
+      "TASK_POLICY",
+      "RULE",
+      "MANUAL",
+      "GOLD_PROTOTYPE"
+    ],
+    "ReviewAction": [
+      "CORRECT",
+      "VALIDATE",
+      "CORRECT_AND_VALIDATE",
+      "REQUEST_INFO",
+      "ESCALATE",
+      "RESUME_REOPEN"
+    ],
+    "ReviewStatus": [
+      "OPEN",
+      "IN_REVIEW",
+      "RESOLVED"
+    ],
+    "Role": [
+      "REQUESTER",
+      "TECHNICIAN",
+      "SUPERVISOR",
+      "IT_MANAGER",
+      "SYSTEM_ADMINISTRATOR"
+    ],
+    "RunStatus": [
+      "COMPUTED",
+      "COMMITTED",
+      "STALE",
+      "REJECTED"
+    ],
+    "SkillCode": [
+      "NET_BASIC",
+      "LAN_TCPIP",
+      "WIFI_VPN",
+      "DNS_CONNECTIVITY",
+      "PC_HARDWARE",
+      "PRINTER_SUPPORT",
+      "OS_SUPPORT",
+      "APP_SUPPORT",
+      "IDENTITY_ACCESS",
+      "PERMISSION_SUPPORT",
+      "EMAIL_SUPPORT",
+      "COLLAB_SUPPORT"
+    ],
+    "SolverStatus": [
+      "OPTIMAL",
+      "FEASIBLE",
+      "UNKNOWN",
+      "INFEASIBLE",
+      "MODEL_INVALID",
+      "NOT_APPLICABLE"
+    ],
+    "TicketStatus": [
+      "OPEN",
+      "ASSIGNED",
+      "IN_PROGRESS",
+      "WAITING_REQUESTER",
+      "RESOLVED",
+      "CLOSED"
+    ],
+    "Visibility": [
+      "PUBLIC_TO_REQUESTER",
+      "INTERNAL"
+    ]
+  },
+  "models": {
+    "AnalysisRequest": {
+      "$defs": {
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "VersionMetadata": {
+          "additionalProperties": false,
+          "properties": {
+            "model_id": {
+              "minLength": 1,
+              "title": "Model Id",
+              "type": "string"
+            },
+            "model_revision": {
+              "pattern": "^[a-f0-9]{40}$",
+              "title": "Model Revision",
+              "type": "string"
+            },
+            "preprocess_version": {
+              "minLength": 1,
+              "title": "Preprocess Version",
+              "type": "string"
+            },
+            "reference_version": {
+              "minLength": 1,
+              "title": "Reference Version",
+              "type": "string"
+            },
+            "rule_version": {
+              "minLength": 1,
+              "title": "Rule Version",
+              "type": "string"
+            },
+            "taxonomy_version": {
+              "minLength": 1,
+              "title": "Taxonomy Version",
+              "type": "string"
+            },
+            "template_version": {
+              "minLength": 1,
+              "title": "Template Version",
+              "type": "string"
+            }
+          },
+          "required": [
+            "model_id",
+            "model_revision",
+            "reference_version",
+            "rule_version",
+            "taxonomy_version",
+            "preprocess_version",
+            "template_version"
+          ],
+          "title": "VersionMetadata",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "impact": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Level"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "input_revision": {
+          "exclusiveMinimum": 0,
+          "title": "Input Revision",
+          "type": "integer"
+        },
+        "locale": {
+          "const": "vi-VN",
+          "default": "vi-VN",
+          "title": "Locale",
+          "type": "string"
+        },
+        "ticket_id": {
+          "exclusiveMinimum": 0,
+          "title": "Ticket Id",
+          "type": "integer"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "urgency_reported": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Level"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "versions": {
+          "$ref": "#/$defs/VersionMetadata"
+        }
+      },
+      "required": [
+        "ticket_id",
+        "input_revision",
+        "title",
+        "description",
+        "impact",
+        "urgency_reported",
+        "versions"
+      ],
+      "title": "AnalysisRequest",
+      "type": "object"
+    },
+    "AnalysisResult": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "CategoryScore": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/Category"
+            },
+            "score": {
+              "maximum": 1,
+              "minimum": -1,
+              "title": "Score",
+              "type": "number"
+            },
+            "supporting_reference_ids": {
+              "items": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "minItems": 1,
+              "title": "Supporting Reference Ids",
+              "type": "array"
+            }
+          },
+          "required": [
+            "code",
+            "score",
+            "supporting_reference_ids"
+          ],
+          "title": "CategoryScore",
+          "type": "object"
+        },
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "RequiredSkill": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "evidence": {
+              "anyOf": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Evidence"
+            },
+            "importance": {
+              "default": 1.0,
+              "exclusiveMinimum": 0,
+              "title": "Importance",
+              "type": "number"
+            },
+            "mandatory": {
+              "default": true,
+              "title": "Mandatory",
+              "type": "boolean"
+            },
+            "min_level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Min Level",
+              "type": "integer"
+            },
+            "skill_id": {
+              "exclusiveMinimum": 0,
+              "title": "Skill Id",
+              "type": "integer"
+            },
+            "source": {
+              "$ref": "#/$defs/RequirementSource"
+            }
+          },
+          "required": [
+            "skill_id",
+            "code",
+            "min_level",
+            "source"
+          ],
+          "title": "RequiredSkill",
+          "type": "object"
+        },
+        "RequirementSource": {
+          "enum": [
+            "CATEGORY_POLICY",
+            "TASK_POLICY",
+            "RULE",
+            "MANUAL",
+            "GOLD_PROTOTYPE"
+          ],
+          "title": "RequirementSource",
+          "type": "string"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        },
+        "UrgencySuggestion": {
+          "additionalProperties": false,
+          "properties": {
+            "evidence": {
+              "minLength": 1,
+              "title": "Evidence",
+              "type": "string"
+            },
+            "source": {
+              "const": "RULE",
+              "default": "RULE",
+              "title": "Source",
+              "type": "string"
+            },
+            "value": {
+              "$ref": "#/$defs/Level"
+            }
+          },
+          "required": [
+            "value",
+            "evidence"
+          ],
+          "title": "UrgencySuggestion",
+          "type": "object"
+        },
+        "VersionMetadata": {
+          "additionalProperties": false,
+          "properties": {
+            "model_id": {
+              "minLength": 1,
+              "title": "Model Id",
+              "type": "string"
+            },
+            "model_revision": {
+              "pattern": "^[a-f0-9]{40}$",
+              "title": "Model Revision",
+              "type": "string"
+            },
+            "preprocess_version": {
+              "minLength": 1,
+              "title": "Preprocess Version",
+              "type": "string"
+            },
+            "reference_version": {
+              "minLength": 1,
+              "title": "Reference Version",
+              "type": "string"
+            },
+            "rule_version": {
+              "minLength": 1,
+              "title": "Rule Version",
+              "type": "string"
+            },
+            "taxonomy_version": {
+              "minLength": 1,
+              "title": "Taxonomy Version",
+              "type": "string"
+            },
+            "template_version": {
+              "minLength": 1,
+              "title": "Template Version",
+              "type": "string"
+            }
+          },
+          "required": [
+            "model_id",
+            "model_revision",
+            "reference_version",
+            "rule_version",
+            "taxonomy_version",
+            "preprocess_version",
+            "template_version"
+          ],
+          "title": "VersionMetadata",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "analyzed_at": {
+          "format": "date-time",
+          "title": "Analyzed At",
+          "type": "string"
+        },
+        "category": {
+          "$ref": "#/$defs/Category"
+        },
+        "category_ranking": {
+          "items": {
+            "$ref": "#/$defs/CategoryScore"
+          },
+          "title": "Category Ranking",
+          "type": "array"
+        },
+        "classification_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": -1,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Classification Score"
+        },
+        "flags": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "title": "Flags",
+          "type": "array"
+        },
+        "input_revision": {
+          "exclusiveMinimum": 0,
+          "title": "Input Revision",
+          "type": "integer"
+        },
+        "margin": {
+          "anyOf": [
+            {
+              "maximum": 2,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Margin"
+        },
+        "required_skills": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/RequiredSkill"
+          },
+          "title": "Required Skills",
+          "type": "array"
+        },
+        "review_reasons": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "title": "Review Reasons",
+          "type": "array"
+        },
+        "review_required": {
+          "title": "Review Required",
+          "type": "boolean"
+        },
+        "score_type": {
+          "const": "cosine_max_reference",
+          "default": "cosine_max_reference",
+          "title": "Score Type",
+          "type": "string"
+        },
+        "ticket_id": {
+          "exclusiveMinimum": 0,
+          "title": "Ticket Id",
+          "type": "integer"
+        },
+        "urgency_suggestion": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/UrgencySuggestion"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "versions": {
+          "$ref": "#/$defs/VersionMetadata"
+        }
+      },
+      "required": [
+        "ticket_id",
+        "input_revision",
+        "category",
+        "category_ranking",
+        "classification_score",
+        "margin",
+        "review_required",
+        "versions",
+        "analyzed_at"
+      ],
+      "title": "AnalysisResult",
+      "type": "object"
+    },
+    "Annotation": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "Priority": {
+          "enum": [
+            "P1_CRITICAL",
+            "P2_HIGH",
+            "P3_MEDIUM",
+            "P4_LOW"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "RequiredSkill": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "evidence": {
+              "anyOf": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Evidence"
+            },
+            "importance": {
+              "default": 1.0,
+              "exclusiveMinimum": 0,
+              "title": "Importance",
+              "type": "number"
+            },
+            "mandatory": {
+              "default": true,
+              "title": "Mandatory",
+              "type": "boolean"
+            },
+            "min_level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Min Level",
+              "type": "integer"
+            },
+            "skill_id": {
+              "exclusiveMinimum": 0,
+              "title": "Skill Id",
+              "type": "integer"
+            },
+            "source": {
+              "$ref": "#/$defs/RequirementSource"
+            }
+          },
+          "required": [
+            "skill_id",
+            "code",
+            "min_level",
+            "source"
+          ],
+          "title": "RequiredSkill",
+          "type": "object"
+        },
+        "RequirementSource": {
+          "enum": [
+            "CATEGORY_POLICY",
+            "TASK_POLICY",
+            "RULE",
+            "MANUAL",
+            "GOLD_PROTOTYPE"
+          ],
+          "title": "RequirementSource",
+          "type": "string"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "annotation_evidence": {
+          "minLength": 1,
+          "title": "Annotation Evidence",
+          "type": "string"
+        },
+        "annotator": {
+          "const": "codex_assistant_synthetic",
+          "default": "codex_assistant_synthetic",
+          "title": "Annotator",
+          "type": "string"
+        },
+        "critical_label": {
+          "title": "Critical Label",
+          "type": "boolean"
+        },
+        "due_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Due At"
+        },
+        "estimated_minutes": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Estimated Minutes"
+        },
+        "gold_category": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Category"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "gold_priority": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Priority"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "gold_required_skills": {
+          "items": {
+            "$ref": "#/$defs/RequiredSkill"
+          },
+          "title": "Gold Required Skills",
+          "type": "array"
+        },
+        "gold_review_reasons": {
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "title": "Gold Review Reasons",
+          "type": "array"
+        },
+        "incident_group_id": {
+          "minLength": 1,
+          "title": "Incident Group Id",
+          "type": "string"
+        },
+        "label_status": {
+          "const": "PROTOTYPE_SINGLE_ANNOTATOR",
+          "default": "PROTOTYPE_SINGLE_ANNOTATOR",
+          "title": "Label Status",
+          "type": "string"
+        },
+        "policy_version": {
+          "minLength": 1,
+          "title": "Policy Version",
+          "type": "string"
+        },
+        "rubric_version": {
+          "const": "rubric-v1",
+          "default": "rubric-v1",
+          "title": "Rubric Version",
+          "type": "string"
+        },
+        "ticket_sample_id": {
+          "minLength": 1,
+          "title": "Ticket Sample Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ticket_sample_id",
+        "incident_group_id",
+        "gold_category",
+        "gold_required_skills",
+        "gold_review_reasons",
+        "critical_label",
+        "gold_priority",
+        "estimated_minutes",
+        "due_at",
+        "policy_version",
+        "annotation_evidence"
+      ],
+      "title": "Annotation",
+      "type": "object"
+    },
+    "CategoryEntry": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/Category"
+        },
+        "id": {
+          "exclusiveMinimum": 0,
+          "title": "Id",
+          "type": "integer"
+        },
+        "skills": {
+          "items": {
+            "$ref": "#/$defs/SkillCode"
+          },
+          "title": "Skills",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "code",
+        "skills"
+      ],
+      "title": "CategoryEntry",
+      "type": "object"
+    },
+    "CategoryScore": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/Category"
+        },
+        "score": {
+          "maximum": 1,
+          "minimum": -1,
+          "title": "Score",
+          "type": "number"
+        },
+        "supporting_reference_ids": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Supporting Reference Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "code",
+        "score",
+        "supporting_reference_ids"
+      ],
+      "title": "CategoryScore",
+      "type": "object"
+    },
+    "CommandContext": {
+      "additionalProperties": false,
+      "properties": {
+        "actor_id": {
+          "exclusiveMinimum": 0,
+          "title": "Actor Id",
+          "type": "integer"
+        },
+        "idempotency_key": {
+          "maxLength": 128,
+          "minLength": 1,
+          "title": "Idempotency Key",
+          "type": "string"
+        },
+        "operation": {
+          "minLength": 1,
+          "title": "Operation",
+          "type": "string"
+        },
+        "payload_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Payload Hash",
+          "type": "string"
+        },
+        "resource_id": {
+          "minLength": 1,
+          "title": "Resource Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "actor_id",
+        "operation",
+        "resource_id",
+        "idempotency_key",
+        "payload_hash"
+      ],
+      "title": "CommandContext",
+      "type": "object"
+    },
+    "CommentCommand": {
+      "$defs": {
+        "Visibility": {
+          "enum": [
+            "PUBLIC_TO_REQUESTER",
+            "INTERNAL"
+          ],
+          "title": "Visibility",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "minLength": 1,
+          "title": "Body",
+          "type": "string"
+        },
+        "visibility": {
+          "$ref": "#/$defs/Visibility"
+        }
+      },
+      "required": [
+        "body",
+        "visibility"
+      ],
+      "title": "CommentCommand",
+      "type": "object"
+    },
+    "CommitResult": {
+      "$defs": {
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "assignment_ids": {
+          "default": [],
+          "items": {
+            "exclusiveMinimum": 0,
+            "type": "integer"
+          },
+          "title": "Assignment Ids",
+          "type": "array"
+        },
+        "reasons": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "run_id": {
+          "minLength": 1,
+          "title": "Run Id",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "COMMITTED",
+            "STALE",
+            "REJECTED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "ticket_ids": {
+          "default": [],
+          "items": {
+            "exclusiveMinimum": 0,
+            "type": "integer"
+          },
+          "title": "Ticket Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "run_id",
+        "status"
+      ],
+      "title": "CommitResult",
+      "type": "object"
+    },
+    "Correction": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "RequiredSkill": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "evidence": {
+              "anyOf": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Evidence"
+            },
+            "importance": {
+              "default": 1.0,
+              "exclusiveMinimum": 0,
+              "title": "Importance",
+              "type": "number"
+            },
+            "mandatory": {
+              "default": true,
+              "title": "Mandatory",
+              "type": "boolean"
+            },
+            "min_level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Min Level",
+              "type": "integer"
+            },
+            "skill_id": {
+              "exclusiveMinimum": 0,
+              "title": "Skill Id",
+              "type": "integer"
+            },
+            "source": {
+              "$ref": "#/$defs/RequirementSource"
+            }
+          },
+          "required": [
+            "skill_id",
+            "code",
+            "min_level",
+            "source"
+          ],
+          "title": "RequiredSkill",
+          "type": "object"
+        },
+        "RequirementSource": {
+          "enum": [
+            "CATEGORY_POLICY",
+            "TASK_POLICY",
+            "RULE",
+            "MANUAL",
+            "GOLD_PROTOTYPE"
+          ],
+          "title": "RequirementSource",
+          "type": "string"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Category"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "estimated_minutes": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Estimated Minutes"
+        },
+        "impact": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Level"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "required_skills": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/RequiredSkill"
+              },
+              "minItems": 1,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Required Skills"
+        },
+        "urgency": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Level"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "title": "Correction",
+      "type": "object"
+    },
+    "CreateTicket": {
+      "$defs": {
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "impact": {
+          "$ref": "#/$defs/Level"
+        },
+        "title": {
+          "maxLength": 255,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "urgency": {
+          "$ref": "#/$defs/Level"
+        }
+      },
+      "required": [
+        "title",
+        "description",
+        "impact",
+        "urgency"
+      ],
+      "title": "CreateTicket",
+      "type": "object"
+    },
+    "DevelopmentScenario": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "DispatchSnapshot": {
+          "additionalProperties": false,
+          "properties": {
+            "as_of": {
+              "format": "date-time",
+              "title": "As Of",
+              "type": "string"
+            },
+            "config_hash": {
+              "pattern": "^[a-f0-9]{64}$",
+              "title": "Config Hash",
+              "type": "string"
+            },
+            "contract_version": {
+              "const": "contract-v1",
+              "default": "contract-v1",
+              "title": "Contract Version",
+              "type": "string"
+            },
+            "department_id": {
+              "exclusiveMinimum": 0,
+              "title": "Department Id",
+              "type": "integer"
+            },
+            "dispatch_version": {
+              "exclusiveMinimum": 0,
+              "title": "Dispatch Version",
+              "type": "integer"
+            },
+            "existing_assignments": {
+              "default": [],
+              "items": {
+                "$ref": "#/$defs/ExistingAssignment"
+              },
+              "title": "Existing Assignments",
+              "type": "array"
+            },
+            "horizon_end": {
+              "format": "date-time",
+              "title": "Horizon End",
+              "type": "string"
+            },
+            "policy_version": {
+              "minLength": 1,
+              "title": "Policy Version",
+              "type": "string"
+            },
+            "snapshot_id": {
+              "minLength": 1,
+              "title": "Snapshot Id",
+              "type": "string"
+            },
+            "technicians": {
+              "items": {
+                "$ref": "#/$defs/TechnicianResource"
+              },
+              "title": "Technicians",
+              "type": "array"
+            },
+            "tickets": {
+              "items": {
+                "$ref": "#/$defs/SnapshotTicket"
+              },
+              "title": "Tickets",
+              "type": "array"
+            }
+          },
+          "required": [
+            "snapshot_id",
+            "department_id",
+            "as_of",
+            "horizon_end",
+            "dispatch_version",
+            "policy_version",
+            "config_hash",
+            "tickets",
+            "technicians"
+          ],
+          "title": "DispatchSnapshot",
+          "type": "object"
+        },
+        "DispatchStatus": {
+          "enum": [
+            "PENDING_ANALYSIS",
+            "ANALYZING",
+            "REVIEW_REQUIRED",
+            "READY",
+            "QUEUED",
+            "ASSIGNED",
+            "FINISHED"
+          ],
+          "title": "DispatchStatus",
+          "type": "string"
+        },
+        "EffectiveTicketData": {
+          "additionalProperties": false,
+          "description": "Complete policy output; incomplete tickets cannot use this dispatch DTO.",
+          "properties": {
+            "category": {
+              "$ref": "#/$defs/Category"
+            },
+            "due_at": {
+              "format": "date-time",
+              "title": "Due At",
+              "type": "string"
+            },
+            "effective_data_hash": {
+              "pattern": "^[a-f0-9]{64}$",
+              "title": "Effective Data Hash",
+              "type": "string"
+            },
+            "estimated_minutes": {
+              "exclusiveMinimum": 0,
+              "title": "Estimated Minutes",
+              "type": "integer"
+            },
+            "impact": {
+              "$ref": "#/$defs/Level"
+            },
+            "information_source": {
+              "enum": [
+                "NLP_POLICY",
+                "MANUAL_VALIDATED"
+              ],
+              "title": "Information Source",
+              "type": "string"
+            },
+            "input_revision": {
+              "exclusiveMinimum": 0,
+              "title": "Input Revision",
+              "type": "integer"
+            },
+            "policy_version": {
+              "minLength": 1,
+              "title": "Policy Version",
+              "type": "string"
+            },
+            "priority": {
+              "$ref": "#/$defs/Priority"
+            },
+            "required_skills": {
+              "items": {
+                "$ref": "#/$defs/RequiredSkill"
+              },
+              "minItems": 1,
+              "title": "Required Skills",
+              "type": "array"
+            },
+            "row_version": {
+              "exclusiveMinimum": 0,
+              "title": "Row Version",
+              "type": "integer"
+            },
+            "urgency": {
+              "$ref": "#/$defs/Level"
+            },
+            "validation": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/ValidationMarker"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            }
+          },
+          "required": [
+            "category",
+            "required_skills",
+            "impact",
+            "urgency",
+            "priority",
+            "estimated_minutes",
+            "due_at",
+            "policy_version",
+            "input_revision",
+            "row_version",
+            "effective_data_hash",
+            "information_source"
+          ],
+          "title": "EffectiveTicketData",
+          "type": "object"
+        },
+        "ExistingAssignment": {
+          "additionalProperties": false,
+          "properties": {
+            "assigned_at": {
+              "format": "date-time",
+              "title": "Assigned At",
+              "type": "string"
+            },
+            "assignment_id": {
+              "exclusiveMinimum": 0,
+              "title": "Assignment Id",
+              "type": "integer"
+            },
+            "due_at": {
+              "format": "date-time",
+              "title": "Due At",
+              "type": "string"
+            },
+            "pending_reopen": {
+              "default": false,
+              "title": "Pending Reopen",
+              "type": "boolean"
+            },
+            "priority": {
+              "$ref": "#/$defs/Priority"
+            },
+            "remaining_minutes": {
+              "minimum": 0,
+              "title": "Remaining Minutes",
+              "type": "integer"
+            },
+            "technician_id": {
+              "exclusiveMinimum": 0,
+              "title": "Technician Id",
+              "type": "integer"
+            },
+            "ticket_id": {
+              "exclusiveMinimum": 0,
+              "title": "Ticket Id",
+              "type": "integer"
+            },
+            "ticket_status": {
+              "$ref": "#/$defs/TicketStatus"
+            }
+          },
+          "required": [
+            "assignment_id",
+            "ticket_id",
+            "technician_id",
+            "ticket_status",
+            "remaining_minutes",
+            "assigned_at",
+            "due_at",
+            "priority"
+          ],
+          "title": "ExistingAssignment",
+          "type": "object"
+        },
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "Priority": {
+          "enum": [
+            "P1_CRITICAL",
+            "P2_HIGH",
+            "P3_MEDIUM",
+            "P4_LOW"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "RequiredSkill": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "evidence": {
+              "anyOf": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Evidence"
+            },
+            "importance": {
+              "default": 1.0,
+              "exclusiveMinimum": 0,
+              "title": "Importance",
+              "type": "number"
+            },
+            "mandatory": {
+              "default": true,
+              "title": "Mandatory",
+              "type": "boolean"
+            },
+            "min_level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Min Level",
+              "type": "integer"
+            },
+            "skill_id": {
+              "exclusiveMinimum": 0,
+              "title": "Skill Id",
+              "type": "integer"
+            },
+            "source": {
+              "$ref": "#/$defs/RequirementSource"
+            }
+          },
+          "required": [
+            "skill_id",
+            "code",
+            "min_level",
+            "source"
+          ],
+          "title": "RequiredSkill",
+          "type": "object"
+        },
+        "RequirementSource": {
+          "enum": [
+            "CATEGORY_POLICY",
+            "TASK_POLICY",
+            "RULE",
+            "MANUAL",
+            "GOLD_PROTOTYPE"
+          ],
+          "title": "RequirementSource",
+          "type": "string"
+        },
+        "Role": {
+          "enum": [
+            "REQUESTER",
+            "TECHNICIAN",
+            "SUPERVISOR",
+            "IT_MANAGER",
+            "SYSTEM_ADMINISTRATOR"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "ScenarioExpected": {
+          "additionalProperties": false,
+          "properties": {
+            "assigned_count": {
+              "anyOf": [
+                {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Assigned Count"
+            },
+            "assignments": {
+              "anyOf": [
+                {
+                  "items": {
+                    "maxItems": 2,
+                    "minItems": 2,
+                    "prefixItems": [
+                      {
+                        "exclusiveMinimum": 0,
+                        "type": "integer"
+                      },
+                      {
+                        "exclusiveMinimum": 0,
+                        "type": "integer"
+                      }
+                    ],
+                    "type": "array"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Assignments"
+            },
+            "description": {
+              "minLength": 1,
+              "title": "Description",
+              "type": "string"
+            },
+            "must_reject": {
+              "default": false,
+              "title": "Must Reject",
+              "type": "boolean"
+            },
+            "must_remain_unassigned": {
+              "default": [],
+              "items": {
+                "exclusiveMinimum": 0,
+                "type": "integer"
+              },
+              "title": "Must Remain Unassigned",
+              "type": "array"
+            },
+            "must_retry": {
+              "default": false,
+              "title": "Must Retry",
+              "type": "boolean"
+            },
+            "preserved_owners": {
+              "default": [],
+              "items": {
+                "maxItems": 2,
+                "minItems": 2,
+                "prefixItems": [
+                  {
+                    "exclusiveMinimum": 0,
+                    "type": "integer"
+                  },
+                  {
+                    "exclusiveMinimum": 0,
+                    "type": "integer"
+                  }
+                ],
+                "type": "array"
+              },
+              "title": "Preserved Owners",
+              "type": "array"
+            },
+            "reasons": {
+              "default": [],
+              "items": {
+                "$ref": "#/$defs/Reason"
+              },
+              "title": "Reasons",
+              "type": "array"
+            },
+            "stage": {
+              "enum": [
+                "dispatch",
+                "review",
+                "command",
+                "commit"
+              ],
+              "title": "Stage",
+              "type": "string"
+            }
+          },
+          "required": [
+            "stage",
+            "description"
+          ],
+          "title": "ScenarioExpected",
+          "type": "object"
+        },
+        "SkillAssessment": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Level",
+              "type": "integer"
+            },
+            "verified_at": {
+              "format": "date-time",
+              "title": "Verified At",
+              "type": "string"
+            },
+            "verified_by": {
+              "exclusiveMinimum": 0,
+              "title": "Verified By",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "code",
+            "level",
+            "verified_by",
+            "verified_at"
+          ],
+          "title": "SkillAssessment",
+          "type": "object"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        },
+        "SnapshotTicket": {
+          "additionalProperties": false,
+          "properties": {
+            "created_at": {
+              "format": "date-time",
+              "title": "Created At",
+              "type": "string"
+            },
+            "dispatch_status": {
+              "$ref": "#/$defs/DispatchStatus"
+            },
+            "effective": {
+              "$ref": "#/$defs/EffectiveTicketData"
+            },
+            "review_blockers": {
+              "default": [],
+              "items": {
+                "$ref": "#/$defs/Reason"
+              },
+              "title": "Review Blockers",
+              "type": "array"
+            },
+            "ticket_id": {
+              "exclusiveMinimum": 0,
+              "title": "Ticket Id",
+              "type": "integer"
+            },
+            "ticket_status": {
+              "const": "OPEN",
+              "default": "OPEN",
+              "title": "Ticket Status",
+              "type": "string"
+            }
+          },
+          "required": [
+            "ticket_id",
+            "created_at",
+            "dispatch_status",
+            "effective"
+          ],
+          "title": "SnapshotTicket",
+          "type": "object"
+        },
+        "TechnicianResource": {
+          "additionalProperties": false,
+          "properties": {
+            "account_active": {
+              "title": "Account Active",
+              "type": "boolean"
+            },
+            "available": {
+              "title": "Available",
+              "type": "boolean"
+            },
+            "capacity_minutes": {
+              "minimum": 0,
+              "title": "Capacity Minutes",
+              "type": "integer"
+            },
+            "department_id": {
+              "exclusiveMinimum": 0,
+              "title": "Department Id",
+              "type": "integer"
+            },
+            "max_active": {
+              "minimum": 0,
+              "title": "Max Active",
+              "type": "integer"
+            },
+            "on_leave": {
+              "default": false,
+              "title": "On Leave",
+              "type": "boolean"
+            },
+            "resource_version": {
+              "exclusiveMinimum": 0,
+              "title": "Resource Version",
+              "type": "integer"
+            },
+            "roles": {
+              "items": {
+                "$ref": "#/$defs/Role"
+              },
+              "title": "Roles",
+              "type": "array"
+            },
+            "shift_end": {
+              "format": "date-time",
+              "title": "Shift End",
+              "type": "string"
+            },
+            "shift_start": {
+              "format": "date-time",
+              "title": "Shift Start",
+              "type": "string"
+            },
+            "skills": {
+              "items": {
+                "$ref": "#/$defs/SkillAssessment"
+              },
+              "title": "Skills",
+              "type": "array"
+            },
+            "technician_id": {
+              "exclusiveMinimum": 0,
+              "title": "Technician Id",
+              "type": "integer"
+            },
+            "user_id": {
+              "exclusiveMinimum": 0,
+              "title": "User Id",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "technician_id",
+            "user_id",
+            "department_id",
+            "roles",
+            "account_active",
+            "available",
+            "shift_start",
+            "shift_end",
+            "capacity_minutes",
+            "max_active",
+            "resource_version",
+            "skills"
+          ],
+          "title": "TechnicianResource",
+          "type": "object"
+        },
+        "TicketStatus": {
+          "enum": [
+            "OPEN",
+            "ASSIGNED",
+            "IN_PROGRESS",
+            "WAITING_REQUESTER",
+            "RESOLVED",
+            "CLOSED"
+          ],
+          "title": "TicketStatus",
+          "type": "string"
+        },
+        "ValidationMarker": {
+          "additionalProperties": false,
+          "properties": {
+            "effective_data_hash": {
+              "pattern": "^[a-f0-9]{64}$",
+              "title": "Effective Data Hash",
+              "type": "string"
+            },
+            "input_revision": {
+              "exclusiveMinimum": 0,
+              "title": "Input Revision",
+              "type": "integer"
+            },
+            "validated_at": {
+              "format": "date-time",
+              "title": "Validated At",
+              "type": "string"
+            },
+            "validated_by": {
+              "exclusiveMinimum": 0,
+              "title": "Validated By",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "input_revision",
+            "effective_data_hash",
+            "validated_by",
+            "validated_at"
+          ],
+          "title": "ValidationMarker",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "covers": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Covers",
+          "type": "array"
+        },
+        "expected": {
+          "$ref": "#/$defs/ScenarioExpected"
+        },
+        "mutation": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mutation"
+        },
+        "purpose": {
+          "const": "development_fixture_not_experiment_result",
+          "default": "development_fixture_not_experiment_result",
+          "title": "Purpose",
+          "type": "string"
+        },
+        "scenario_id": {
+          "minLength": 1,
+          "title": "Scenario Id",
+          "type": "string"
+        },
+        "snapshot": {
+          "$ref": "#/$defs/DispatchSnapshot"
+        }
+      },
+      "required": [
+        "scenario_id",
+        "covers",
+        "snapshot",
+        "expected"
+      ],
+      "title": "DevelopmentScenario",
+      "type": "object"
+    },
+    "DispatchSnapshot": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "DispatchStatus": {
+          "enum": [
+            "PENDING_ANALYSIS",
+            "ANALYZING",
+            "REVIEW_REQUIRED",
+            "READY",
+            "QUEUED",
+            "ASSIGNED",
+            "FINISHED"
+          ],
+          "title": "DispatchStatus",
+          "type": "string"
+        },
+        "EffectiveTicketData": {
+          "additionalProperties": false,
+          "description": "Complete policy output; incomplete tickets cannot use this dispatch DTO.",
+          "properties": {
+            "category": {
+              "$ref": "#/$defs/Category"
+            },
+            "due_at": {
+              "format": "date-time",
+              "title": "Due At",
+              "type": "string"
+            },
+            "effective_data_hash": {
+              "pattern": "^[a-f0-9]{64}$",
+              "title": "Effective Data Hash",
+              "type": "string"
+            },
+            "estimated_minutes": {
+              "exclusiveMinimum": 0,
+              "title": "Estimated Minutes",
+              "type": "integer"
+            },
+            "impact": {
+              "$ref": "#/$defs/Level"
+            },
+            "information_source": {
+              "enum": [
+                "NLP_POLICY",
+                "MANUAL_VALIDATED"
+              ],
+              "title": "Information Source",
+              "type": "string"
+            },
+            "input_revision": {
+              "exclusiveMinimum": 0,
+              "title": "Input Revision",
+              "type": "integer"
+            },
+            "policy_version": {
+              "minLength": 1,
+              "title": "Policy Version",
+              "type": "string"
+            },
+            "priority": {
+              "$ref": "#/$defs/Priority"
+            },
+            "required_skills": {
+              "items": {
+                "$ref": "#/$defs/RequiredSkill"
+              },
+              "minItems": 1,
+              "title": "Required Skills",
+              "type": "array"
+            },
+            "row_version": {
+              "exclusiveMinimum": 0,
+              "title": "Row Version",
+              "type": "integer"
+            },
+            "urgency": {
+              "$ref": "#/$defs/Level"
+            },
+            "validation": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/ValidationMarker"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            }
+          },
+          "required": [
+            "category",
+            "required_skills",
+            "impact",
+            "urgency",
+            "priority",
+            "estimated_minutes",
+            "due_at",
+            "policy_version",
+            "input_revision",
+            "row_version",
+            "effective_data_hash",
+            "information_source"
+          ],
+          "title": "EffectiveTicketData",
+          "type": "object"
+        },
+        "ExistingAssignment": {
+          "additionalProperties": false,
+          "properties": {
+            "assigned_at": {
+              "format": "date-time",
+              "title": "Assigned At",
+              "type": "string"
+            },
+            "assignment_id": {
+              "exclusiveMinimum": 0,
+              "title": "Assignment Id",
+              "type": "integer"
+            },
+            "due_at": {
+              "format": "date-time",
+              "title": "Due At",
+              "type": "string"
+            },
+            "pending_reopen": {
+              "default": false,
+              "title": "Pending Reopen",
+              "type": "boolean"
+            },
+            "priority": {
+              "$ref": "#/$defs/Priority"
+            },
+            "remaining_minutes": {
+              "minimum": 0,
+              "title": "Remaining Minutes",
+              "type": "integer"
+            },
+            "technician_id": {
+              "exclusiveMinimum": 0,
+              "title": "Technician Id",
+              "type": "integer"
+            },
+            "ticket_id": {
+              "exclusiveMinimum": 0,
+              "title": "Ticket Id",
+              "type": "integer"
+            },
+            "ticket_status": {
+              "$ref": "#/$defs/TicketStatus"
+            }
+          },
+          "required": [
+            "assignment_id",
+            "ticket_id",
+            "technician_id",
+            "ticket_status",
+            "remaining_minutes",
+            "assigned_at",
+            "due_at",
+            "priority"
+          ],
+          "title": "ExistingAssignment",
+          "type": "object"
+        },
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "Priority": {
+          "enum": [
+            "P1_CRITICAL",
+            "P2_HIGH",
+            "P3_MEDIUM",
+            "P4_LOW"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "RequiredSkill": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "evidence": {
+              "anyOf": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Evidence"
+            },
+            "importance": {
+              "default": 1.0,
+              "exclusiveMinimum": 0,
+              "title": "Importance",
+              "type": "number"
+            },
+            "mandatory": {
+              "default": true,
+              "title": "Mandatory",
+              "type": "boolean"
+            },
+            "min_level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Min Level",
+              "type": "integer"
+            },
+            "skill_id": {
+              "exclusiveMinimum": 0,
+              "title": "Skill Id",
+              "type": "integer"
+            },
+            "source": {
+              "$ref": "#/$defs/RequirementSource"
+            }
+          },
+          "required": [
+            "skill_id",
+            "code",
+            "min_level",
+            "source"
+          ],
+          "title": "RequiredSkill",
+          "type": "object"
+        },
+        "RequirementSource": {
+          "enum": [
+            "CATEGORY_POLICY",
+            "TASK_POLICY",
+            "RULE",
+            "MANUAL",
+            "GOLD_PROTOTYPE"
+          ],
+          "title": "RequirementSource",
+          "type": "string"
+        },
+        "Role": {
+          "enum": [
+            "REQUESTER",
+            "TECHNICIAN",
+            "SUPERVISOR",
+            "IT_MANAGER",
+            "SYSTEM_ADMINISTRATOR"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "SkillAssessment": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Level",
+              "type": "integer"
+            },
+            "verified_at": {
+              "format": "date-time",
+              "title": "Verified At",
+              "type": "string"
+            },
+            "verified_by": {
+              "exclusiveMinimum": 0,
+              "title": "Verified By",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "code",
+            "level",
+            "verified_by",
+            "verified_at"
+          ],
+          "title": "SkillAssessment",
+          "type": "object"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        },
+        "SnapshotTicket": {
+          "additionalProperties": false,
+          "properties": {
+            "created_at": {
+              "format": "date-time",
+              "title": "Created At",
+              "type": "string"
+            },
+            "dispatch_status": {
+              "$ref": "#/$defs/DispatchStatus"
+            },
+            "effective": {
+              "$ref": "#/$defs/EffectiveTicketData"
+            },
+            "review_blockers": {
+              "default": [],
+              "items": {
+                "$ref": "#/$defs/Reason"
+              },
+              "title": "Review Blockers",
+              "type": "array"
+            },
+            "ticket_id": {
+              "exclusiveMinimum": 0,
+              "title": "Ticket Id",
+              "type": "integer"
+            },
+            "ticket_status": {
+              "const": "OPEN",
+              "default": "OPEN",
+              "title": "Ticket Status",
+              "type": "string"
+            }
+          },
+          "required": [
+            "ticket_id",
+            "created_at",
+            "dispatch_status",
+            "effective"
+          ],
+          "title": "SnapshotTicket",
+          "type": "object"
+        },
+        "TechnicianResource": {
+          "additionalProperties": false,
+          "properties": {
+            "account_active": {
+              "title": "Account Active",
+              "type": "boolean"
+            },
+            "available": {
+              "title": "Available",
+              "type": "boolean"
+            },
+            "capacity_minutes": {
+              "minimum": 0,
+              "title": "Capacity Minutes",
+              "type": "integer"
+            },
+            "department_id": {
+              "exclusiveMinimum": 0,
+              "title": "Department Id",
+              "type": "integer"
+            },
+            "max_active": {
+              "minimum": 0,
+              "title": "Max Active",
+              "type": "integer"
+            },
+            "on_leave": {
+              "default": false,
+              "title": "On Leave",
+              "type": "boolean"
+            },
+            "resource_version": {
+              "exclusiveMinimum": 0,
+              "title": "Resource Version",
+              "type": "integer"
+            },
+            "roles": {
+              "items": {
+                "$ref": "#/$defs/Role"
+              },
+              "title": "Roles",
+              "type": "array"
+            },
+            "shift_end": {
+              "format": "date-time",
+              "title": "Shift End",
+              "type": "string"
+            },
+            "shift_start": {
+              "format": "date-time",
+              "title": "Shift Start",
+              "type": "string"
+            },
+            "skills": {
+              "items": {
+                "$ref": "#/$defs/SkillAssessment"
+              },
+              "title": "Skills",
+              "type": "array"
+            },
+            "technician_id": {
+              "exclusiveMinimum": 0,
+              "title": "Technician Id",
+              "type": "integer"
+            },
+            "user_id": {
+              "exclusiveMinimum": 0,
+              "title": "User Id",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "technician_id",
+            "user_id",
+            "department_id",
+            "roles",
+            "account_active",
+            "available",
+            "shift_start",
+            "shift_end",
+            "capacity_minutes",
+            "max_active",
+            "resource_version",
+            "skills"
+          ],
+          "title": "TechnicianResource",
+          "type": "object"
+        },
+        "TicketStatus": {
+          "enum": [
+            "OPEN",
+            "ASSIGNED",
+            "IN_PROGRESS",
+            "WAITING_REQUESTER",
+            "RESOLVED",
+            "CLOSED"
+          ],
+          "title": "TicketStatus",
+          "type": "string"
+        },
+        "ValidationMarker": {
+          "additionalProperties": false,
+          "properties": {
+            "effective_data_hash": {
+              "pattern": "^[a-f0-9]{64}$",
+              "title": "Effective Data Hash",
+              "type": "string"
+            },
+            "input_revision": {
+              "exclusiveMinimum": 0,
+              "title": "Input Revision",
+              "type": "integer"
+            },
+            "validated_at": {
+              "format": "date-time",
+              "title": "Validated At",
+              "type": "string"
+            },
+            "validated_by": {
+              "exclusiveMinimum": 0,
+              "title": "Validated By",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "input_revision",
+            "effective_data_hash",
+            "validated_by",
+            "validated_at"
+          ],
+          "title": "ValidationMarker",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "as_of": {
+          "format": "date-time",
+          "title": "As Of",
+          "type": "string"
+        },
+        "config_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Config Hash",
+          "type": "string"
+        },
+        "contract_version": {
+          "const": "contract-v1",
+          "default": "contract-v1",
+          "title": "Contract Version",
+          "type": "string"
+        },
+        "department_id": {
+          "exclusiveMinimum": 0,
+          "title": "Department Id",
+          "type": "integer"
+        },
+        "dispatch_version": {
+          "exclusiveMinimum": 0,
+          "title": "Dispatch Version",
+          "type": "integer"
+        },
+        "existing_assignments": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ExistingAssignment"
+          },
+          "title": "Existing Assignments",
+          "type": "array"
+        },
+        "horizon_end": {
+          "format": "date-time",
+          "title": "Horizon End",
+          "type": "string"
+        },
+        "policy_version": {
+          "minLength": 1,
+          "title": "Policy Version",
+          "type": "string"
+        },
+        "snapshot_id": {
+          "minLength": 1,
+          "title": "Snapshot Id",
+          "type": "string"
+        },
+        "technicians": {
+          "items": {
+            "$ref": "#/$defs/TechnicianResource"
+          },
+          "title": "Technicians",
+          "type": "array"
+        },
+        "tickets": {
+          "items": {
+            "$ref": "#/$defs/SnapshotTicket"
+          },
+          "title": "Tickets",
+          "type": "array"
+        }
+      },
+      "required": [
+        "snapshot_id",
+        "department_id",
+        "as_of",
+        "horizon_end",
+        "dispatch_version",
+        "policy_version",
+        "config_hash",
+        "tickets",
+        "technicians"
+      ],
+      "title": "DispatchSnapshot",
+      "type": "object"
+    },
+    "EffectiveTicketData": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "Priority": {
+          "enum": [
+            "P1_CRITICAL",
+            "P2_HIGH",
+            "P3_MEDIUM",
+            "P4_LOW"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "RequiredSkill": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "evidence": {
+              "anyOf": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Evidence"
+            },
+            "importance": {
+              "default": 1.0,
+              "exclusiveMinimum": 0,
+              "title": "Importance",
+              "type": "number"
+            },
+            "mandatory": {
+              "default": true,
+              "title": "Mandatory",
+              "type": "boolean"
+            },
+            "min_level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Min Level",
+              "type": "integer"
+            },
+            "skill_id": {
+              "exclusiveMinimum": 0,
+              "title": "Skill Id",
+              "type": "integer"
+            },
+            "source": {
+              "$ref": "#/$defs/RequirementSource"
+            }
+          },
+          "required": [
+            "skill_id",
+            "code",
+            "min_level",
+            "source"
+          ],
+          "title": "RequiredSkill",
+          "type": "object"
+        },
+        "RequirementSource": {
+          "enum": [
+            "CATEGORY_POLICY",
+            "TASK_POLICY",
+            "RULE",
+            "MANUAL",
+            "GOLD_PROTOTYPE"
+          ],
+          "title": "RequirementSource",
+          "type": "string"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        },
+        "ValidationMarker": {
+          "additionalProperties": false,
+          "properties": {
+            "effective_data_hash": {
+              "pattern": "^[a-f0-9]{64}$",
+              "title": "Effective Data Hash",
+              "type": "string"
+            },
+            "input_revision": {
+              "exclusiveMinimum": 0,
+              "title": "Input Revision",
+              "type": "integer"
+            },
+            "validated_at": {
+              "format": "date-time",
+              "title": "Validated At",
+              "type": "string"
+            },
+            "validated_by": {
+              "exclusiveMinimum": 0,
+              "title": "Validated By",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "input_revision",
+            "effective_data_hash",
+            "validated_by",
+            "validated_at"
+          ],
+          "title": "ValidationMarker",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "description": "Complete policy output; incomplete tickets cannot use this dispatch DTO.",
+      "properties": {
+        "category": {
+          "$ref": "#/$defs/Category"
+        },
+        "due_at": {
+          "format": "date-time",
+          "title": "Due At",
+          "type": "string"
+        },
+        "effective_data_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Effective Data Hash",
+          "type": "string"
+        },
+        "estimated_minutes": {
+          "exclusiveMinimum": 0,
+          "title": "Estimated Minutes",
+          "type": "integer"
+        },
+        "impact": {
+          "$ref": "#/$defs/Level"
+        },
+        "information_source": {
+          "enum": [
+            "NLP_POLICY",
+            "MANUAL_VALIDATED"
+          ],
+          "title": "Information Source",
+          "type": "string"
+        },
+        "input_revision": {
+          "exclusiveMinimum": 0,
+          "title": "Input Revision",
+          "type": "integer"
+        },
+        "policy_version": {
+          "minLength": 1,
+          "title": "Policy Version",
+          "type": "string"
+        },
+        "priority": {
+          "$ref": "#/$defs/Priority"
+        },
+        "required_skills": {
+          "items": {
+            "$ref": "#/$defs/RequiredSkill"
+          },
+          "minItems": 1,
+          "title": "Required Skills",
+          "type": "array"
+        },
+        "row_version": {
+          "exclusiveMinimum": 0,
+          "title": "Row Version",
+          "type": "integer"
+        },
+        "urgency": {
+          "$ref": "#/$defs/Level"
+        },
+        "validation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ValidationMarker"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "category",
+        "required_skills",
+        "impact",
+        "urgency",
+        "priority",
+        "estimated_minutes",
+        "due_at",
+        "policy_version",
+        "input_revision",
+        "row_version",
+        "effective_data_hash",
+        "information_source"
+      ],
+      "title": "EffectiveTicketData",
+      "type": "object"
+    },
+    "ErrorDetail": {
+      "$defs": {
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "minLength": 1,
+          "title": "Code",
+          "type": "string"
+        },
+        "correlation_id": {
+          "minLength": 1,
+          "title": "Correlation Id",
+          "type": "string"
+        },
+        "message": {
+          "minLength": 1,
+          "title": "Message",
+          "type": "string"
+        },
+        "reasons": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "title": "Reasons",
+          "type": "array"
+        }
+      },
+      "required": [
+        "code",
+        "message",
+        "correlation_id"
+      ],
+      "title": "ErrorDetail",
+      "type": "object"
+    },
+    "ErrorEnvelope": {
+      "$defs": {
+        "ErrorDetail": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "minLength": 1,
+              "title": "Code",
+              "type": "string"
+            },
+            "correlation_id": {
+              "minLength": 1,
+              "title": "Correlation Id",
+              "type": "string"
+            },
+            "message": {
+              "minLength": 1,
+              "title": "Message",
+              "type": "string"
+            },
+            "reasons": {
+              "default": [],
+              "items": {
+                "$ref": "#/$defs/Reason"
+              },
+              "title": "Reasons",
+              "type": "array"
+            }
+          },
+          "required": [
+            "code",
+            "message",
+            "correlation_id"
+          ],
+          "title": "ErrorDetail",
+          "type": "object"
+        },
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "error": {
+          "$ref": "#/$defs/ErrorDetail"
+        }
+      },
+      "required": [
+        "error"
+      ],
+      "title": "ErrorEnvelope",
+      "type": "object"
+    },
+    "ExistingAssignment": {
+      "$defs": {
+        "Priority": {
+          "enum": [
+            "P1_CRITICAL",
+            "P2_HIGH",
+            "P3_MEDIUM",
+            "P4_LOW"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "TicketStatus": {
+          "enum": [
+            "OPEN",
+            "ASSIGNED",
+            "IN_PROGRESS",
+            "WAITING_REQUESTER",
+            "RESOLVED",
+            "CLOSED"
+          ],
+          "title": "TicketStatus",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "assigned_at": {
+          "format": "date-time",
+          "title": "Assigned At",
+          "type": "string"
+        },
+        "assignment_id": {
+          "exclusiveMinimum": 0,
+          "title": "Assignment Id",
+          "type": "integer"
+        },
+        "due_at": {
+          "format": "date-time",
+          "title": "Due At",
+          "type": "string"
+        },
+        "pending_reopen": {
+          "default": false,
+          "title": "Pending Reopen",
+          "type": "boolean"
+        },
+        "priority": {
+          "$ref": "#/$defs/Priority"
+        },
+        "remaining_minutes": {
+          "minimum": 0,
+          "title": "Remaining Minutes",
+          "type": "integer"
+        },
+        "technician_id": {
+          "exclusiveMinimum": 0,
+          "title": "Technician Id",
+          "type": "integer"
+        },
+        "ticket_id": {
+          "exclusiveMinimum": 0,
+          "title": "Ticket Id",
+          "type": "integer"
+        },
+        "ticket_status": {
+          "$ref": "#/$defs/TicketStatus"
+        }
+      },
+      "required": [
+        "assignment_id",
+        "ticket_id",
+        "technician_id",
+        "ticket_status",
+        "remaining_minutes",
+        "assigned_at",
+        "due_at",
+        "priority"
+      ],
+      "title": "ExistingAssignment",
+      "type": "object"
+    },
+    "ManualAssign": {
+      "additionalProperties": false,
+      "properties": {
+        "expected_version": {
+          "exclusiveMinimum": 0,
+          "title": "Expected Version",
+          "type": "integer"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "risk_acknowledged": {
+          "default": false,
+          "title": "Risk Acknowledged",
+          "type": "boolean"
+        },
+        "technician_id": {
+          "exclusiveMinimum": 0,
+          "title": "Technician Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "expected_version",
+        "reason",
+        "technician_id"
+      ],
+      "title": "ManualAssign",
+      "type": "object"
+    },
+    "Policy": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "Priority": {
+          "enum": [
+            "P1_CRITICAL",
+            "P2_HIGH",
+            "P3_MEDIUM",
+            "P4_LOW"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "RequiredSkill": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "evidence": {
+              "anyOf": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Evidence"
+            },
+            "importance": {
+              "default": 1.0,
+              "exclusiveMinimum": 0,
+              "title": "Importance",
+              "type": "number"
+            },
+            "mandatory": {
+              "default": true,
+              "title": "Mandatory",
+              "type": "boolean"
+            },
+            "min_level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Min Level",
+              "type": "integer"
+            },
+            "skill_id": {
+              "exclusiveMinimum": 0,
+              "title": "Skill Id",
+              "type": "integer"
+            },
+            "source": {
+              "$ref": "#/$defs/RequirementSource"
+            }
+          },
+          "required": [
+            "skill_id",
+            "code",
+            "min_level",
+            "source"
+          ],
+          "title": "RequiredSkill",
+          "type": "object"
+        },
+        "RequirementSource": {
+          "enum": [
+            "CATEGORY_POLICY",
+            "TASK_POLICY",
+            "RULE",
+            "MANUAL",
+            "GOLD_PROTOTYPE"
+          ],
+          "title": "RequirementSource",
+          "type": "string"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        },
+        "SolverConfig": {
+          "additionalProperties": false,
+          "properties": {
+            "M_rule": {
+              "const": "bounded_V_max_plus_one",
+              "default": "bounded_V_max_plus_one",
+              "title": "M Rule",
+              "type": "string"
+            },
+            "alpha": {
+              "minimum": 0,
+              "title": "Alpha",
+              "type": "integer"
+            },
+            "beta": {
+              "minimum": 0,
+              "title": "Beta",
+              "type": "integer"
+            },
+            "block_sla_risk": {
+              "title": "Block Sla Risk",
+              "type": "boolean"
+            },
+            "deadline_hard_constraint": {
+              "const": false,
+              "default": false,
+              "title": "Deadline Hard Constraint",
+              "type": "boolean"
+            },
+            "gamma": {
+              "minimum": 0,
+              "title": "Gamma",
+              "type": "integer"
+            },
+            "max_rebuilds_per_wakeup": {
+              "minimum": 0,
+              "title": "Max Rebuilds Per Wakeup",
+              "type": "integer"
+            },
+            "objective": {
+              "const": "M*U+V",
+              "default": "M*U+V",
+              "title": "Objective",
+              "type": "string"
+            },
+            "priority_weights": {
+              "additionalProperties": {
+                "exclusiveMinimum": 0,
+                "type": "integer"
+              },
+              "propertyNames": {
+                "$ref": "#/$defs/Priority"
+              },
+              "title": "Priority Weights",
+              "type": "object"
+            },
+            "ratio_scale_Q": {
+              "exclusiveMinimum": 0,
+              "title": "Ratio Scale Q",
+              "type": "integer"
+            },
+            "risk_scale_minutes_H": {
+              "exclusiveMinimum": 0,
+              "title": "Risk Scale Minutes H",
+              "type": "integer"
+            },
+            "risk_threshold": {
+              "maximum": 1000,
+              "minimum": 0,
+              "title": "Risk Threshold",
+              "type": "integer"
+            },
+            "search_workers": {
+              "exclusiveMinimum": 0,
+              "title": "Search Workers",
+              "type": "integer"
+            },
+            "seed": {
+              "minimum": 0,
+              "title": "Seed",
+              "type": "integer"
+            },
+            "time_limit_seconds": {
+              "exclusiveMinimum": 0,
+              "title": "Time Limit Seconds",
+              "type": "number"
+            }
+          },
+          "required": [
+            "priority_weights",
+            "alpha",
+            "beta",
+            "gamma",
+            "ratio_scale_Q",
+            "risk_scale_minutes_H",
+            "risk_threshold",
+            "block_sla_risk",
+            "max_rebuilds_per_wakeup",
+            "time_limit_seconds",
+            "search_workers",
+            "seed"
+          ],
+          "title": "SolverConfig",
+          "type": "object"
+        },
+        "TaskPolicy": {
+          "additionalProperties": false,
+          "properties": {
+            "category": {
+              "$ref": "#/$defs/Category"
+            },
+            "estimated_minutes": {
+              "exclusiveMinimum": 0,
+              "title": "Estimated Minutes",
+              "type": "integer"
+            },
+            "required_skills": {
+              "items": {
+                "$ref": "#/$defs/RequiredSkill"
+              },
+              "minItems": 1,
+              "title": "Required Skills",
+              "type": "array"
+            }
+          },
+          "required": [
+            "category",
+            "required_skills",
+            "estimated_minutes"
+          ],
+          "title": "TaskPolicy",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "category_defaults": {
+          "additionalProperties": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "propertyNames": {
+            "$ref": "#/$defs/Category"
+          },
+          "title": "Category Defaults",
+          "type": "object"
+        },
+        "horizon_minutes": {
+          "exclusiveMinimum": 0,
+          "title": "Horizon Minutes",
+          "type": "integer"
+        },
+        "nlp_threshold_grid": {
+          "additionalProperties": {
+            "items": {
+              "type": "number"
+            },
+            "type": "array"
+          },
+          "title": "Nlp Threshold Grid",
+          "type": "object"
+        },
+        "organization_timezone": {
+          "minLength": 1,
+          "title": "Organization Timezone",
+          "type": "string"
+        },
+        "priority_matrix": {
+          "additionalProperties": {
+            "additionalProperties": {
+              "$ref": "#/$defs/Priority"
+            },
+            "propertyNames": {
+              "$ref": "#/$defs/Level"
+            },
+            "type": "object"
+          },
+          "propertyNames": {
+            "$ref": "#/$defs/Level"
+          },
+          "title": "Priority Matrix",
+          "type": "object"
+        },
+        "resolution_sla_minutes": {
+          "additionalProperties": {
+            "exclusiveMinimum": 0,
+            "type": "integer"
+          },
+          "propertyNames": {
+            "$ref": "#/$defs/Priority"
+          },
+          "title": "Resolution Sla Minutes",
+          "type": "object"
+        },
+        "resource_review_non_blockers": {
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "title": "Resource Review Non Blockers",
+          "type": "array"
+        },
+        "review_blockers": {
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "title": "Review Blockers",
+          "type": "array"
+        },
+        "selected_nlp_thresholds": {
+          "default": null,
+          "title": "Selected Nlp Thresholds",
+          "type": "null"
+        },
+        "solver": {
+          "$ref": "#/$defs/SolverConfig"
+        },
+        "source": {
+          "const": "synthetic_initial_configuration_not_enterprise_policy",
+          "title": "Source",
+          "type": "string"
+        },
+        "tasks": {
+          "additionalProperties": {
+            "$ref": "#/$defs/TaskPolicy"
+          },
+          "title": "Tasks",
+          "type": "object"
+        },
+        "taxonomy_version": {
+          "minLength": 1,
+          "title": "Taxonomy Version",
+          "type": "string"
+        },
+        "validation_status": {
+          "const": "NOT_VALIDATED",
+          "title": "Validation Status",
+          "type": "string"
+        },
+        "version": {
+          "minLength": 1,
+          "title": "Version",
+          "type": "string"
+        },
+        "worker": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "items": {
+                  "type": "integer"
+                },
+                "type": "array"
+              }
+            ]
+          },
+          "title": "Worker",
+          "type": "object"
+        }
+      },
+      "required": [
+        "version",
+        "taxonomy_version",
+        "source",
+        "validation_status",
+        "organization_timezone",
+        "priority_matrix",
+        "resolution_sla_minutes",
+        "category_defaults",
+        "tasks",
+        "horizon_minutes",
+        "solver",
+        "nlp_threshold_grid",
+        "resource_review_non_blockers",
+        "review_blockers",
+        "worker"
+      ],
+      "title": "Policy",
+      "type": "object"
+    },
+    "ProgressCommand": {
+      "additionalProperties": false,
+      "properties": {
+        "expected_version": {
+          "exclusiveMinimum": 0,
+          "title": "Expected Version",
+          "type": "integer"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        },
+        "remaining_minutes": {
+          "minimum": 0,
+          "title": "Remaining Minutes",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "expected_version",
+        "remaining_minutes"
+      ],
+      "title": "ProgressCommand",
+      "type": "object"
+    },
+    "Proposal": {
+      "$defs": {
+        "ProposedAssignment": {
+          "additionalProperties": false,
+          "properties": {
+            "technician_id": {
+              "exclusiveMinimum": 0,
+              "title": "Technician Id",
+              "type": "integer"
+            },
+            "ticket_id": {
+              "exclusiveMinimum": 0,
+              "title": "Ticket Id",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "ticket_id",
+            "technician_id"
+          ],
+          "title": "ProposedAssignment",
+          "type": "object"
+        },
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "SolverStatus": {
+          "enum": [
+            "OPTIMAL",
+            "FEASIBLE",
+            "UNKNOWN",
+            "INFEASIBLE",
+            "MODEL_INVALID",
+            "NOT_APPLICABLE"
+          ],
+          "title": "SolverStatus",
+          "type": "string"
+        },
+        "Unassigned": {
+          "additionalProperties": false,
+          "properties": {
+            "reasons": {
+              "items": {
+                "$ref": "#/$defs/Reason"
+              },
+              "minItems": 1,
+              "title": "Reasons",
+              "type": "array"
+            },
+            "ticket_id": {
+              "exclusiveMinimum": 0,
+              "title": "Ticket Id",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "ticket_id",
+            "reasons"
+          ],
+          "title": "Unassigned",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "algorithm": {
+          "enum": [
+            "OR_TOOLS",
+            "RANDOM",
+            "ROUND_ROBIN",
+            "LEAST_WORKLOAD",
+            "SKILL_FIRST"
+          ],
+          "title": "Algorithm",
+          "type": "string"
+        },
+        "assignments": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ProposedAssignment"
+          },
+          "title": "Assignments",
+          "type": "array"
+        },
+        "best_bound": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Best Bound"
+        },
+        "config_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Config Hash",
+          "type": "string"
+        },
+        "dispatch_version": {
+          "exclusiveMinimum": 0,
+          "title": "Dispatch Version",
+          "type": "integer"
+        },
+        "objective": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Objective"
+        },
+        "objective_M": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Objective M"
+        },
+        "proposed_at": {
+          "format": "date-time",
+          "title": "Proposed At",
+          "type": "string"
+        },
+        "run_id": {
+          "minLength": 1,
+          "title": "Run Id",
+          "type": "string"
+        },
+        "run_status": {
+          "const": "COMPUTED",
+          "default": "COMPUTED",
+          "title": "Run Status",
+          "type": "string"
+        },
+        "secondary_cost_V": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Secondary Cost V"
+        },
+        "snapshot_id": {
+          "minLength": 1,
+          "title": "Snapshot Id",
+          "type": "string"
+        },
+        "solve_ms": {
+          "minimum": 0,
+          "title": "Solve Ms",
+          "type": "number"
+        },
+        "solver_status": {
+          "$ref": "#/$defs/SolverStatus"
+        },
+        "unassigned": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Unassigned"
+          },
+          "title": "Unassigned",
+          "type": "array"
+        },
+        "weighted_unassigned_U": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Weighted Unassigned U"
+        }
+      },
+      "required": [
+        "run_id",
+        "snapshot_id",
+        "dispatch_version",
+        "config_hash",
+        "proposed_at",
+        "algorithm",
+        "solver_status",
+        "solve_ms"
+      ],
+      "title": "Proposal",
+      "type": "object"
+    },
+    "ProposedAssignment": {
+      "additionalProperties": false,
+      "properties": {
+        "technician_id": {
+          "exclusiveMinimum": 0,
+          "title": "Technician Id",
+          "type": "integer"
+        },
+        "ticket_id": {
+          "exclusiveMinimum": 0,
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id",
+        "technician_id"
+      ],
+      "title": "ProposedAssignment",
+      "type": "object"
+    },
+    "ReasonedCommand": {
+      "additionalProperties": false,
+      "properties": {
+        "expected_version": {
+          "exclusiveMinimum": 0,
+          "title": "Expected Version",
+          "type": "integer"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "expected_version",
+        "reason"
+      ],
+      "title": "ReasonedCommand",
+      "type": "object"
+    },
+    "Reassign": {
+      "additionalProperties": false,
+      "properties": {
+        "expected_version": {
+          "exclusiveMinimum": 0,
+          "title": "Expected Version",
+          "type": "integer"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "remaining_minutes": {
+          "exclusiveMinimum": 0,
+          "title": "Remaining Minutes",
+          "type": "integer"
+        },
+        "risk_acknowledged": {
+          "default": false,
+          "title": "Risk Acknowledged",
+          "type": "boolean"
+        },
+        "technician_id": {
+          "exclusiveMinimum": 0,
+          "title": "Technician Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "expected_version",
+        "reason",
+        "technician_id",
+        "remaining_minutes"
+      ],
+      "title": "Reassign",
+      "type": "object"
+    },
+    "ReopenRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "expected_version": {
+          "exclusiveMinimum": 0,
+          "title": "Expected Version",
+          "type": "integer"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "expected_version",
+        "reason"
+      ],
+      "title": "ReopenRequest",
+      "type": "object"
+    },
+    "RequiredSkill": {
+      "$defs": {
+        "RequirementSource": {
+          "enum": [
+            "CATEGORY_POLICY",
+            "TASK_POLICY",
+            "RULE",
+            "MANUAL",
+            "GOLD_PROTOTYPE"
+          ],
+          "title": "RequirementSource",
+          "type": "string"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/SkillCode"
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Evidence"
+        },
+        "importance": {
+          "default": 1.0,
+          "exclusiveMinimum": 0,
+          "title": "Importance",
+          "type": "number"
+        },
+        "mandatory": {
+          "default": true,
+          "title": "Mandatory",
+          "type": "boolean"
+        },
+        "min_level": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Min Level",
+          "type": "integer"
+        },
+        "skill_id": {
+          "exclusiveMinimum": 0,
+          "title": "Skill Id",
+          "type": "integer"
+        },
+        "source": {
+          "$ref": "#/$defs/RequirementSource"
+        }
+      },
+      "required": [
+        "skill_id",
+        "code",
+        "min_level",
+        "source"
+      ],
+      "title": "RequiredSkill",
+      "type": "object"
+    },
+    "ResolveCommand": {
+      "additionalProperties": false,
+      "properties": {
+        "expected_version": {
+          "exclusiveMinimum": 0,
+          "title": "Expected Version",
+          "type": "integer"
+        },
+        "solution": {
+          "minLength": 1,
+          "title": "Solution",
+          "type": "string"
+        }
+      },
+      "required": [
+        "expected_version",
+        "solution"
+      ],
+      "title": "ResolveCommand",
+      "type": "object"
+    },
+    "ReviewCase": {
+      "$defs": {
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "ReviewStatus": {
+          "enum": [
+            "OPEN",
+            "IN_REVIEW",
+            "RESOLVED"
+          ],
+          "title": "ReviewStatus",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "blocker": {
+          "title": "Blocker",
+          "type": "boolean"
+        },
+        "dedupe_key": {
+          "minLength": 1,
+          "title": "Dedupe Key",
+          "type": "string"
+        },
+        "input_revision": {
+          "exclusiveMinimum": 0,
+          "title": "Input Revision",
+          "type": "integer"
+        },
+        "owner_supervisor_id": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Owner Supervisor Id"
+        },
+        "reason_code": {
+          "$ref": "#/$defs/Reason"
+        },
+        "status": {
+          "$ref": "#/$defs/ReviewStatus"
+        },
+        "ticket_id": {
+          "exclusiveMinimum": 0,
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id",
+        "input_revision",
+        "reason_code",
+        "blocker",
+        "status",
+        "dedupe_key"
+      ],
+      "title": "ReviewCase",
+      "type": "object"
+    },
+    "ReviewDecision": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "Correction": {
+          "additionalProperties": false,
+          "properties": {
+            "category": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Category"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "estimated_minutes": {
+              "anyOf": [
+                {
+                  "exclusiveMinimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Estimated Minutes"
+            },
+            "impact": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Level"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            },
+            "required_skills": {
+              "anyOf": [
+                {
+                  "items": {
+                    "$ref": "#/$defs/RequiredSkill"
+                  },
+                  "minItems": 1,
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Required Skills"
+            },
+            "urgency": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Level"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            }
+          },
+          "title": "Correction",
+          "type": "object"
+        },
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "RequiredSkill": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "evidence": {
+              "anyOf": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Evidence"
+            },
+            "importance": {
+              "default": 1.0,
+              "exclusiveMinimum": 0,
+              "title": "Importance",
+              "type": "number"
+            },
+            "mandatory": {
+              "default": true,
+              "title": "Mandatory",
+              "type": "boolean"
+            },
+            "min_level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Min Level",
+              "type": "integer"
+            },
+            "skill_id": {
+              "exclusiveMinimum": 0,
+              "title": "Skill Id",
+              "type": "integer"
+            },
+            "source": {
+              "$ref": "#/$defs/RequirementSource"
+            }
+          },
+          "required": [
+            "skill_id",
+            "code",
+            "min_level",
+            "source"
+          ],
+          "title": "RequiredSkill",
+          "type": "object"
+        },
+        "RequirementSource": {
+          "enum": [
+            "CATEGORY_POLICY",
+            "TASK_POLICY",
+            "RULE",
+            "MANUAL",
+            "GOLD_PROTOTYPE"
+          ],
+          "title": "RequirementSource",
+          "type": "string"
+        },
+        "ReviewAction": {
+          "enum": [
+            "CORRECT",
+            "VALIDATE",
+            "CORRECT_AND_VALIDATE",
+            "REQUEST_INFO",
+            "ESCALATE",
+            "RESUME_REOPEN"
+          ],
+          "title": "ReviewAction",
+          "type": "string"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "$ref": "#/$defs/ReviewAction"
+        },
+        "changes": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Correction"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "escalation_target": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Escalation Target"
+        },
+        "expected_version": {
+          "exclusiveMinimum": 0,
+          "title": "Expected Version",
+          "type": "integer"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "remaining_minutes": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Remaining Minutes"
+        },
+        "resolved_reasons": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "title": "Resolved Reasons",
+          "type": "array"
+        }
+      },
+      "required": [
+        "expected_version",
+        "reason",
+        "action"
+      ],
+      "title": "ReviewDecision",
+      "type": "object"
+    },
+    "ScenarioExpected": {
+      "$defs": {
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "assigned_count": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Assigned Count"
+        },
+        "assignments": {
+          "anyOf": [
+            {
+              "items": {
+                "maxItems": 2,
+                "minItems": 2,
+                "prefixItems": [
+                  {
+                    "exclusiveMinimum": 0,
+                    "type": "integer"
+                  },
+                  {
+                    "exclusiveMinimum": 0,
+                    "type": "integer"
+                  }
+                ],
+                "type": "array"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Assignments"
+        },
+        "description": {
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "must_reject": {
+          "default": false,
+          "title": "Must Reject",
+          "type": "boolean"
+        },
+        "must_remain_unassigned": {
+          "default": [],
+          "items": {
+            "exclusiveMinimum": 0,
+            "type": "integer"
+          },
+          "title": "Must Remain Unassigned",
+          "type": "array"
+        },
+        "must_retry": {
+          "default": false,
+          "title": "Must Retry",
+          "type": "boolean"
+        },
+        "preserved_owners": {
+          "default": [],
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "exclusiveMinimum": 0,
+                "type": "integer"
+              },
+              {
+                "exclusiveMinimum": 0,
+                "type": "integer"
+              }
+            ],
+            "type": "array"
+          },
+          "title": "Preserved Owners",
+          "type": "array"
+        },
+        "reasons": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "stage": {
+          "enum": [
+            "dispatch",
+            "review",
+            "command",
+            "commit"
+          ],
+          "title": "Stage",
+          "type": "string"
+        }
+      },
+      "required": [
+        "stage",
+        "description"
+      ],
+      "title": "ScenarioExpected",
+      "type": "object"
+    },
+    "SkillAssessment": {
+      "$defs": {
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/SkillCode"
+        },
+        "level": {
+          "maximum": 5,
+          "minimum": 1,
+          "title": "Level",
+          "type": "integer"
+        },
+        "verified_at": {
+          "format": "date-time",
+          "title": "Verified At",
+          "type": "string"
+        },
+        "verified_by": {
+          "exclusiveMinimum": 0,
+          "title": "Verified By",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "code",
+        "level",
+        "verified_by",
+        "verified_at"
+      ],
+      "title": "SkillAssessment",
+      "type": "object"
+    },
+    "SkillEntry": {
+      "$defs": {
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/SkillCode"
+        },
+        "id": {
+          "exclusiveMinimum": 0,
+          "title": "Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "code"
+      ],
+      "title": "SkillEntry",
+      "type": "object"
+    },
+    "SnapshotTicket": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "DispatchStatus": {
+          "enum": [
+            "PENDING_ANALYSIS",
+            "ANALYZING",
+            "REVIEW_REQUIRED",
+            "READY",
+            "QUEUED",
+            "ASSIGNED",
+            "FINISHED"
+          ],
+          "title": "DispatchStatus",
+          "type": "string"
+        },
+        "EffectiveTicketData": {
+          "additionalProperties": false,
+          "description": "Complete policy output; incomplete tickets cannot use this dispatch DTO.",
+          "properties": {
+            "category": {
+              "$ref": "#/$defs/Category"
+            },
+            "due_at": {
+              "format": "date-time",
+              "title": "Due At",
+              "type": "string"
+            },
+            "effective_data_hash": {
+              "pattern": "^[a-f0-9]{64}$",
+              "title": "Effective Data Hash",
+              "type": "string"
+            },
+            "estimated_minutes": {
+              "exclusiveMinimum": 0,
+              "title": "Estimated Minutes",
+              "type": "integer"
+            },
+            "impact": {
+              "$ref": "#/$defs/Level"
+            },
+            "information_source": {
+              "enum": [
+                "NLP_POLICY",
+                "MANUAL_VALIDATED"
+              ],
+              "title": "Information Source",
+              "type": "string"
+            },
+            "input_revision": {
+              "exclusiveMinimum": 0,
+              "title": "Input Revision",
+              "type": "integer"
+            },
+            "policy_version": {
+              "minLength": 1,
+              "title": "Policy Version",
+              "type": "string"
+            },
+            "priority": {
+              "$ref": "#/$defs/Priority"
+            },
+            "required_skills": {
+              "items": {
+                "$ref": "#/$defs/RequiredSkill"
+              },
+              "minItems": 1,
+              "title": "Required Skills",
+              "type": "array"
+            },
+            "row_version": {
+              "exclusiveMinimum": 0,
+              "title": "Row Version",
+              "type": "integer"
+            },
+            "urgency": {
+              "$ref": "#/$defs/Level"
+            },
+            "validation": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/ValidationMarker"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null
+            }
+          },
+          "required": [
+            "category",
+            "required_skills",
+            "impact",
+            "urgency",
+            "priority",
+            "estimated_minutes",
+            "due_at",
+            "policy_version",
+            "input_revision",
+            "row_version",
+            "effective_data_hash",
+            "information_source"
+          ],
+          "title": "EffectiveTicketData",
+          "type": "object"
+        },
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "Priority": {
+          "enum": [
+            "P1_CRITICAL",
+            "P2_HIGH",
+            "P3_MEDIUM",
+            "P4_LOW"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        },
+        "RequiredSkill": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "evidence": {
+              "anyOf": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Evidence"
+            },
+            "importance": {
+              "default": 1.0,
+              "exclusiveMinimum": 0,
+              "title": "Importance",
+              "type": "number"
+            },
+            "mandatory": {
+              "default": true,
+              "title": "Mandatory",
+              "type": "boolean"
+            },
+            "min_level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Min Level",
+              "type": "integer"
+            },
+            "skill_id": {
+              "exclusiveMinimum": 0,
+              "title": "Skill Id",
+              "type": "integer"
+            },
+            "source": {
+              "$ref": "#/$defs/RequirementSource"
+            }
+          },
+          "required": [
+            "skill_id",
+            "code",
+            "min_level",
+            "source"
+          ],
+          "title": "RequiredSkill",
+          "type": "object"
+        },
+        "RequirementSource": {
+          "enum": [
+            "CATEGORY_POLICY",
+            "TASK_POLICY",
+            "RULE",
+            "MANUAL",
+            "GOLD_PROTOTYPE"
+          ],
+          "title": "RequirementSource",
+          "type": "string"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        },
+        "ValidationMarker": {
+          "additionalProperties": false,
+          "properties": {
+            "effective_data_hash": {
+              "pattern": "^[a-f0-9]{64}$",
+              "title": "Effective Data Hash",
+              "type": "string"
+            },
+            "input_revision": {
+              "exclusiveMinimum": 0,
+              "title": "Input Revision",
+              "type": "integer"
+            },
+            "validated_at": {
+              "format": "date-time",
+              "title": "Validated At",
+              "type": "string"
+            },
+            "validated_by": {
+              "exclusiveMinimum": 0,
+              "title": "Validated By",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "input_revision",
+            "effective_data_hash",
+            "validated_by",
+            "validated_at"
+          ],
+          "title": "ValidationMarker",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "dispatch_status": {
+          "$ref": "#/$defs/DispatchStatus"
+        },
+        "effective": {
+          "$ref": "#/$defs/EffectiveTicketData"
+        },
+        "review_blockers": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "title": "Review Blockers",
+          "type": "array"
+        },
+        "ticket_id": {
+          "exclusiveMinimum": 0,
+          "title": "Ticket Id",
+          "type": "integer"
+        },
+        "ticket_status": {
+          "const": "OPEN",
+          "default": "OPEN",
+          "title": "Ticket Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ticket_id",
+        "created_at",
+        "dispatch_status",
+        "effective"
+      ],
+      "title": "SnapshotTicket",
+      "type": "object"
+    },
+    "SolverConfig": {
+      "$defs": {
+        "Priority": {
+          "enum": [
+            "P1_CRITICAL",
+            "P2_HIGH",
+            "P3_MEDIUM",
+            "P4_LOW"
+          ],
+          "title": "Priority",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "M_rule": {
+          "const": "bounded_V_max_plus_one",
+          "default": "bounded_V_max_plus_one",
+          "title": "M Rule",
+          "type": "string"
+        },
+        "alpha": {
+          "minimum": 0,
+          "title": "Alpha",
+          "type": "integer"
+        },
+        "beta": {
+          "minimum": 0,
+          "title": "Beta",
+          "type": "integer"
+        },
+        "block_sla_risk": {
+          "title": "Block Sla Risk",
+          "type": "boolean"
+        },
+        "deadline_hard_constraint": {
+          "const": false,
+          "default": false,
+          "title": "Deadline Hard Constraint",
+          "type": "boolean"
+        },
+        "gamma": {
+          "minimum": 0,
+          "title": "Gamma",
+          "type": "integer"
+        },
+        "max_rebuilds_per_wakeup": {
+          "minimum": 0,
+          "title": "Max Rebuilds Per Wakeup",
+          "type": "integer"
+        },
+        "objective": {
+          "const": "M*U+V",
+          "default": "M*U+V",
+          "title": "Objective",
+          "type": "string"
+        },
+        "priority_weights": {
+          "additionalProperties": {
+            "exclusiveMinimum": 0,
+            "type": "integer"
+          },
+          "propertyNames": {
+            "$ref": "#/$defs/Priority"
+          },
+          "title": "Priority Weights",
+          "type": "object"
+        },
+        "ratio_scale_Q": {
+          "exclusiveMinimum": 0,
+          "title": "Ratio Scale Q",
+          "type": "integer"
+        },
+        "risk_scale_minutes_H": {
+          "exclusiveMinimum": 0,
+          "title": "Risk Scale Minutes H",
+          "type": "integer"
+        },
+        "risk_threshold": {
+          "maximum": 1000,
+          "minimum": 0,
+          "title": "Risk Threshold",
+          "type": "integer"
+        },
+        "search_workers": {
+          "exclusiveMinimum": 0,
+          "title": "Search Workers",
+          "type": "integer"
+        },
+        "seed": {
+          "minimum": 0,
+          "title": "Seed",
+          "type": "integer"
+        },
+        "time_limit_seconds": {
+          "exclusiveMinimum": 0,
+          "title": "Time Limit Seconds",
+          "type": "number"
+        }
+      },
+      "required": [
+        "priority_weights",
+        "alpha",
+        "beta",
+        "gamma",
+        "ratio_scale_Q",
+        "risk_scale_minutes_H",
+        "risk_threshold",
+        "block_sla_risk",
+        "max_rebuilds_per_wakeup",
+        "time_limit_seconds",
+        "search_workers",
+        "seed"
+      ],
+      "title": "SolverConfig",
+      "type": "object"
+    },
+    "TaskPolicy": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "RequiredSkill": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "evidence": {
+              "anyOf": [
+                {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Evidence"
+            },
+            "importance": {
+              "default": 1.0,
+              "exclusiveMinimum": 0,
+              "title": "Importance",
+              "type": "number"
+            },
+            "mandatory": {
+              "default": true,
+              "title": "Mandatory",
+              "type": "boolean"
+            },
+            "min_level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Min Level",
+              "type": "integer"
+            },
+            "skill_id": {
+              "exclusiveMinimum": 0,
+              "title": "Skill Id",
+              "type": "integer"
+            },
+            "source": {
+              "$ref": "#/$defs/RequirementSource"
+            }
+          },
+          "required": [
+            "skill_id",
+            "code",
+            "min_level",
+            "source"
+          ],
+          "title": "RequiredSkill",
+          "type": "object"
+        },
+        "RequirementSource": {
+          "enum": [
+            "CATEGORY_POLICY",
+            "TASK_POLICY",
+            "RULE",
+            "MANUAL",
+            "GOLD_PROTOTYPE"
+          ],
+          "title": "RequirementSource",
+          "type": "string"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "$ref": "#/$defs/Category"
+        },
+        "estimated_minutes": {
+          "exclusiveMinimum": 0,
+          "title": "Estimated Minutes",
+          "type": "integer"
+        },
+        "required_skills": {
+          "items": {
+            "$ref": "#/$defs/RequiredSkill"
+          },
+          "minItems": 1,
+          "title": "Required Skills",
+          "type": "array"
+        }
+      },
+      "required": [
+        "category",
+        "required_skills",
+        "estimated_minutes"
+      ],
+      "title": "TaskPolicy",
+      "type": "object"
+    },
+    "Taxonomy": {
+      "$defs": {
+        "Category": {
+          "enum": [
+            "NETWORK",
+            "HARDWARE",
+            "SOFTWARE",
+            "ACCOUNT_ACCESS",
+            "EMAIL_COLLAB",
+            "OTHER"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "CategoryEntry": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/Category"
+            },
+            "id": {
+              "exclusiveMinimum": 0,
+              "title": "Id",
+              "type": "integer"
+            },
+            "skills": {
+              "items": {
+                "$ref": "#/$defs/SkillCode"
+              },
+              "title": "Skills",
+              "type": "array"
+            }
+          },
+          "required": [
+            "id",
+            "code",
+            "skills"
+          ],
+          "title": "CategoryEntry",
+          "type": "object"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        },
+        "SkillEntry": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "id": {
+              "exclusiveMinimum": 0,
+              "title": "Id",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "id",
+            "code"
+          ],
+          "title": "SkillEntry",
+          "type": "object"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "categories": {
+          "items": {
+            "$ref": "#/$defs/CategoryEntry"
+          },
+          "title": "Categories",
+          "type": "array"
+        },
+        "skills": {
+          "items": {
+            "$ref": "#/$defs/SkillEntry"
+          },
+          "title": "Skills",
+          "type": "array"
+        },
+        "source": {
+          "const": "prototype_from_doc01_section4",
+          "title": "Source",
+          "type": "string"
+        },
+        "version": {
+          "minLength": 1,
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "version",
+        "source",
+        "categories",
+        "skills"
+      ],
+      "title": "Taxonomy",
+      "type": "object"
+    },
+    "TechnicianResource": {
+      "$defs": {
+        "Role": {
+          "enum": [
+            "REQUESTER",
+            "TECHNICIAN",
+            "SUPERVISOR",
+            "IT_MANAGER",
+            "SYSTEM_ADMINISTRATOR"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "SkillAssessment": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "$ref": "#/$defs/SkillCode"
+            },
+            "level": {
+              "maximum": 5,
+              "minimum": 1,
+              "title": "Level",
+              "type": "integer"
+            },
+            "verified_at": {
+              "format": "date-time",
+              "title": "Verified At",
+              "type": "string"
+            },
+            "verified_by": {
+              "exclusiveMinimum": 0,
+              "title": "Verified By",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "code",
+            "level",
+            "verified_by",
+            "verified_at"
+          ],
+          "title": "SkillAssessment",
+          "type": "object"
+        },
+        "SkillCode": {
+          "enum": [
+            "NET_BASIC",
+            "LAN_TCPIP",
+            "WIFI_VPN",
+            "DNS_CONNECTIVITY",
+            "PC_HARDWARE",
+            "PRINTER_SUPPORT",
+            "OS_SUPPORT",
+            "APP_SUPPORT",
+            "IDENTITY_ACCESS",
+            "PERMISSION_SUPPORT",
+            "EMAIL_SUPPORT",
+            "COLLAB_SUPPORT"
+          ],
+          "title": "SkillCode",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "account_active": {
+          "title": "Account Active",
+          "type": "boolean"
+        },
+        "available": {
+          "title": "Available",
+          "type": "boolean"
+        },
+        "capacity_minutes": {
+          "minimum": 0,
+          "title": "Capacity Minutes",
+          "type": "integer"
+        },
+        "department_id": {
+          "exclusiveMinimum": 0,
+          "title": "Department Id",
+          "type": "integer"
+        },
+        "max_active": {
+          "minimum": 0,
+          "title": "Max Active",
+          "type": "integer"
+        },
+        "on_leave": {
+          "default": false,
+          "title": "On Leave",
+          "type": "boolean"
+        },
+        "resource_version": {
+          "exclusiveMinimum": 0,
+          "title": "Resource Version",
+          "type": "integer"
+        },
+        "roles": {
+          "items": {
+            "$ref": "#/$defs/Role"
+          },
+          "title": "Roles",
+          "type": "array"
+        },
+        "shift_end": {
+          "format": "date-time",
+          "title": "Shift End",
+          "type": "string"
+        },
+        "shift_start": {
+          "format": "date-time",
+          "title": "Shift Start",
+          "type": "string"
+        },
+        "skills": {
+          "items": {
+            "$ref": "#/$defs/SkillAssessment"
+          },
+          "title": "Skills",
+          "type": "array"
+        },
+        "technician_id": {
+          "exclusiveMinimum": 0,
+          "title": "Technician Id",
+          "type": "integer"
+        },
+        "user_id": {
+          "exclusiveMinimum": 0,
+          "title": "User Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "technician_id",
+        "user_id",
+        "department_id",
+        "roles",
+        "account_active",
+        "available",
+        "shift_start",
+        "shift_end",
+        "capacity_minutes",
+        "max_active",
+        "resource_version",
+        "skills"
+      ],
+      "title": "TechnicianResource",
+      "type": "object"
+    },
+    "TicketInput": {
+      "$defs": {
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "description": {
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "family_id": {
+          "minLength": 1,
+          "title": "Family Id",
+          "type": "string"
+        },
+        "impact": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Level"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "incident_group_id": {
+          "minLength": 1,
+          "title": "Incident Group Id",
+          "type": "string"
+        },
+        "source": {
+          "const": "author_created_synthetic",
+          "default": "author_created_synthetic",
+          "title": "Source",
+          "type": "string"
+        },
+        "split": {
+          "enum": [
+            "dev",
+            "validation",
+            "test"
+          ],
+          "title": "Split",
+          "type": "string"
+        },
+        "ticket_sample_id": {
+          "minLength": 1,
+          "title": "Ticket Sample Id",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "urgency_reported": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Level"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "ticket_sample_id",
+        "incident_group_id",
+        "family_id",
+        "split",
+        "title",
+        "description",
+        "impact",
+        "urgency_reported",
+        "created_at"
+      ],
+      "title": "TicketInput",
+      "type": "object"
+    },
+    "Unassigned": {
+      "$defs": {
+        "Reason": {
+          "enum": [
+            "INCOMPLETE_INFO",
+            "AMBIGUOUS",
+            "OTHER",
+            "UNKNOWN_SKILL",
+            "TEXT_TOO_LONG",
+            "POSSIBLE_MULTI_ISSUE",
+            "URGENCY_CONFLICT",
+            "LOW_SCORE",
+            "LOW_MARGIN",
+            "CRITICAL",
+            "NLP_ERROR",
+            "NO_SKILL_CANDIDATE",
+            "NO_AVAILABLE_TECH",
+            "NO_CAPACITY",
+            "NO_ACTIVE_SLOT",
+            "DEFERRED_BY_BATCH",
+            "SLA_RISK",
+            "SLA_BREACHED",
+            "TECHNICIAN_UNABLE",
+            "DATA_CHANGED_AFTER_ASSIGNMENT",
+            "REOPEN_REQUEST",
+            "OVERLOAD",
+            "STALE_SNAPSHOT",
+            "SOLVER_UNKNOWN",
+            "SOLVER_INFEASIBLE",
+            "SOLVER_MODEL_INVALID"
+          ],
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "reasons": {
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "minItems": 1,
+          "title": "Reasons",
+          "type": "array"
+        },
+        "ticket_id": {
+          "exclusiveMinimum": 0,
+          "title": "Ticket Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ticket_id",
+        "reasons"
+      ],
+      "title": "Unassigned",
+      "type": "object"
+    },
+    "UrgencySuggestion": {
+      "$defs": {
+        "Level": {
+          "enum": [
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ],
+          "title": "Level",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false,
+      "properties": {
+        "evidence": {
+          "minLength": 1,
+          "title": "Evidence",
+          "type": "string"
+        },
+        "source": {
+          "const": "RULE",
+          "default": "RULE",
+          "title": "Source",
+          "type": "string"
+        },
+        "value": {
+          "$ref": "#/$defs/Level"
+        }
+      },
+      "required": [
+        "value",
+        "evidence"
+      ],
+      "title": "UrgencySuggestion",
+      "type": "object"
+    },
+    "ValidationMarker": {
+      "additionalProperties": false,
+      "properties": {
+        "effective_data_hash": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Effective Data Hash",
+          "type": "string"
+        },
+        "input_revision": {
+          "exclusiveMinimum": 0,
+          "title": "Input Revision",
+          "type": "integer"
+        },
+        "validated_at": {
+          "format": "date-time",
+          "title": "Validated At",
+          "type": "string"
+        },
+        "validated_by": {
+          "exclusiveMinimum": 0,
+          "title": "Validated By",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "input_revision",
+        "effective_data_hash",
+        "validated_by",
+        "validated_at"
+      ],
+      "title": "ValidationMarker",
+      "type": "object"
+    },
+    "VersionMetadata": {
+      "additionalProperties": false,
+      "properties": {
+        "model_id": {
+          "minLength": 1,
+          "title": "Model Id",
+          "type": "string"
+        },
+        "model_revision": {
+          "pattern": "^[a-f0-9]{40}$",
+          "title": "Model Revision",
+          "type": "string"
+        },
+        "preprocess_version": {
+          "minLength": 1,
+          "title": "Preprocess Version",
+          "type": "string"
+        },
+        "reference_version": {
+          "minLength": 1,
+          "title": "Reference Version",
+          "type": "string"
+        },
+        "rule_version": {
+          "minLength": 1,
+          "title": "Rule Version",
+          "type": "string"
+        },
+        "taxonomy_version": {
+          "minLength": 1,
+          "title": "Taxonomy Version",
+          "type": "string"
+        },
+        "template_version": {
+          "minLength": 1,
+          "title": "Template Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "model_id",
+        "model_revision",
+        "reference_version",
+        "rule_version",
+        "taxonomy_version",
+        "preprocess_version",
+        "template_version"
+      ],
+      "title": "VersionMetadata",
+      "type": "object"
+    },
+    "VersionedCommand": {
+      "additionalProperties": false,
+      "properties": {
+        "expected_version": {
+          "exclusiveMinimum": 0,
+          "title": "Expected Version",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "expected_version"
+      ],
+      "title": "VersionedCommand",
+      "type": "object"
+    }
+  }
+}

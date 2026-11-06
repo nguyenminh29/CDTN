@@ -1,0 +1,20 @@
+[
+  {
+    "file": "node-v24.22.2-win-x64.zip",
+    "url": "https://nodejs.org/dist/v24.22.2/node-v24.22.2-win-x64.zip",
+    "bytes": 37754834,
+    "sha256": "ca1bff5d8ead13c9f2ea404a176db46bd430704d5b5113734049fa365e7799e2"
+  },
+  {
+    "file": "node-SHASUMS256.txt",
+    "url": "https://nodejs.org/dist/v24.22.2/SHASUMS256.txt",
+    "bytes": 3171,
+    "sha256": "aec92ae945293821c22aed4c37b97741688254bac353b861fc9fb25b81ce4567"
+  },
+  {
+    "file": "mysql-8.4.13-winx64.zip",
+    "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13-winx64.zip",
+    "bytes": 281154912,
+    "sha256": "e9cd98b1d23f122987b1afca26ad942efec5891481103d48ae3cde237fa3ea54"
+  }
+]

@@ -1,0 +1,6 @@
+# Preserve exact bytes used by runtime/config/data/evidence hash manifests.
+# Keep existing LF/CRLF content; never normalize historical artifacts on checkout.
+* -text
+
+# Preserve the existing upstream LICENSE blob and its text handling.
+/LICENSE text eol=lf

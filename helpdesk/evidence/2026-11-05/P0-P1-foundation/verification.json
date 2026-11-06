@@ -1,0 +1,73 @@
+{
+  "evidence_id": "FOUNDATION-20261105-v1",
+  "timestamp_utc": "2026-11-05T09:09:51.808794+00:00",
+  "result": "PASS",
+  "tasks_completed": [
+    "P0-04",
+    "P0-05",
+    "P1-01",
+    "P1-02",
+    "P1-03",
+    "P1-04"
+  ],
+  "retained_done": {
+    "P0-02": {
+      "historical_result": "PASS",
+      "source_and_lock_files_checked": 3,
+      "mismatches": []
+    },
+    "P0-03": {
+      "historical_result": "PASS",
+      "source_and_lock_files_checked": 13,
+      "mismatches": []
+    },
+    "P2-01": {
+      "historical_result": "PASS",
+      "files_checked": 4,
+      "encoder_rerun": false
+    },
+    "P0-01": {
+      "inventory_present": true,
+      "historical_result": true
+    }
+  },
+  "core_task_count": 51,
+  "core_tasks_done": [
+    "P0-01",
+    "P0-02",
+    "P0-03",
+    "P0-04",
+    "P0-05",
+    "P1-01",
+    "P1-02",
+    "P1-03",
+    "P1-04",
+    "P2-01"
+  ],
+  "gate": "G0; no other gate accepted",
+  "pytest_passed": 28,
+  "checks": {
+    "existing_source_locks_encoder_and_references_preserved_except_plan": true,
+    "group_split_reference_catalog_policy_and_fixture_checks": true,
+    "holdout_labels_hash_checked_not_opened_by_audit": true,
+    "no_NLP_solver_DB_or_environment_rerun": true,
+    "local_links_resolve": true
+  },
+  "changed_preexisting_files": [
+    "research\\10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md"
+  ],
+  "local_link_count": 104,
+  "artifact_manifest": "artifact-manifest.json",
+  "artifact_manifest_sha256": "eb9f52b0606e7cf4cb6526d38339cc9d0e0d26b961fa21cafdd5b04e6378f6e0",
+  "artifact_count": 38,
+  "git_commit": null,
+  "limits": [
+    "Synthetic single-annotator prototype labels; no independent expert review or enterprise representativeness.",
+    "Test was authored/structurally validated during P1 then hash-locked; not a blind human study.",
+    "Leakage checks are family/group/exact-text and lexical screening, not proof of all semantic independence.",
+    "Scenario expected outcomes and tiny arithmetic checks are not production solver/API/DB acceptance.",
+    "P2-02..04, P3 and later implementation not started in this stage; G1 not accepted.",
+    "Historical evidence remains historical: no claim DB was re-inspected or encoder re-benchmarked now."
+  ],
+  "next": "P2-02 -> P2-03 -> P2-04 in the NLP stage; keep holdout locked"
+}

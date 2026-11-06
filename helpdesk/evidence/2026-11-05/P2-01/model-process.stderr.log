@@ -1,0 +1,10 @@
+Token indices sequence length is longer than the specified maximum sequence length for this model (129 > 128). Running this sequence through the model will result in indexing errors
+Traceback (most recent call last):
+  File "D:\CodexData\.chatgpt-projects\g-p-6ac071b07cb88191927555708c8dd823\helpdesk\scripts\check-nlp-model.py", line 197, in <module>
+    main()
+  File "D:\CodexData\.chatgpt-projects\g-p-6ac071b07cb88191927555708c8dd823\helpdesk\scripts\check-nlp-model.py", line 146, in main
+    print(json.dumps(child(), ensure_ascii=False))
+                     ^^^^^^^
+  File "D:\CodexData\.chatgpt-projects\g-p-6ac071b07cb88191927555708c8dd823\helpdesk\scripts\check-nlp-model.py", line 115, in child
+    import psutil
+ModuleNotFoundError: No module named 'psutil'

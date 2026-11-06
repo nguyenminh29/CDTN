@@ -1,0 +1,89 @@
+{
+  "checked_at": "2026-11-04T17:26:53.873607+07:00",
+  "evidence_id": "INV-20261104-v1",
+  "scope": "P0-01 inventory artifact verification only; not environment, schema or application acceptance",
+  "passed": true,
+  "checks": {
+    "only_plan_changed_among_original_references": true,
+    "no_reference_added_or_removed": true,
+    "pilot_artifacts_unchanged": true,
+    "sources_remains_empty": true,
+    "core_backlog_still_51": true,
+    "only_P0_01_done": true,
+    "dashboard_count_matches": true,
+    "next_task_P0_02_recorded": true,
+    "all_new_local_links_resolve": true,
+    "local_model_files_match_historical_manifest": true,
+    "lab_files_match_historical_manifest": true,
+    "pilot_scripts_match_historical_manifest": true,
+    "mysql_service_observation_recorded": true,
+    "schema_access_limit_recorded": true,
+    "sql_audit_explicitly_not_run": true,
+    "historical_test_consumed_recorded": true,
+    "baseline_mysql84_and_node24_preserved": true
+  },
+  "original_reference_file_count": 65,
+  "changed_original_reference_paths": [
+    "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\research\\10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md"
+  ],
+  "pilot_original_file_count": 41,
+  "changed_pilot_paths": [],
+  "checked_local_link_count": 24,
+  "missing_links": [],
+  "core_task_count": 51,
+  "done_task_ids": [
+    "P0-01"
+  ],
+  "files": [
+    {
+      "path": "helpdesk\\evidence\\2026-11-04\\P0-01\\artifact-audit.json",
+      "bytes": 13812,
+      "sha256": "37981c1795f779768486694ac87ef294a5ee59553ab2b29e9886908fec7d2983"
+    },
+    {
+      "path": "helpdesk\\evidence\\2026-11-04\\P0-01\\audit_artifacts.py",
+      "bytes": 6931,
+      "sha256": "b8d2b38bc3cc1d5ff281b582d0cddf36d08cfa6598c98fbf39829e320dd6a100"
+    },
+    {
+      "path": "helpdesk\\evidence\\2026-11-04\\P0-01\\collect_inventory.ps1",
+      "bytes": 4989,
+      "sha256": "b02195d2a8fa920a6fd29d4ff57f11ed56803a67e07a29c54fc5fb783876141e"
+    },
+    {
+      "path": "helpdesk\\evidence\\2026-11-04\\P0-01\\filesystem-observation.json",
+      "bytes": 42693,
+      "sha256": "03bcac3c9df21f324cd958852da3dbdd7185526f94229ed6ff457981162ae187"
+    },
+    {
+      "path": "helpdesk\\evidence\\2026-11-04\\P0-01\\host-observation.json",
+      "bytes": 1166,
+      "sha256": "00458ede4c261a2bb57925846e79281143bb8ae20b24342837350573ac1559ae"
+    },
+    {
+      "path": "helpdesk\\evidence\\2026-11-04\\P0-01\\pilot-hashes-before.json",
+      "bytes": 10356,
+      "sha256": "a50ed500362791c347f1e7fde5485cca81138d8f678a55ff361d2fad7dac34f0"
+    },
+    {
+      "path": "helpdesk\\evidence\\2026-11-04\\P0-01\\reference-hashes-before.json",
+      "bytes": 17557,
+      "sha256": "3ba460b4a8cd4869018f1ecb1f678718a6925d3b6a91da6dd9c0e254f5478034"
+    },
+    {
+      "path": "helpdesk\\evidence\\2026-11-04\\P0-01\\verify_inventory.py",
+      "bytes": 4644,
+      "sha256": "e80af958c1d94e4a1b025f6629d6f4452f3bf1ee19c487a7acfbb0772724d898"
+    },
+    {
+      "path": "research\\10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md",
+      "bytes": 61750,
+      "sha256": "ba56fddea2ed134090a6b0568744c47a6fe541b921767c378dd0f83fef128fcc"
+    },
+    {
+      "path": "helpdesk\\docs\\implementation\\inventory.md",
+      "bytes": 16347,
+      "sha256": "57f03e7e2b4a6d3613fb48e2c1164a0084827294239d147f23abe9e7882269bf"
+    }
+  ]
+}

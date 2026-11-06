@@ -1,0 +1,3 @@
+# Keep AGENTS within the documented default 32 KiB budget.
+# Inherit model, sandbox, approvals, tools and user-level skills.
+project_doc_max_bytes = 32768

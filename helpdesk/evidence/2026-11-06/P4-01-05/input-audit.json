@@ -1,0 +1,16 @@
+{
+  "integrity": "PASS",
+  "prior_files": 44,
+  "config_lock": "UNCHANGED",
+  "mysql": {
+    "version": "8.4.13",
+    "port": 3307,
+    "db": "helpdesk_dev",
+    "isolation_level": "REPEATABLE-READ"
+  },
+  "datadir_matches_project": true,
+  "existing_tables": {},
+  "legacy_database": "NOT_AUDITED_NO_CONNECTION",
+  "holdout_access": "HASH_ONLY",
+  "source_hashes": {}
+}

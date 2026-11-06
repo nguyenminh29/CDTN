@@ -1,0 +1,1442 @@
+[
+  {
+    "snapshot_id": "normal_20261017",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261017",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261017",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261017",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261018",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261018",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261018",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "normal_20261018",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "normal_20261019",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261019",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261019",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261019",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261020",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261020",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "normal_20261020",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "normal_20261020",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "normal_20261021",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261021",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261021",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261021",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261022",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261022",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261022",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "normal_20261022",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "normal_20261023",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261023",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261023",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261023",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261024",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261024",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261024",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "normal_20261024",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "normal_20261025",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261025",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261025",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261025",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "normal_20261026",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261026",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261026",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "normal_20261026",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "normal_20261027",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261027",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261027",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "normal_20261027",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "normal_20261028",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261028",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261028",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261028",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261029",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261029",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261029",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261029",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261030",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261030",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261030",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "normal_20261030",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "normal_20261031",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261031",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261031",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261031",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261032",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261032",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261032",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261032",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261033",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261033",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261033",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261033",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261034",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261034",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "normal_20261034",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "normal_20261034",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "normal_20261035",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261035",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "normal_20261035",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "normal_20261035",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261036",
+    "regime": "normal",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261036",
+    "regime": "normal",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "normal_20261036",
+    "regime": "normal",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "normal_20261036",
+    "regime": "normal",
+    "actual_duration_factor": 1.5,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "scarce_20261017",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261017",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "scarce_20261017",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "scarce_20261017",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "scarce_20261018",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "scarce_20261018",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261018",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261018",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261019",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "scarce_20261019",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "scarce_20261019",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261019",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261020",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261020",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261020",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "scarce_20261020",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261021",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261021",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261021",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261021",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261022",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261022",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261022",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "scarce_20261022",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "scarce_20261023",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "scarce_20261023",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "scarce_20261023",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261023",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261024",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261024",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261024",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 9
+  },
+  {
+    "snapshot_id": "scarce_20261024",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 9
+  },
+  {
+    "snapshot_id": "scarce_20261025",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "scarce_20261025",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "scarce_20261025",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "scarce_20261025",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "scarce_20261026",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261026",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261026",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261026",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261027",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "scarce_20261027",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261027",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 7
+  },
+  {
+    "snapshot_id": "scarce_20261027",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 8
+  },
+  {
+    "snapshot_id": "scarce_20261028",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261028",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261028",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "scarce_20261028",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "scarce_20261029",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "scarce_20261029",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "scarce_20261029",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "scarce_20261029",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "scarce_20261030",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "scarce_20261030",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261030",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261030",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261031",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261031",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261031",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261031",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261032",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261032",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261032",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "scarce_20261032",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261033",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261033",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "scarce_20261033",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "scarce_20261033",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261034",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261034",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261034",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261034",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "scarce_20261035",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "scarce_20261035",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "scarce_20261035",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "scarce_20261035",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "scarce_20261036",
+    "regime": "scarce",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "scarce_20261036",
+    "regime": "scarce",
+    "actual_duration_factor": 1,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "scarce_20261036",
+    "regime": "scarce",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "scarce_20261036",
+    "regime": "scarce",
+    "actual_duration_factor": 1.5,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "overloaded_20261017",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "overloaded_20261017",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "overloaded_20261017",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "overloaded_20261017",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "overloaded_20261018",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "overloaded_20261018",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "overloaded_20261018",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 9
+  },
+  {
+    "snapshot_id": "overloaded_20261018",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 9
+  },
+  {
+    "snapshot_id": "overloaded_20261019",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "overloaded_20261019",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "overloaded_20261019",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "overloaded_20261019",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "overloaded_20261020",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 7
+  },
+  {
+    "snapshot_id": "overloaded_20261020",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 9
+  },
+  {
+    "snapshot_id": "overloaded_20261020",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 11
+  },
+  {
+    "snapshot_id": "overloaded_20261020",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 11
+  },
+  {
+    "snapshot_id": "overloaded_20261021",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "overloaded_20261021",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "overloaded_20261021",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 7
+  },
+  {
+    "snapshot_id": "overloaded_20261021",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 7
+  },
+  {
+    "snapshot_id": "overloaded_20261022",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "overloaded_20261022",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "overloaded_20261022",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 7
+  },
+  {
+    "snapshot_id": "overloaded_20261022",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 7
+  },
+  {
+    "snapshot_id": "overloaded_20261023",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "overloaded_20261023",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "overloaded_20261023",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "overloaded_20261023",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "overloaded_20261024",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "overloaded_20261024",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "overloaded_20261024",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 9
+  },
+  {
+    "snapshot_id": "overloaded_20261024",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 9
+  },
+  {
+    "snapshot_id": "overloaded_20261025",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "overloaded_20261025",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "overloaded_20261025",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "overloaded_20261025",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 9
+  },
+  {
+    "snapshot_id": "overloaded_20261026",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "overloaded_20261026",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "overloaded_20261026",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "overloaded_20261026",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "overloaded_20261027",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "overloaded_20261027",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "overloaded_20261027",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 7
+  },
+  {
+    "snapshot_id": "overloaded_20261027",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 8
+  },
+  {
+    "snapshot_id": "overloaded_20261028",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "overloaded_20261028",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "overloaded_20261028",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "overloaded_20261028",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "overloaded_20261029",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "overloaded_20261029",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "overloaded_20261029",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 9
+  },
+  {
+    "snapshot_id": "overloaded_20261029",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 10
+  },
+  {
+    "snapshot_id": "overloaded_20261030",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "overloaded_20261030",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "overloaded_20261030",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 11
+  },
+  {
+    "snapshot_id": "overloaded_20261030",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 11
+  },
+  {
+    "snapshot_id": "overloaded_20261031",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "overloaded_20261031",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "overloaded_20261031",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "overloaded_20261031",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "overloaded_20261032",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "overloaded_20261032",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "overloaded_20261032",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "overloaded_20261032",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "overloaded_20261033",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 2
+  },
+  {
+    "snapshot_id": "overloaded_20261033",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "overloaded_20261033",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 6
+  },
+  {
+    "snapshot_id": "overloaded_20261033",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 7
+  },
+  {
+    "snapshot_id": "overloaded_20261034",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "overloaded_20261034",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 8
+  },
+  {
+    "snapshot_id": "overloaded_20261034",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 11
+  },
+  {
+    "snapshot_id": "overloaded_20261034",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 12
+  },
+  {
+    "snapshot_id": "overloaded_20261035",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 0
+  },
+  {
+    "snapshot_id": "overloaded_20261035",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "overloaded_20261035",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 1
+  },
+  {
+    "snapshot_id": "overloaded_20261035",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 4
+  },
+  {
+    "snapshot_id": "overloaded_20261036",
+    "regime": "overloaded",
+    "actual_duration_factor": 0.75,
+    "projected_late": 3
+  },
+  {
+    "snapshot_id": "overloaded_20261036",
+    "regime": "overloaded",
+    "actual_duration_factor": 1,
+    "projected_late": 5
+  },
+  {
+    "snapshot_id": "overloaded_20261036",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.25,
+    "projected_late": 9
+  },
+  {
+    "snapshot_id": "overloaded_20261036",
+    "regime": "overloaded",
+    "actual_duration_factor": 1.5,
+    "projected_late": 10
+  }
+]

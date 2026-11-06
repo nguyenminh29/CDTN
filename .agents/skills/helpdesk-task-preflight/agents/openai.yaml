@@ -1,0 +1,4 @@
+interface:
+  display_name: "Helpdesk: tiền kiểm task"
+  short_description: "Check task dependencies and approved change scope"
+  default_prompt: "Dùng $helpdesk-task-preflight để kiểm tra task được giao, dependency và phạm vi thay đổi theo research hiện tại."

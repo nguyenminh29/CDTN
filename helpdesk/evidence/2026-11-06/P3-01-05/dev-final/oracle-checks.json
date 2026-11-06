@@ -1,0 +1,308 @@
+[
+  {
+    "scenario_id": "F-S01-normal",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 0,
+        "V": 1400,
+        "M": 9001,
+        "F": 1400,
+        "z": 500,
+        "skill_sum": 400,
+        "weighted_risk": 0
+      },
+      "enumerated": 3,
+      "legal": 3
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S01-existing-fixed",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 0,
+        "V": 1400,
+        "M": 9001,
+        "F": 1400,
+        "z": 500,
+        "skill_sum": 400,
+        "weighted_risk": 0
+      },
+      "enumerated": 3,
+      "legal": 2
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S02-rare-skill",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 0,
+        "V": 2600,
+        "M": 16001,
+        "F": 2600,
+        "z": 1000,
+        "skill_sum": 600,
+        "weighted_risk": 0
+      },
+      "enumerated": 9,
+      "legal": 5
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S03-priority-capacity",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 1,
+        "V": 2400,
+        "M": 24001,
+        "F": 26401,
+        "z": 1000,
+        "skill_sum": 400,
+        "weighted_risk": 0
+      },
+      "enumerated": 4,
+      "legal": 3
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S04-one-no-skill",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 3,
+        "V": 1400,
+        "M": 16001,
+        "F": 49403,
+        "z": 500,
+        "skill_sum": 400,
+        "weighted_risk": 0
+      },
+      "enumerated": 9,
+      "legal": 3
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S04-no-resources",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 3,
+        "V": 0,
+        "M": 7001,
+        "F": 21003,
+        "z": 0,
+        "skill_sum": 0,
+        "weighted_risk": 0
+      },
+      "enumerated": 1,
+      "legal": 1
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S05-off-shift",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 3,
+        "V": 0,
+        "M": 7001,
+        "F": 21003,
+        "z": 0,
+        "skill_sum": 0,
+        "weighted_risk": 0
+      },
+      "enumerated": 3,
+      "legal": 1
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S05-leave-unavailable",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 3,
+        "V": 0,
+        "M": 7001,
+        "F": 21003,
+        "z": 0,
+        "skill_sum": 0,
+        "weighted_risk": 0
+      },
+      "enumerated": 3,
+      "legal": 1
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-minutes-short",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 3,
+        "V": 0,
+        "M": 9001,
+        "F": 27003,
+        "z": 0,
+        "skill_sum": 0,
+        "weighted_risk": 0
+      },
+      "enumerated": 3,
+      "legal": 1
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-slots-full",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 3,
+        "V": 34,
+        "M": 9001,
+        "F": 27037,
+        "z": 17,
+        "skill_sum": 0,
+        "weighted_risk": 0
+      },
+      "enumerated": 3,
+      "legal": 1
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S06-near-deadline",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 0,
+        "V": 3648,
+        "M": 9001,
+        "F": 3648,
+        "z": 1000,
+        "skill_sum": 400,
+        "weighted_risk": 624
+      },
+      "enumerated": 3,
+      "legal": 3
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S06-near-deadline",
+    "attempt": 1,
+    "oracle": {
+      "best": {
+        "U": 0,
+        "V": 0,
+        "M": 2001,
+        "F": 0,
+        "z": 0,
+        "skill_sum": 0,
+        "weighted_risk": 0
+      },
+      "enumerated": 1,
+      "legal": 1
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S06-breached-no-skill",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 0,
+        "V": 0,
+        "M": 2001,
+        "F": 0,
+        "z": 0,
+        "skill_sum": 0,
+        "weighted_risk": 0
+      },
+      "enumerated": 1,
+      "legal": 1
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S07-information-review",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 0,
+        "V": 0,
+        "M": 2001,
+        "F": 0,
+        "z": 0,
+        "skill_sum": 0,
+        "weighted_risk": 0
+      },
+      "enumerated": 1,
+      "legal": 1
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S08-critical",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 0,
+        "V": 0,
+        "M": 2001,
+        "F": 0,
+        "z": 0,
+        "skill_sum": 0,
+        "weighted_risk": 0
+      },
+      "enumerated": 1,
+      "legal": 1
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S11-existing-overload",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 0,
+        "V": 3400,
+        "M": 10001,
+        "F": 3400,
+        "z": 1500,
+        "skill_sum": 400,
+        "weighted_risk": 0
+      },
+      "enumerated": 3,
+      "legal": 2
+    },
+    "result": "PASS"
+  },
+  {
+    "scenario_id": "F-S11-waiting-reservation",
+    "attempt": 0,
+    "oracle": {
+      "best": {
+        "U": 0,
+        "V": 2400,
+        "M": 9001,
+        "F": 2400,
+        "z": 1000,
+        "skill_sum": 400,
+        "weighted_risk": 0
+      },
+      "enumerated": 3,
+      "legal": 2
+    },
+    "result": "PASS"
+  }
+]

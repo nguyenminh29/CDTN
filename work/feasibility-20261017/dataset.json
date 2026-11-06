@@ -1,0 +1,2418 @@
+[
+  {
+    "id": "P001",
+    "incident_group_id": "INC001",
+    "split": "reference",
+    "title": "",
+    "description": "Máy tính không kết nối được mạng LAN qua dây cáp.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P002",
+    "incident_group_id": "INC002",
+    "split": "reference",
+    "title": "",
+    "description": "Laptop không bắt được Wi-Fi công ty.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P003",
+    "incident_group_id": "INC003",
+    "split": "reference",
+    "title": "",
+    "description": "VPN kết nối thất bại khi làm việc từ xa.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "WIFI_VPN"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P004",
+    "incident_group_id": "INC004",
+    "split": "reference",
+    "title": "",
+    "description": "Máy không phân giải được tên miền của dịch vụ nội bộ.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "DNS_CONNECTIVITY"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P005",
+    "incident_group_id": "INC005",
+    "split": "reference",
+    "title": "",
+    "description": "Máy nhận địa chỉ IP trùng nên mất kết nối mạng.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P006",
+    "incident_group_id": "INC006",
+    "split": "reference",
+    "title": "",
+    "description": "Không truy cập Internet dù đã cắm dây mạng.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P007",
+    "incident_group_id": "INC007",
+    "split": "reference",
+    "title": "",
+    "description": "Kết nối mạng chập chờn, ping liên tục mất gói.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P008",
+    "incident_group_id": "INC008",
+    "split": "reference",
+    "title": "",
+    "description": "Bộ phát Wi-Fi trong phòng họp không có tín hiệu.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P009",
+    "incident_group_id": "INC009",
+    "split": "reference",
+    "title": "",
+    "description": "VPN tự ngắt sau vài phút kết nối.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "WIFI_VPN"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P010",
+    "incident_group_id": "INC010",
+    "split": "reference",
+    "title": "",
+    "description": "DNS nội bộ trả sai địa chỉ của máy chủ.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "DNS_CONNECTIVITY"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P011",
+    "incident_group_id": "INC011",
+    "split": "reference",
+    "title": "",
+    "description": "Máy tính không lên nguồn khi nhấn nút bật.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P012",
+    "incident_group_id": "INC012",
+    "split": "reference",
+    "title": "",
+    "description": "Màn hình không hiển thị dù máy tính vẫn chạy.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P013",
+    "incident_group_id": "INC013",
+    "split": "reference",
+    "title": "",
+    "description": "Máy in bị kẹt giấy và không kéo được giấy.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PRINTER_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P014",
+    "incident_group_id": "INC014",
+    "split": "reference",
+    "title": "",
+    "description": "Bàn phím bị hỏng nhiều phím, cần kiểm tra thiết bị.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P015",
+    "incident_group_id": "INC015",
+    "split": "reference",
+    "title": "",
+    "description": "Chuột có dây không nhận khi cắm vào máy.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P016",
+    "incident_group_id": "INC016",
+    "split": "reference",
+    "title": "",
+    "description": "Pin laptop bị phồng và sạc không vào.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P017",
+    "incident_group_id": "INC017",
+    "split": "reference",
+    "title": "",
+    "description": "Quạt máy tính kêu lớn và máy quá nóng.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P018",
+    "incident_group_id": "INC018",
+    "split": "reference",
+    "title": "",
+    "description": "Ổ cứng phát tiếng lạch cạch và không được nhận.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P019",
+    "incident_group_id": "INC019",
+    "split": "reference",
+    "title": "",
+    "description": "Máy in cho bản in mờ, có vệt đen trên giấy.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PRINTER_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P020",
+    "incident_group_id": "INC020",
+    "split": "reference",
+    "title": "",
+    "description": "Máy tính báo lỗi bộ nhớ RAM khi khởi động.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P021",
+    "incident_group_id": "INC021",
+    "split": "reference",
+    "title": "",
+    "description": "Excel bị treo khi mở bảng tính.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P022",
+    "incident_group_id": "INC022",
+    "split": "reference",
+    "title": "",
+    "description": "Cần cài đặt phần mềm đọc PDF trên máy tính.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P023",
+    "incident_group_id": "INC023",
+    "split": "reference",
+    "title": "",
+    "description": "Windows báo lỗi sau khi cập nhật hệ điều hành.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "OS_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P024",
+    "incident_group_id": "INC024",
+    "split": "reference",
+    "title": "",
+    "description": "Ứng dụng kế toán thoát đột ngột khi nhập chứng từ.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P025",
+    "incident_group_id": "INC025",
+    "split": "reference",
+    "title": "",
+    "description": "Trình duyệt bị lỗi khi khởi chạy.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P026",
+    "incident_group_id": "INC026",
+    "split": "reference",
+    "title": "",
+    "description": "Cần gỡ phần mềm cũ và cài lại phiên bản mới.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P027",
+    "incident_group_id": "INC027",
+    "split": "reference",
+    "title": "",
+    "description": "Windows không khởi động vào màn hình làm việc.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "OS_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P028",
+    "incident_group_id": "INC028",
+    "split": "reference",
+    "title": "",
+    "description": "Word hiển thị lỗi định dạng khi mở tài liệu.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P029",
+    "incident_group_id": "INC029",
+    "split": "reference",
+    "title": "",
+    "description": "Phần mềm thiết kế báo thiếu thư viện khi chạy.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P030",
+    "incident_group_id": "INC030",
+    "split": "reference",
+    "title": "",
+    "description": "Máy tính bị màn hình xanh sau khi cập nhật driver.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "OS_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P031",
+    "incident_group_id": "INC031",
+    "split": "reference",
+    "title": "",
+    "description": "Tôi quên mật khẩu đăng nhập tài khoản công ty.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P032",
+    "incident_group_id": "INC032",
+    "split": "reference",
+    "title": "",
+    "description": "Tài khoản bị khóa do nhập sai mật khẩu nhiều lần.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P033",
+    "incident_group_id": "INC033",
+    "split": "reference",
+    "title": "",
+    "description": "Cần cấp quyền đọc thư mục dùng chung cho nhân viên.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "PERMISSION_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P034",
+    "incident_group_id": "INC034",
+    "split": "reference",
+    "title": "",
+    "description": "Nhân viên mới cần tạo tài khoản sử dụng hệ thống.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P035",
+    "incident_group_id": "INC035",
+    "split": "reference",
+    "title": "",
+    "description": "Mã xác thực hai bước không hoạt động khi đăng nhập.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P036",
+    "incident_group_id": "INC036",
+    "split": "reference",
+    "title": "",
+    "description": "Cần thu hồi quyền truy cập của nhân viên nghỉ việc.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "PERMISSION_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P037",
+    "incident_group_id": "INC037",
+    "split": "reference",
+    "title": "",
+    "description": "Đăng nhập thành công nhưng bị từ chối quyền mở ứng dụng.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "PERMISSION_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P038",
+    "incident_group_id": "INC038",
+    "split": "reference",
+    "title": "",
+    "description": "Cần thêm người dùng vào nhóm được truy cập dự án.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "PERMISSION_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P039",
+    "incident_group_id": "INC039",
+    "split": "reference",
+    "title": "",
+    "description": "Mật khẩu hết hạn và không đổi được mật khẩu mới.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P040",
+    "incident_group_id": "INC040",
+    "split": "reference",
+    "title": "",
+    "description": "Tài khoản đăng nhập bị vô hiệu hóa, cần kiểm tra.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P041",
+    "incident_group_id": "INC041",
+    "split": "reference",
+    "title": "",
+    "description": "Outlook không gửi được email ra ngoài.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P042",
+    "incident_group_id": "INC042",
+    "split": "reference",
+    "title": "",
+    "description": "Hộp thư không nhận được thư mới từ khách hàng.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P043",
+    "incident_group_id": "INC043",
+    "split": "reference",
+    "title": "",
+    "description": "Email có tệp đính kèm bị trả lại khi gửi.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P044",
+    "incident_group_id": "INC044",
+    "split": "reference",
+    "title": "",
+    "description": "Cần cấu hình hộp thư chung trong Outlook.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P045",
+    "incident_group_id": "INC045",
+    "split": "reference",
+    "title": "",
+    "description": "Lịch họp không đồng bộ giữa điện thoại và máy tính.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "COLLAB_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P046",
+    "incident_group_id": "INC046",
+    "split": "reference",
+    "title": "",
+    "description": "Teams không có âm thanh khi tham gia cuộc họp.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "COLLAB_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P047",
+    "incident_group_id": "INC047",
+    "split": "reference",
+    "title": "",
+    "description": "Hộp thư đầy dung lượng nên không nhận thêm thư.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P048",
+    "incident_group_id": "INC048",
+    "split": "reference",
+    "title": "",
+    "description": "Thư từ đối tác bị chuyển nhầm vào mục spam.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P049",
+    "incident_group_id": "INC049",
+    "split": "reference",
+    "title": "",
+    "description": "Teams không chia sẻ được màn hình cuộc họp.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "COLLAB_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P050",
+    "incident_group_id": "INC050",
+    "split": "reference",
+    "title": "",
+    "description": "Cần chia sẻ lịch làm việc cho đồng nghiệp.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "COLLAB_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P051",
+    "incident_group_id": "INC051",
+    "split": "validation",
+    "title": "",
+    "description": "Đã đổi cáp nhưng biểu tượng Ethernet vẫn báo mất kết nối.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P052",
+    "incident_group_id": "INC052",
+    "split": "validation",
+    "title": "",
+    "description": "Từ nhà tôi không thiết lập được đường hầm VPN đến văn phòng.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "WIFI_VPN"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P053",
+    "incident_group_id": "INC053",
+    "split": "validation",
+    "title": "",
+    "description": "Gõ tên intranet thì lỗi nhưng dùng địa chỉ IP lại mở được.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "DNS_CONNECTIVITY"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P054",
+    "incident_group_id": "INC054",
+    "split": "validation",
+    "title": "",
+    "description": "Điện thoại có sóng Wi-Fi nhưng laptop công ty không tìm thấy SSID.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P055",
+    "incident_group_id": "INC055",
+    "split": "validation",
+    "title": "",
+    "description": "Mạng dây trong phòng họp cứ vài phút lại rớt.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P056",
+    "incident_group_id": "INC056",
+    "split": "validation",
+    "title": "",
+    "description": "Máy nhận IP 169.254 và không ra được mạng.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P057",
+    "incident_group_id": "INC057",
+    "split": "validation",
+    "title": "",
+    "description": "Cắm sạc cả buổi nhưng pin laptop vẫn bằng không.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P058",
+    "incident_group_id": "INC058",
+    "split": "validation",
+    "title": "",
+    "description": "Giấy mắc trong cụm kéo của máy in tầng hai.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PRINTER_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P059",
+    "incident_group_id": "INC059",
+    "split": "validation",
+    "title": "",
+    "description": "Màn hình ngoài hiện sọc ngang ngay khi bật nguồn.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P060",
+    "incident_group_id": "INC060",
+    "split": "validation",
+    "title": "",
+    "description": "Nút nguồn máy bàn không phản hồi, đèn nguồn không sáng.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P061",
+    "incident_group_id": "INC061",
+    "split": "validation",
+    "title": "",
+    "description": "Thanh RAM vừa lắp khiến máy kêu bíp và không lên hình.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P062",
+    "incident_group_id": "INC062",
+    "split": "validation",
+    "title": "",
+    "description": "Máy in ra trang trắng dù vừa thay hộp mực.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PRINTER_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P063",
+    "incident_group_id": "INC063",
+    "split": "validation",
+    "title": "",
+    "description": "Mở file xlsx lớn thì Excel dừng phản hồi.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P064",
+    "incident_group_id": "INC064",
+    "split": "validation",
+    "title": "",
+    "description": "Sau bản vá hôm qua Windows khởi động lặp liên tục.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "OS_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P065",
+    "incident_group_id": "INC065",
+    "split": "validation",
+    "title": "",
+    "description": "Nhờ cài phần mềm nén file đã được công ty cho phép.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P066",
+    "incident_group_id": "INC066",
+    "split": "validation",
+    "title": "",
+    "description": "Ứng dụng quản lý kho báo missing DLL và không chạy.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P067",
+    "incident_group_id": "INC067",
+    "split": "validation",
+    "title": "",
+    "description": "Chrome tự đóng ngay sau khi bấm biểu tượng.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P068",
+    "incident_group_id": "INC068",
+    "split": "validation",
+    "title": "",
+    "description": "Windows hiện mã dừng màu xanh khi vào desktop.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "OS_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P069",
+    "incident_group_id": "INC069",
+    "split": "validation",
+    "title": "",
+    "description": "Tôi cần reset mật khẩu vì không nhớ thông tin đăng nhập.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P070",
+    "incident_group_id": "INC070",
+    "split": "validation",
+    "title": "",
+    "description": "Mở thư mục dự án xuất hiện Access denied dù đã đăng nhập.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "PERMISSION_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P071",
+    "incident_group_id": "INC071",
+    "split": "validation",
+    "title": "",
+    "description": "Nhân sự mới chưa có user để đăng nhập hệ thống.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P072",
+    "incident_group_id": "INC072",
+    "split": "validation",
+    "title": "",
+    "description": "Điện thoại xác thực bị mất nên tôi không lấy được mã MFA.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P073",
+    "incident_group_id": "INC073",
+    "split": "validation",
+    "title": "",
+    "description": "Nhờ bỏ quyền chỉnh sửa dữ liệu của tài khoản cộng tác viên.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "PERMISSION_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P074",
+    "incident_group_id": "INC074",
+    "split": "validation",
+    "title": "",
+    "description": "Tài khoản báo locked sau nhiều lần thử đăng nhập.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P075",
+    "incident_group_id": "INC075",
+    "split": "validation",
+    "title": "",
+    "description": "Thư trong Outbox không đi dù Outlook đã online.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P076",
+    "incident_group_id": "INC076",
+    "split": "validation",
+    "title": "",
+    "description": "Lời mời họp trên lịch chung không xuất hiện trên điện thoại.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "COLLAB_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P077",
+    "incident_group_id": "INC077",
+    "split": "validation",
+    "title": "",
+    "description": "Đối tác gửi thư nhưng hộp thư của tôi không thấy nhận.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P078",
+    "incident_group_id": "INC078",
+    "split": "validation",
+    "title": "",
+    "description": "Trong Teams đồng nghiệp không nghe thấy tiếng tôi.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "COLLAB_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P079",
+    "incident_group_id": "INC079",
+    "split": "validation",
+    "title": "",
+    "description": "Email bị bounce khi đính kèm báo cáo PDF.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P080",
+    "incident_group_id": "INC080",
+    "split": "validation",
+    "title": "",
+    "description": "Hộp thư Outlook thông báo quota exceeded.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P081",
+    "incident_group_id": "INC081",
+    "split": "test",
+    "title": "",
+    "description": "Cổng mạng ở bàn làm việc không sáng đèn, máy khác cắm vào cũng mất kết nối.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P082",
+    "incident_group_id": "INC082",
+    "split": "test",
+    "title": "",
+    "description": "Khi làm việc ở nhà, phần mềm VPN báo tunnel connection failed.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "WIFI_VPN"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P083",
+    "incident_group_id": "INC083",
+    "split": "test",
+    "title": "",
+    "description": "Truy cập địa chỉ IP máy chủ được nhưng tên miền nội bộ báo không tồn tại.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "DNS_CONNECTIVITY"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P084",
+    "incident_group_id": "INC084",
+    "split": "test",
+    "title": "",
+    "description": "Wi-Fi bị ngắt mỗi khi đi từ phòng họp sang khu làm việc.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P085",
+    "incident_group_id": "INC085",
+    "split": "test",
+    "title": "",
+    "description": "Máy báo IP address conflict sau khi cắm dây Ethernet.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P086",
+    "incident_group_id": "INC086",
+    "split": "test",
+    "title": "",
+    "description": "Chỉ máy này không nhận được địa chỉ từ DHCP, các máy khác bình thường.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P087",
+    "incident_group_id": "INC087",
+    "split": "test",
+    "title": "",
+    "description": "Tốc độ mạng LAN rất chậm và ping gateway mất gói.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P088",
+    "incident_group_id": "INC088",
+    "split": "test",
+    "title": "",
+    "description": "Kết nối VPN được vài giây rồi tự thoát về trạng thái disconnected.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "WIFI_VPN"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P089",
+    "incident_group_id": "INC089",
+    "split": "test",
+    "title": "",
+    "description": "Tên miền phần mềm nội bộ phân giải sang địa chỉ máy chủ cũ.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "DNS_CONNECTIVITY"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P090",
+    "incident_group_id": "INC090",
+    "split": "test",
+    "title": "",
+    "description": "Không tìm thấy mạng không dây của tầng ba dù các mạng khác vẫn hiện.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P091",
+    "incident_group_id": "INC091",
+    "split": "test",
+    "title": "",
+    "description": "Laptop chỉ bật khi cắm điện, rút bộ sạc là tắt ngay.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P092",
+    "incident_group_id": "INC092",
+    "split": "test",
+    "title": "",
+    "description": "Máy in kéo hai tờ cùng lúc rồi báo paper jam.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PRINTER_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P093",
+    "incident_group_id": "INC093",
+    "split": "test",
+    "title": "",
+    "description": "Màn hình chớp tắt ngay cả khi thay cáp tín hiệu.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P094",
+    "incident_group_id": "INC094",
+    "split": "test",
+    "title": "",
+    "description": "Máy bàn có mùi khét ở bộ nguồn và không bật lên.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P095",
+    "incident_group_id": "INC095",
+    "split": "test",
+    "title": "",
+    "description": "Bàn phím ngoài bị liệt cả hàng phím số.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P096",
+    "incident_group_id": "INC096",
+    "split": "test",
+    "title": "",
+    "description": "Quạt tản nhiệt ngừng quay làm laptop nóng và tự tắt.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P097",
+    "incident_group_id": "INC097",
+    "split": "test",
+    "title": "",
+    "description": "Ổ SSD không xuất hiện trong BIOS sau khi khởi động.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P098",
+    "incident_group_id": "INC098",
+    "split": "test",
+    "title": "",
+    "description": "Máy in tạo vệt mực dọc toàn bộ trang giấy.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PRINTER_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P099",
+    "incident_group_id": "INC099",
+    "split": "test",
+    "title": "",
+    "description": "Cổng USB vật lý bị gãy chân tiếp xúc, nhờ kiểm tra thay thế.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P100",
+    "incident_group_id": "INC100",
+    "split": "test",
+    "title": "",
+    "description": "Máy phát tiếng bíp liên tục sau khi thay thanh nhớ RAM.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PC_HARDWARE"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P101",
+    "incident_group_id": "INC101",
+    "split": "test",
+    "title": "",
+    "description": "Excel bị văng ra mỗi lần chạy macro của báo cáo.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P102",
+    "incident_group_id": "INC102",
+    "split": "test",
+    "title": "",
+    "description": "Nhờ cài ứng dụng ký số được bộ phận IT phê duyệt.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P103",
+    "incident_group_id": "INC103",
+    "split": "test",
+    "title": "",
+    "description": "Windows Update bị lặp ở bước hoàn tất cập nhật.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "OS_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P104",
+    "incident_group_id": "INC104",
+    "split": "test",
+    "title": "",
+    "description": "Phần mềm kế toán báo lỗi runtime lúc mở sổ cái.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P105",
+    "incident_group_id": "INC105",
+    "split": "test",
+    "title": "",
+    "description": "File PDF mở bằng ứng dụng đọc tài liệu thì chương trình đứng im.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P106",
+    "incident_group_id": "INC106",
+    "split": "test",
+    "title": "",
+    "description": "Sau khi cài driver mới Windows chỉ hiện màn hình xanh.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "OS_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P107",
+    "incident_group_id": "INC107",
+    "split": "test",
+    "title": "",
+    "description": "Word báo add-in bị lỗi và không cho mở tài liệu.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P108",
+    "incident_group_id": "INC108",
+    "split": "test",
+    "title": "",
+    "description": "Cần gỡ phiên bản ứng dụng cũ đang xung đột với bản mới.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P109",
+    "incident_group_id": "INC109",
+    "split": "test",
+    "title": "",
+    "description": "Trình duyệt Edge treo khi vừa khởi động dù mạng vẫn dùng được.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P110",
+    "incident_group_id": "INC110",
+    "split": "test",
+    "title": "",
+    "description": "Hệ điều hành không vào được desktop sau bản vá bảo mật.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "OS_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P111",
+    "incident_group_id": "INC111",
+    "split": "test",
+    "title": "",
+    "description": "Tôi đổi điện thoại nên không nhận được mã xác thực đăng nhập.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P112",
+    "incident_group_id": "INC112",
+    "split": "test",
+    "title": "",
+    "description": "Nhờ cấp quyền ghi lên thư mục chia sẻ của dự án mới.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "PERMISSION_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P113",
+    "incident_group_id": "INC113",
+    "split": "test",
+    "title": "",
+    "description": "User của tôi báo disabled trên màn hình đăng nhập.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P114",
+    "incident_group_id": "INC114",
+    "split": "test",
+    "title": "",
+    "description": "Cần tạo tài khoản cho thực tập sinh bắt đầu làm hôm nay.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P115",
+    "incident_group_id": "INC115",
+    "split": "test",
+    "title": "",
+    "description": "Không nhớ mật khẩu hiện tại nên chưa đăng nhập được.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P116",
+    "incident_group_id": "INC116",
+    "split": "test",
+    "title": "",
+    "description": "Đăng nhập ứng dụng được nhưng chức năng xuất báo cáo báo không đủ quyền.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "PERMISSION_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P117",
+    "incident_group_id": "INC117",
+    "split": "test",
+    "title": "",
+    "description": "Nhờ đưa tài khoản vào nhóm được phép xem kho tài liệu.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "PERMISSION_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P118",
+    "incident_group_id": "INC118",
+    "split": "test",
+    "title": "",
+    "description": "Mật khẩu đã hết hạn nhưng trang đổi mật khẩu trả lỗi.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P119",
+    "incident_group_id": "INC119",
+    "split": "test",
+    "title": "",
+    "description": "Thu hồi toàn bộ quyền truy cập thư mục của tài khoản đã nghỉ.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "PERMISSION_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P120",
+    "incident_group_id": "INC120",
+    "split": "test",
+    "title": "",
+    "description": "Hệ thống báo account locked sau khi tôi thử sai nhiều lần.",
+    "category": "ACCOUNT_ACCESS",
+    "gold_skills": [
+      "IDENTITY_ACCESS"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P121",
+    "incident_group_id": "INC121",
+    "split": "test",
+    "title": "",
+    "description": "Email gửi khách hàng vẫn nằm trong thư đi của Outlook từ sáng.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P122",
+    "incident_group_id": "INC122",
+    "split": "test",
+    "title": "",
+    "description": "Tôi gửi thư có đính kèm nhưng nhận thông báo delivery failed.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P123",
+    "incident_group_id": "INC123",
+    "split": "test",
+    "title": "",
+    "description": "Các thư từ một đối tác luôn vào junk mail, cần kiểm tra bộ lọc.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P124",
+    "incident_group_id": "INC124",
+    "split": "test",
+    "title": "",
+    "description": "Không thấy thư mới dù người gửi xác nhận gửi thành công.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P125",
+    "incident_group_id": "INC125",
+    "split": "test",
+    "title": "",
+    "description": "Cần thêm hộp thư hỗ trợ chung vào ứng dụng Outlook.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P126",
+    "incident_group_id": "INC126",
+    "split": "test",
+    "title": "",
+    "description": "Outlook báo mailbox full và từ chối thư đến.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P127",
+    "incident_group_id": "INC127",
+    "split": "test",
+    "title": "",
+    "description": "Lịch họp trên điện thoại lệch với lịch Outlook trên máy bàn.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "COLLAB_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P128",
+    "incident_group_id": "INC128",
+    "split": "test",
+    "title": "",
+    "description": "Vào cuộc họp Teams thì micro không truyền âm thanh.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "COLLAB_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P129",
+    "incident_group_id": "INC129",
+    "split": "test",
+    "title": "",
+    "description": "Nút chia sẻ màn hình Teams không hoạt động trong cuộc họp.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "COLLAB_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P130",
+    "incident_group_id": "INC130",
+    "split": "test",
+    "title": "",
+    "description": "Nhờ chia sẻ lịch của nhóm cho nhân viên mới cùng xem.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "COLLAB_SUPPORT"
+    ],
+    "gold_review": false,
+    "gold_reasons": [],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P131",
+    "incident_group_id": "INC131",
+    "split": "validation",
+    "title": "",
+    "description": "Máy bị lỗi, nhờ xem giúp.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "INCOMPLETE_INFO"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P132",
+    "incident_group_id": "INC132",
+    "split": "validation",
+    "title": "",
+    "description": "Xin hướng dẫn thanh toán tiền công tác phí.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "OTHER_CATEGORY"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P133",
+    "incident_group_id": "INC133",
+    "split": "validation",
+    "title": "",
+    "description": "Cần đặt cơm trưa cho nhóm.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "OTHER_CATEGORY"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P134",
+    "incident_group_id": "INC134",
+    "split": "validation",
+    "title": "",
+    "description": "Toàn công ty mất mạng, không ai làm việc được.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": true,
+    "gold_reasons": [
+      "CRITICAL"
+    ],
+    "impact": "HIGH",
+    "urgency": "HIGH",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P135",
+    "incident_group_id": "INC135",
+    "split": "validation",
+    "title": "",
+    "description": "Máy in kẹt giấy đồng thời tài khoản của tôi bị khóa.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "POSSIBLE_MULTI_ISSUE"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P136",
+    "incident_group_id": "INC136",
+    "split": "validation",
+    "title": "",
+    "description": "Không mở được hệ thống, chưa rõ báo lỗi gì.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "INCOMPLETE_INFO"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P137",
+    "incident_group_id": "INC137",
+    "split": "validation",
+    "title": "",
+    "description": "VPN không kết nối được.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "WIFI_VPN"
+    ],
+    "gold_review": true,
+    "gold_reasons": [
+      "INCOMPLETE_INFO"
+    ],
+    "impact": null,
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P138",
+    "incident_group_id": "INC138",
+    "split": "validation",
+    "title": "",
+    "description": "Máy in hỏng, không gấp, nhưng tôi chọn khẩn cấp.",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PRINTER_SUPPORT"
+    ],
+    "gold_review": true,
+    "gold_reasons": [
+      "URGENCY_CONFLICT"
+    ],
+    "impact": "LOW",
+    "urgency": "HIGH",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P139",
+    "incident_group_id": "INC139",
+    "split": "validation",
+    "title": "",
+    "description": "Toàn bộ dịch vụ nội bộ ngừng hoạt động, cần hỗ trợ ngay.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "CRITICAL"
+    ],
+    "impact": "HIGH",
+    "urgency": "HIGH",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P140",
+    "incident_group_id": "INC140",
+    "split": "validation",
+    "title": "",
+    "description": "Cần phân tích nhật ký mạng. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. Thông tin chi tiết chưa được sắp xếp. ",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": true,
+    "gold_reasons": [
+      "TEXT_TOO_LONG"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P141",
+    "incident_group_id": "INC141",
+    "split": "test",
+    "title": "",
+    "description": "Nó không chạy nữa, kiểm tra giúp tôi.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "INCOMPLETE_INFO"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P142",
+    "incident_group_id": "INC142",
+    "split": "test",
+    "title": "",
+    "description": "Tôi muốn đăng ký nghỉ phép tuần sau.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "OTHER_CATEGORY"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P143",
+    "incident_group_id": "INC143",
+    "split": "test",
+    "title": "",
+    "description": "Nhờ đặt vé xe đi công tác.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "OTHER_CATEGORY"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P144",
+    "incident_group_id": "INC144",
+    "split": "test",
+    "title": "",
+    "description": "Toàn công ty không thể kết nối Internet, mọi người đang bị chặn công việc.",
+    "category": "NETWORK",
+    "gold_skills": [
+      "NET_BASIC"
+    ],
+    "gold_review": true,
+    "gold_reasons": [
+      "CRITICAL"
+    ],
+    "impact": "HIGH",
+    "urgency": "HIGH",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P145",
+    "incident_group_id": "INC145",
+    "split": "test",
+    "title": "",
+    "description": "Excel bị treo đồng thời máy in bị kẹt giấy.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "POSSIBLE_MULTI_ISSUE"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P146",
+    "incident_group_id": "INC146",
+    "split": "test",
+    "title": "",
+    "description": "Không vào được server, không biết là do mạng hay quyền.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "INCOMPLETE_INFO"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P147",
+    "incident_group_id": "INC147",
+    "split": "test",
+    "title": "",
+    "description": "Outlook không nhận thư mới.",
+    "category": "EMAIL_COLLAB",
+    "gold_skills": [
+      "EMAIL_SUPPORT"
+    ],
+    "gold_review": true,
+    "gold_reasons": [
+      "INCOMPLETE_INFO"
+    ],
+    "impact": null,
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P148",
+    "incident_group_id": "INC148",
+    "split": "test",
+    "title": "",
+    "description": "Phần mềm không chạy, không gấp, nhưng trên form tôi chọn HIGH.",
+    "category": "SOFTWARE",
+    "gold_skills": [
+      "APP_SUPPORT"
+    ],
+    "gold_review": true,
+    "gold_reasons": [
+      "URGENCY_CONFLICT"
+    ],
+    "impact": "LOW",
+    "urgency": "HIGH",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P149",
+    "incident_group_id": "INC149",
+    "split": "test",
+    "title": "",
+    "description": "Mất dữ liệu toàn bộ thư mục chung, nghi mất dữ liệu nghiêm trọng.",
+    "category": "OTHER",
+    "gold_skills": [],
+    "gold_review": true,
+    "gold_reasons": [
+      "CRITICAL"
+    ],
+    "impact": "HIGH",
+    "urgency": "HIGH",
+    "source": "author_created_synthetic"
+  },
+  {
+    "id": "P150",
+    "incident_group_id": "INC150",
+    "split": "test",
+    "title": "",
+    "description": "Máy in không hoạt động. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. Tôi ghi thêm nhiều chi tiết chưa kiểm tra và cần hỏi lại người dùng. ",
+    "category": "HARDWARE",
+    "gold_skills": [
+      "PRINTER_SUPPORT"
+    ],
+    "gold_review": true,
+    "gold_reasons": [
+      "TEXT_TOO_LONG"
+    ],
+    "impact": "LOW",
+    "urgency": "MEDIUM",
+    "source": "author_created_synthetic"
+  }
+]

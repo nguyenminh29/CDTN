@@ -1,0 +1,194 @@
+{
+  "mode": "standalone Python default candidate; no API/worker/assignment",
+  "sample_id": "FND-001-1",
+  "analyze": {
+    "ticket_id": 101,
+    "input_revision": 1,
+    "category": "NETWORK",
+    "category_ranking": [
+      {
+        "code": "NETWORK",
+        "score": 1.0,
+        "supporting_reference_ids": [
+          "REF-FND-001-1"
+        ]
+      },
+      {
+        "code": "HARDWARE",
+        "score": 0.5315834879875183,
+        "supporting_reference_ids": [
+          "REF-FND-020-1"
+        ]
+      },
+      {
+        "code": "ACCOUNT_ACCESS",
+        "score": 0.25915443897247314,
+        "supporting_reference_ids": [
+          "REF-FND-054-1"
+        ]
+      },
+      {
+        "code": "EMAIL_COLLAB",
+        "score": 0.21718120574951172,
+        "supporting_reference_ids": [
+          "REF-FND-070-1"
+        ]
+      },
+      {
+        "code": "SOFTWARE",
+        "score": 0.21443934738636017,
+        "supporting_reference_ids": [
+          "REF-FND-039-1"
+        ]
+      }
+    ],
+    "classification_score": 1.0,
+    "score_type": "cosine_max_reference",
+    "margin": 0.4684165120124817,
+    "required_skills": [
+      {
+        "skill_id": 2,
+        "code": "LAN_TCPIP",
+        "min_level": 3,
+        "mandatory": true,
+        "importance": 1.0,
+        "source": "RULE",
+        "evidence": "Tiêu đề: Đèn cổng mạng không sáng"
+      }
+    ],
+    "urgency_suggestion": null,
+    "flags": [],
+    "review_required": false,
+    "review_reasons": [],
+    "versions": {
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "reference_version": "references-v1",
+      "rule_version": "nlp-rule-v1",
+      "taxonomy_version": "taxonomy-v1",
+      "preprocess_version": "nfc-whitespace-v1",
+      "template_version": "title-description-v1"
+    },
+    "analyzed_at": "2026-11-05T09:39:32.244385Z"
+  },
+  "run": {
+    "analysis": {
+      "ticket_id": 101,
+      "input_revision": 1,
+      "category": "NETWORK",
+      "category_ranking": [
+        {
+          "code": "NETWORK",
+          "score": 1.0,
+          "supporting_reference_ids": [
+            "REF-FND-001-1"
+          ]
+        },
+        {
+          "code": "HARDWARE",
+          "score": 0.5315834879875183,
+          "supporting_reference_ids": [
+            "REF-FND-020-1"
+          ]
+        },
+        {
+          "code": "ACCOUNT_ACCESS",
+          "score": 0.25915443897247314,
+          "supporting_reference_ids": [
+            "REF-FND-054-1"
+          ]
+        },
+        {
+          "code": "EMAIL_COLLAB",
+          "score": 0.21718120574951172,
+          "supporting_reference_ids": [
+            "REF-FND-070-1"
+          ]
+        },
+        {
+          "code": "SOFTWARE",
+          "score": 0.21443934738636017,
+          "supporting_reference_ids": [
+            "REF-FND-039-1"
+          ]
+        }
+      ],
+      "classification_score": 1.0,
+      "score_type": "cosine_max_reference",
+      "margin": 0.4684165120124817,
+      "required_skills": [
+        {
+          "skill_id": 2,
+          "code": "LAN_TCPIP",
+          "min_level": 3,
+          "mandatory": true,
+          "importance": 1.0,
+          "source": "RULE",
+          "evidence": "Tiêu đề: Đèn cổng mạng không sáng"
+        }
+      ],
+      "urgency_suggestion": null,
+      "flags": [],
+      "review_required": false,
+      "review_reasons": [],
+      "versions": {
+        "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+        "reference_version": "references-v1",
+        "rule_version": "nlp-rule-v1",
+        "taxonomy_version": "taxonomy-v1",
+        "preprocess_version": "nfc-whitespace-v1",
+        "template_version": "title-description-v1"
+      },
+      "analyzed_at": "2026-11-05T09:39:32.272652Z"
+    },
+    "policy_result": {
+      "policy_version": "policy-v1",
+      "task_codes": [
+        "LAN_CONNECTION"
+      ],
+      "priority": "P3_MEDIUM",
+      "estimated_minutes": 45,
+      "due_at": "2026-11-06T02:01:00Z",
+      "effective_data": {
+        "category": "NETWORK",
+        "required_skills": [
+          {
+            "skill_id": 2,
+            "code": "LAN_TCPIP",
+            "min_level": 3,
+            "mandatory": true,
+            "importance": 1.0,
+            "source": "RULE",
+            "evidence": "Tiêu đề: Đèn cổng mạng không sáng"
+          }
+        ],
+        "impact": "LOW",
+        "urgency": "MEDIUM",
+        "priority": "P3_MEDIUM",
+        "estimated_minutes": 45,
+        "due_at": "2026-11-06T02:01:00Z",
+        "policy_version": "policy-v1",
+        "input_revision": 1,
+        "row_version": 1,
+        "effective_data_hash": "c3024146d3093fe99fc9548f4078e87d323db7f78bbc8678f750386ff3afad60",
+        "information_source": "NLP_POLICY",
+        "validation": null
+      }
+    },
+    "gate": {
+      "information_pass": true,
+      "auto_ready": true,
+      "dispatch_status": "READY",
+      "reasons": [],
+      "manual_validation_used": false
+    },
+    "token_count": 40,
+    "truncation_applied": false,
+    "signal_evidence": {},
+    "thresholds": {
+      "tau_score": 0.75,
+      "tau_margin": 0.12
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "evidence_id": "ENGINE-P3-20261106-v1",
+  "timestamp_utc": "2026-11-06T02:19:21.135161+00:00",
+  "result": "PASS",
+  "completed_tasks": [
+    "P3-01",
+    "P3-02",
+    "P3-03",
+    "P3-04",
+    "P3-05"
+  ],
+  "retained_done": [
+    "P0-01",
+    "P0-02",
+    "P0-03",
+    "P0-04",
+    "P0-05",
+    "P1-01",
+    "P1-02",
+    "P1-03",
+    "P1-04",
+    "P2-01",
+    "P2-02",
+    "P2-03",
+    "P2-04"
+  ],
+  "core_done": 18,
+  "core_total": 51,
+  "gate": "G2 FUNCTIONAL ENGINE ACCEPTANCE; G0/G1 retained; no G3+ gates accepted",
+  "G2_conditions": {
+    "real_batch_rare_skill": true,
+    "independent_validator": true,
+    "four_baselines_same_contract": true,
+    "independent_objective_enumeration": true,
+    "SLA_gate_projection_statuses": true
+  },
+  "integrity": {
+    "prior_source_config_dataset_and_tests_unchanged": true,
+    "holdout_hashes_unchanged": true,
+    "final_test_parsed_or_predicted": false,
+    "policy_and_dependency_locks_unchanged": true,
+    "physical_app_root": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\helpdesk",
+    "output_and_cache_on_D": true,
+    "real_DB_written": false,
+    "NLP_changed": false,
+    "source_evidence_runtime_hashes_match": true,
+    "local_links_checked": 143
+  },
+  "pytest_full": {
+    "passed": 196,
+    "seconds": 93.883
+  },
+  "pytest_final_P3": {
+    "passed": 132,
+    "seconds": 2.07
+  },
+  "full_suite_note": "196 PASS before final total_propose_ms diagnostics wrapper and two extra boundary tests; final P3 source separately 132 PASS",
+  "status_evidence": {
+    "OPTIMAL": "P1 gold and enumeration oracle",
+    "FEASIBLE": "real CP-SAT first-incumbent callback stop",
+    "UNKNOWN": "real CP-SAT tiny time limit and no-value fault injection",
+    "INFEASIBLE": "real contradictory control model and engine no-value injection",
+    "MODEL_INVALID": "real overflow control model, model.validate failure and engine no-value injection",
+    "NO_WORK": "empty snapshot, no solver run"
+  },
+  "dev_evaluation": {
+    "result": "PASS",
+    "engine_version": "assignment-p3-v1",
+    "scenario_count": 16,
+    "not_engine_acceptance": [
+      {
+        "scenario_id": "F-S07-resource-retry",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S09-unable-owner-kept",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S09-reassign-reject",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S10-stale-version",
+        "stage": "commit",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S10-idempotency",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S10-shift-expires",
+        "stage": "commit",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S12-reopen-no-capacity",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S12-reopen-resume",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      }
+    ],
+    "runs": 224,
+    "oracle_checks": 17,
+    "hard_violations": 0,
+    "random_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "sensitivity_runs": 60,
+    "development_counterexample_runs": 28,
+    "comparison_counts": {
+      "cp_vs_baseline_assigned": {
+        "equal": 60,
+        "better": 4
+      },
+      "cp_vs_baseline_weight": {
+        "equal": 60,
+        "better": 4
+      }
+    },
+    "runtime_cp_ms_median": 1.8370000034337863,
+    "runtime_baselines_ms_median": 0.854149999213405,
+    "limits": [
+      "Synthetic development/gold fixtures, not final experiment or enterprise results.",
+      "Pair risk and queue projection are estimates, not observed SLA breach.",
+      "Independent oracle is a separate implementation, not an independent human reviewer.",
+      "No NLP changes, final test access, DB, API, worker, commit or P4+ implementation."
+    ]
+  },
+  "artifacts_sha256_manifest": "6540549134f6766afb4ce337f21f86649bf1b4376461ceed3bc7ac57371466f5",
+  "git_commit": null,
+  "limitations": [
+    "Synthetic development/gold only; no enterprise or P9 acceptance.",
+    "Eight P1 command/commit/reopen scenarios not accepted by engine tests.",
+    "Weighted objective can reduce raw count; projection/rebuild can reduce weighted coverage vs greedy (ENGINE-QUAL-01).",
+    "Pair/queue risk is a proxy, not observed SLA violation.",
+    "Independent validator/oracle code is not independent human expert review.",
+    "No DB assignment persistence, transaction/worker/API integration, NLP changes, final-test use, P4+ or model-scope changes."
+  ]
+}

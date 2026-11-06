@@ -1,0 +1,219 @@
+{
+  "exhaustive_cases": 30,
+  "all_match": true,
+  "cases": [
+    {
+      "seed": 0,
+      "enumerated_feasible": 36,
+      "expected": 1700,
+      "actual": 1700,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 1,
+      "enumerated_feasible": 12,
+      "expected": 128271,
+      "actual": 128271,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 2,
+      "enumerated_feasible": 12,
+      "expected": 115979,
+      "actual": 115979,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 3,
+      "enumerated_feasible": 18,
+      "expected": 36501,
+      "actual": 36501,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 4,
+      "enumerated_feasible": 24,
+      "expected": 2300,
+      "actual": 2300,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 5,
+      "enumerated_feasible": 2,
+      "expected": 184207,
+      "actual": 184207,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 6,
+      "enumerated_feasible": 16,
+      "expected": 20551,
+      "actual": 20551,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 7,
+      "enumerated_feasible": 12,
+      "expected": 452143,
+      "actual": 452143,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 8,
+      "enumerated_feasible": 6,
+      "expected": 93736,
+      "actual": 93736,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 9,
+      "enumerated_feasible": 9,
+      "expected": 1189118,
+      "actual": 1189118,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 10,
+      "enumerated_feasible": 5,
+      "expected": 89872,
+      "actual": 89872,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 11,
+      "enumerated_feasible": 8,
+      "expected": 127479,
+      "actual": 127479,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 12,
+      "enumerated_feasible": 15,
+      "expected": 164071,
+      "actual": 164071,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 13,
+      "enumerated_feasible": 6,
+      "expected": 105538,
+      "actual": 105538,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 14,
+      "enumerated_feasible": 9,
+      "expected": 649212,
+      "actual": 649212,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 15,
+      "enumerated_feasible": 16,
+      "expected": 24001,
+      "actual": 24001,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 16,
+      "enumerated_feasible": 4,
+      "expected": 456912,
+      "actual": 456912,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 17,
+      "enumerated_feasible": 8,
+      "expected": 104303,
+      "actual": 104303,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 18,
+      "enumerated_feasible": 6,
+      "expected": 69802,
+      "actual": 69802,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 19,
+      "enumerated_feasible": 2,
+      "expected": 234809,
+      "actual": 234809,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 20,
+      "enumerated_feasible": 3,
+      "expected": 811291,
+      "actual": 811291,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 21,
+      "enumerated_feasible": 2,
+      "expected": 495313,
+      "actual": 495313,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 22,
+      "enumerated_feasible": 15,
+      "expected": 127203,
+      "actual": 127203,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 23,
+      "enumerated_feasible": 2,
+      "expected": 571015,
+      "actual": 571015,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 24,
+      "enumerated_feasible": 4,
+      "expected": 253206,
+      "actual": 253206,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 25,
+      "enumerated_feasible": 26,
+      "expected": 164137,
+      "actual": 164137,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 26,
+      "enumerated_feasible": 5,
+      "expected": 154204,
+      "actual": 154204,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 27,
+      "enumerated_feasible": 32,
+      "expected": 28401,
+      "actual": 28401,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 28,
+      "enumerated_feasible": 4,
+      "expected": 183007,
+      "actual": 183007,
+      "status": "OPTIMAL"
+    },
+    {
+      "seed": 29,
+      "enumerated_feasible": 17,
+      "expected": 23601,
+      "actual": 23601,
+      "status": "OPTIMAL"
+    }
+  ],
+  "explicit_contradiction_status": "INFEASIBLE",
+  "overflow_status": "MODEL_INVALID",
+  "overflow_diagnostic": "Possible integer overflow in constraint: linear {\n  vars: 0\n  coeffs: 1000000000000000000\n  domain: -9223372036854775808\n  domain: 10\n}"
+}

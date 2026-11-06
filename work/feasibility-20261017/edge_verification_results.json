@@ -1,0 +1,29 @@
+[
+  {
+    "case": "all_mandatory_minimum_levels",
+    "passed": true,
+    "assignment": {
+      "T": "B"
+    }
+  },
+  {
+    "case": "zero_capacity",
+    "passed": true,
+    "status": "OPTIMAL"
+  },
+  {
+    "case": "negative_duration",
+    "passed": true,
+    "error": "INVALID_DURATION"
+  },
+  {
+    "case": "empty_requirements",
+    "passed": true,
+    "error": "INVALID_TICKET_POLICY"
+  },
+  {
+    "case": "duplicate_id",
+    "passed": true,
+    "error": "DUPLICATE_TICKET"
+  }
+]

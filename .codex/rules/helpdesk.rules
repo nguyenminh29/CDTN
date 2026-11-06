@@ -1,0 +1,20 @@
+# Execution policy only. Project/research instructions live in ../../AGENTS.md.
+# Many untracked files have no recovery commit. Review reset/clean, even dry runs.
+# Prefix matching does not cover every git -C, absolute path, wrapper or script.
+prefix_rule(
+    pattern = ["git", ["reset", "clean"]],
+    decision = "prompt",
+    justification = "Review the exact target and approved scope before Git reset/clean; preserve untracked work and historical evidence.",
+    match = [
+        "git reset --hard HEAD",
+        "git reset --soft HEAD~1",
+        "git clean -fdx",
+        "git clean -nd",
+    ],
+    not_match = [
+        "git status --short --branch",
+        "git diff --stat",
+        "git ls-files",
+        "git log -1",
+    ],
+)

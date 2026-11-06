@@ -1,0 +1,425 @@
+{
+  "server": {
+    "version": "8.4.13",
+    "port": 3307,
+    "db": "helpdesk_dev",
+    "timezone": "+00:00",
+    "isolation_level": "REPEATABLE-READ"
+  },
+  "datadir_matches_D_project": true,
+  "migration": "p4_002",
+  "schema_drift": [],
+  "counts": {
+    "alembic_version": 1,
+    "assignment_runs": 0,
+    "categories": 6,
+    "dispatch_state": 1,
+    "idempotency_records": 0,
+    "nlp_analyses": 0,
+    "notifications": 0,
+    "policy_versions": 1,
+    "review_cases": 0,
+    "roles": 5,
+    "skills": 12,
+    "technician_skills": 14,
+    "technicians": 5,
+    "ticket_assignments": 0,
+    "ticket_comments": 0,
+    "ticket_events": 1,
+    "ticket_required_skills": 0,
+    "tickets": 0,
+    "user_roles": 10,
+    "users": 9,
+    "worker_jobs": 0
+  },
+  "constraints": [
+    {
+      "table_name": "alembic_version",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "assignment_runs",
+      "name": "fk_assignment_runs_policy_version_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "assignment_runs",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "categories",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "categories",
+      "name": "uq_categories_code",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "dispatch_state",
+      "name": "ck_dispatch_state_singleton",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "dispatch_state",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "idempotency_records",
+      "name": "fk_idempotency_records_user_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "idempotency_records",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "idempotency_records",
+      "name": "uq_idempotency_records_user_id",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "nlp_analyses",
+      "name": "fk_nlp_analyses_ticket_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "nlp_analyses",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "nlp_analyses",
+      "name": "uq_nlp_analyses_ticket_id",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "notifications",
+      "name": "fk_notifications_event_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "notifications",
+      "name": "fk_notifications_ticket_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "notifications",
+      "name": "fk_notifications_user_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "notifications",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "notifications",
+      "name": "uq_notifications_dedupe_key",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "policy_versions",
+      "name": "ck_policy_versions_status",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "policy_versions",
+      "name": "fk_policy_versions_activated_by",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "policy_versions",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "policy_versions",
+      "name": "uq_policy_versions_version",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "review_cases",
+      "name": "fk_review_cases_owner_supervisor_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "review_cases",
+      "name": "fk_review_cases_ticket_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "review_cases",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "review_cases",
+      "name": "uq_review_cases_dedupe_key",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "roles",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "skills",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "skills",
+      "name": "uq_skills_code",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "technician_skills",
+      "name": "ck_technician_skills_level",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "technician_skills",
+      "name": "fk_technician_skills_skill_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "technician_skills",
+      "name": "fk_technician_skills_technician_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "technician_skills",
+      "name": "fk_technician_skills_verified_by",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "technician_skills",
+      "name": "uq_technician_skills_technician_id",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "technicians",
+      "name": "ck_technicians_resource_limits",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "technicians",
+      "name": "fk_technicians_user_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "technicians",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "technicians",
+      "name": "uq_technicians_user_id",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "ticket_assignments",
+      "name": "ck_ticket_assignments_manual_audit",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "ticket_assignments",
+      "name": "ck_ticket_assignments_source",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "ticket_assignments",
+      "name": "fk_ticket_assignments_assigned_by",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "ticket_assignments",
+      "name": "fk_ticket_assignments_policy_version_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "ticket_assignments",
+      "name": "fk_ticket_assignments_run_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "ticket_assignments",
+      "name": "fk_ticket_assignments_technician_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "ticket_assignments",
+      "name": "fk_ticket_assignments_ticket_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "ticket_assignments",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "ticket_assignments",
+      "name": "uq_active_assignment_ticket",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "ticket_comments",
+      "name": "ck_ticket_comments_visibility",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "ticket_comments",
+      "name": "fk_ticket_comments_author_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "ticket_comments",
+      "name": "fk_ticket_comments_ticket_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "ticket_comments",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "ticket_events",
+      "name": "fk_ticket_events_actor_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "ticket_events",
+      "name": "fk_ticket_events_ticket_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "ticket_events",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "ticket_required_skills",
+      "name": "ck_ticket_required_skills_skill_requirement",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "ticket_required_skills",
+      "name": "fk_ticket_required_skills_skill_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "ticket_required_skills",
+      "name": "fk_ticket_required_skills_ticket_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "ticket_required_skills",
+      "name": "uq_ticket_required_skills_ticket_id",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "tickets",
+      "name": "ck_tickets_dispatch_status",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "tickets",
+      "name": "ck_tickets_status",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "tickets",
+      "name": "ck_tickets_versions_minutes",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "tickets",
+      "name": "fk_tickets_category_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "tickets",
+      "name": "fk_tickets_current_analysis_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "tickets",
+      "name": "fk_tickets_policy_version_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "tickets",
+      "name": "fk_tickets_requester_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "tickets",
+      "name": "fk_tickets_validated_by",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "tickets",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "tickets",
+      "name": "uq_tickets_code",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "user_roles",
+      "name": "fk_user_roles_role_code",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "user_roles",
+      "name": "fk_user_roles_user_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "user_roles",
+      "name": "uq_user_roles_user_id",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "users",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "users",
+      "name": "uq_users_email",
+      "type": "UNIQUE"
+    },
+    {
+      "table_name": "worker_jobs",
+      "name": "ck_worker_jobs_status",
+      "type": "CHECK"
+    },
+    {
+      "table_name": "worker_jobs",
+      "name": "fk_worker_jobs_entity_id",
+      "type": "FOREIGN KEY"
+    },
+    {
+      "table_name": "worker_jobs",
+      "name": "PRIMARY",
+      "type": "PRIMARY KEY"
+    },
+    {
+      "table_name": "worker_jobs",
+      "name": "uq_worker_jobs_dedupe_key",
+      "type": "UNIQUE"
+    }
+  ],
+  "business_ticket_data_changed": false,
+  "legacy_database": "NOT_AUDITED_NO_CONNECTION",
+  "seed_audit_event_present": true
+}

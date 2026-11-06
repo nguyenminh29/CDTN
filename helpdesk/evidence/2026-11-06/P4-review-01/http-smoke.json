@@ -1,0 +1,70 @@
+{
+  "result": "PASS",
+  "transport": "HTTP loopback; temporary API process",
+  "ready": {
+    "status": "ok",
+    "scope": "api_database",
+    "components": {
+      "api": "up",
+      "database": "up",
+      "worker": "not_implemented",
+      "model": "not_implemented",
+      "policy": "up"
+    }
+  },
+  "accounts": [
+    {
+      "account": "requester",
+      "roles": [
+        "REQUESTER"
+      ],
+      "me_status": 200,
+      "workload_status": 403
+    },
+    {
+      "account": "requester2",
+      "roles": [
+        "REQUESTER",
+        "TECHNICIAN"
+      ],
+      "me_status": 200,
+      "workload_status": 200
+    },
+    {
+      "account": "tech2",
+      "roles": [
+        "TECHNICIAN"
+      ],
+      "me_status": 200,
+      "workload_status": 200
+    },
+    {
+      "account": "supervisor",
+      "roles": [
+        "SUPERVISOR"
+      ],
+      "me_status": 200,
+      "workload_status": 200
+    },
+    {
+      "account": "manager",
+      "roles": [
+        "IT_MANAGER"
+      ],
+      "me_status": 200,
+      "workload_status": 200
+    },
+    {
+      "account": "admin",
+      "roles": [
+        "SYSTEM_ADMINISTRATOR"
+      ],
+      "me_status": 200,
+      "workload_status": 403
+    }
+  ],
+  "route_count": 15,
+  "ticket_writes": false,
+  "worker_started": false,
+  "model_loaded": false
+}

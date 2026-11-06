@@ -1,0 +1,166 @@
+{
+  "model": {
+    "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "backend": "onnxruntime CPU FP32; exported model.onnx",
+    "files": [
+      {
+        "file": "config.json",
+        "bytes": 645,
+        "sha256": "6300193cb75e01cf80c96decef7187dfb33094d97cc1490b7ead6ff134476e4e"
+      },
+      {
+        "file": "tokenizer.json",
+        "bytes": 9081518,
+        "sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "bytes": 526,
+        "sha256": "5036ea374ffedd706e3bef33e2e0d6953cb868ef8a490e76e32ba0faa37a6b9b"
+      },
+      {
+        "file": "sentence_bert_config.json",
+        "bytes": 53,
+        "sha256": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f"
+      },
+      {
+        "file": "1_Pooling/config.json",
+        "bytes": 190,
+        "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23"
+      },
+      {
+        "file": "README.md",
+        "bytes": 3888,
+        "sha256": "1e98ea05b0de579fcaad3d625b62ea55647142ed674d5f5ebf1440e4bbbb6f23"
+      },
+      {
+        "file": "onnx/model.onnx",
+        "bytes": 470301610,
+        "sha256": "10f7a088420252b26caf819236ca2c9d2987afd0fc06fec7553b542a5655a05a"
+      }
+    ]
+  },
+  "runtime": {
+    "backend": "ONNX CPU FP32",
+    "threads": 2,
+    "load_seconds": 2.841940700000123,
+    "batch_encoding_seconds": 2.168266099999528,
+    "batch_size": 16,
+    "total_encoded": 150,
+    "single_warm_n": 20,
+    "single_warm_mean_ms": 12.715154999932565,
+    "single_warm_p95_ms": 15.062484999680239,
+    "output_dimension": 384,
+    "max_tokens": 128,
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "sample_counts": {
+    "reference": 50,
+    "validation": 40,
+    "test": 60
+  },
+  "variants": {
+    "max_reference": {
+      "config": {
+        "method": "max_reference",
+        "tau_score": 0.45,
+        "tau_margin": 0.03,
+        "n": 40,
+        "known_n": 30,
+        "review_gold_n": 10,
+        "raw_known_accuracy": 0.9333333333333333,
+        "known_macro_f1": 0.9328671328671329,
+        "raw_known_skill_exact": 0.8666666666666667,
+        "passed": 25,
+        "coverage": 0.625,
+        "selective_error": 0.0,
+        "unsafe_count": 0,
+        "unsafe_rate": 0.0,
+        "valid_auto_count": 23
+      },
+      "test": {
+        "n": 60,
+        "known_n": 50,
+        "review_gold_n": 10,
+        "raw_known_accuracy": 0.96,
+        "known_macro_f1": 0.9599498746867168,
+        "raw_known_skill_exact": 0.96,
+        "passed": 48,
+        "coverage": 0.8,
+        "selective_error": 0.041666666666666664,
+        "unsafe_count": 1,
+        "unsafe_rate": 0.1,
+        "valid_auto_count": 46
+      }
+    },
+    "mean_top3": {
+      "config": {
+        "method": "mean_top3",
+        "tau_score": 0.45,
+        "tau_margin": 0.03,
+        "n": 40,
+        "known_n": 30,
+        "review_gold_n": 10,
+        "raw_known_accuracy": 0.9333333333333333,
+        "known_macro_f1": 0.9292307692307693,
+        "raw_known_skill_exact": 0.8666666666666667,
+        "passed": 24,
+        "coverage": 0.6,
+        "selective_error": 0.0,
+        "unsafe_count": 0,
+        "unsafe_rate": 0.0,
+        "valid_auto_count": 22
+      },
+      "test": {
+        "n": 60,
+        "known_n": 50,
+        "review_gold_n": 10,
+        "raw_known_accuracy": 0.94,
+        "known_macro_f1": 0.9400000000000001,
+        "raw_known_skill_exact": 0.94,
+        "passed": 43,
+        "coverage": 0.7166666666666667,
+        "selective_error": 0.0,
+        "unsafe_count": 0,
+        "unsafe_rate": 0.0,
+        "valid_auto_count": 43
+      }
+    },
+    "centroid": {
+      "config": {
+        "method": "centroid",
+        "tau_score": 0.45,
+        "tau_margin": 0.03,
+        "n": 40,
+        "known_n": 30,
+        "review_gold_n": 10,
+        "raw_known_accuracy": 0.9666666666666667,
+        "known_macro_f1": 0.9664335664335665,
+        "raw_known_skill_exact": 0.9,
+        "passed": 25,
+        "coverage": 0.625,
+        "selective_error": 0.0,
+        "unsafe_count": 0,
+        "unsafe_rate": 0.0,
+        "valid_auto_count": 23
+      },
+      "test": {
+        "n": 60,
+        "known_n": 50,
+        "review_gold_n": 10,
+        "raw_known_accuracy": 0.94,
+        "known_macro_f1": 0.9408521303258144,
+        "raw_known_skill_exact": 0.94,
+        "passed": 37,
+        "coverage": 0.6166666666666667,
+        "selective_error": 0.0,
+        "unsafe_count": 0,
+        "unsafe_rate": 0.0,
+        "valid_auto_count": 37
+      }
+    }
+  },
+  "dataset_sha256": "8dd0021fc83da3d825b681d4f37f305e86364742eddfccca12f3f6c8b9ac0477"
+}

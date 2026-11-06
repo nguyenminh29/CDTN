@@ -1,0 +1,120 @@
+{
+  "evidence_id": "ENV-20261105-v1",
+  "timestamp_utc": "2026-11-05T07:32:10.410362+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\helpdesk\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "checks": {
+    "api_auth": {
+      "status": "PASS",
+      "http_status": 200,
+      "invalid_body_status": 422,
+      "password_hash": "argon2",
+      "jwt_algorithm": "HS256",
+      "scope": "in-process fixture only"
+    },
+    "mysql": {
+      "server_version": "8.4.13",
+      "port": 3307,
+      "datadir": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\helpdesk\\.local\\mysql-data\\",
+      "db": "helpdesk_dev",
+      "account": "helpdesk_app@127.0.0.1",
+      "server_charset": "utf8mb4",
+      "server_collation": "utf8mb4_0900_ai_ci",
+      "session_timezone": "+00:00",
+      "default_engine": "InnoDB",
+      "isolation_level": "REPEATABLE-READ",
+      "bind_address": "127.0.0.1",
+      "schema": {
+        "charset": "utf8mb4",
+        "collation": "utf8mb4_0900_ai_ci"
+      },
+      "grants": [
+        "GRANT USAGE ON *.* TO `helpdesk_app`@`127.0.0.1`",
+        "GRANT ALL PRIVILEGES ON `helpdesk_dev`.* TO `helpdesk_app`@`127.0.0.1`"
+      ],
+      "tables_before": [],
+      "status": "PASS",
+      "unicode_roundtrip": true,
+      "rollback_verified": true,
+      "tables_after": [],
+      "scope": "connectivity + temporary InnoDB table only; not schema/concurrency acceptance"
+    },
+    "cp_sat": {
+      "status": "PASS",
+      "solver_status": "OPTIMAL",
+      "assignments": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "objective": 12.0,
+      "wall_seconds": 0.004563,
+      "scope": "small runtime fixture, not P3 engine/contract"
+    },
+    "nlp": {
+      "status": "PASS",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "backend": "torch",
+      "device": "cpu",
+      "shape": [
+        3,
+        384
+      ],
+      "max_seq_length": 128,
+      "offline": true,
+      "process_model_load_seconds": 1.366147100001399,
+      "first_encode_seconds": 0.06053970000357367,
+      "warm_encode_seconds": 0.02714209999976447,
+      "texts": [
+        "Máy tính không kết nối được mạng nội bộ.",
+        "Tôi không thể truy cập Internet tại văn phòng.",
+        "Cần cài đặt phần mềm kế toán."
+      ],
+      "cosine": [
+        [
+          1.0,
+          0.5860819816589355,
+          0.07006550580263138
+        ],
+        [
+          0.5860819816589355,
+          0.9999998807907104,
+          0.13992023468017578
+        ],
+        [
+          0.07006550580263138,
+          0.13992023468017578,
+          0.9999998807907104
+        ]
+      ],
+      "scope": "inference compatibility only; not accuracy, threshold validation or P2-01 acceptance"
+    }
+  },
+  "packages": {
+    "fastapi": "0.162.0",
+    "uvicorn": "0.54.0",
+    "pydantic": "2.14.2",
+    "pydantic-settings": "2.16.2",
+    "SQLAlchemy": "2.1.8",
+    "PyMySQL": "1.2.3",
+    "alembic": "1.20.1",
+    "sentence-transformers": "5.7.0",
+    "transformers": "4.57.6",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.4",
+    "ortools": "9.15.6755",
+    "PyJWT": "2.15.1",
+    "pwdlib": "0.3.1",
+    "argon2-cffi": "25.1.0",
+    "pytest": "9.2.0",
+    "httpx": "0.28.1",
+    "scikit-learn": "1.9.1"
+  },
+  "status": "PASS"
+}

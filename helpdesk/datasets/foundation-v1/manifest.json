@@ -1,0 +1,118 @@
+{
+  "authoring_source_sha256": "5c1c9b4ba150ae6b0a5ff2f70a134bc6481c5fe078307206421e1cec8449f198",
+  "category_counts": {
+    "dev": {
+      "ACCOUNT_ACCESS": 18,
+      "EMAIL_COLLAB": 16,
+      "HARDWARE": 18,
+      "NETWORK": 18,
+      "OTHER": 6,
+      "SOFTWARE": 18,
+      "UNDETERMINED_REVIEW": 6
+    },
+    "test": {
+      "ACCOUNT_ACCESS": 12,
+      "EMAIL_COLLAB": 10,
+      "HARDWARE": 12,
+      "NETWORK": 10,
+      "OTHER": 2,
+      "SOFTWARE": 10,
+      "UNDETERMINED_REVIEW": 4
+    },
+    "validation": {
+      "ACCOUNT_ACCESS": 6,
+      "EMAIL_COLLAB": 8,
+      "HARDWARE": 6,
+      "NETWORK": 6,
+      "OTHER": 2,
+      "SOFTWARE": 8,
+      "UNDETERMINED_REVIEW": 4
+    }
+  },
+  "created_at": "2026-11-05T09:05:06.665330+00:00",
+  "created_by": "codex_assistant_synthetic",
+  "critical_counts": {
+    "dev": 2,
+    "test": 2,
+    "validation": 2
+  },
+  "dataset_version": "foundation-v1",
+  "files_sha256": {
+    "configs/references-v1.json": "d135cc094092c2137ce8b8fc6dd043d4e6975d0364dcd2eaad9ac74cc13bc523",
+    "datasets/foundation-v1/dev/inputs.jsonl": "71206ef31d601196c021441866f6dcdeb3c11fd22d435c92c983f664c9247a04",
+    "datasets/foundation-v1/dev/labels.jsonl": "83e6e4147bafce02f8de020a6eba596d217eadffc128ee977e792add3a1e4b13",
+    "datasets/foundation-v1/test/inputs.jsonl": "ffa231a20051e64e3a03c68c5c9c5d9516a227425c74c0e0ab8534247db52225",
+    "datasets/foundation-v1/test/labels.locked.jsonl": "f4d7f2e98ee7bb49f3f914acc0bf98ebd85feebc7f841a9c3781fc541c4cdf53",
+    "datasets/foundation-v1/validation/inputs.jsonl": "5c738b38ac8b4811b831a421ffb90008c9c02e2119ec33e2b95ccd88afbe2953",
+    "datasets/foundation-v1/validation/labels.jsonl": "0945375ed08e9fad43fc47123b24ae0bac4ad7b2c45849458295a784c402e116"
+  },
+  "group_counts": {
+    "dev": 50,
+    "test": 30,
+    "validation": 20
+  },
+  "group_overlap_counts": {
+    "dev:test": 0,
+    "dev:validation": 0,
+    "validation:test": 0
+  },
+  "incident_group_count": 100,
+  "known_limitations": [
+    "Synthetic single-author labels, no external adjudication or enterprise ground truth.",
+    "Taxonomy and technical vocabulary overlap across splits by design; family grouping prevents known episode paraphrase leakage, not all semantic similarity.",
+    "Two paraphrases per group are correlated; report counts and group-aware uncertainty.",
+    "OTHER is fallback; ambiguous samples use null category rather than forced certainty.",
+    "No pilot rows imported; historical pilot test is consumed and excluded from this holdout.",
+    "Freeze is a protocol/hash control, not encryption or access-control security."
+  ],
+  "label_freeze": "after authoring and structural audit, before any NLP development/validation on this dataset",
+  "label_status": "PROTOTYPE_SINGLE_ANNOTATOR",
+  "license_permission": "new text authored for this project; no real user or enterprise records",
+  "policy_sha256": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+  "policy_version": "policy-v1",
+  "reference_counts": {
+    "ACCOUNT_ACCESS": 10,
+    "EMAIL_COLLAB": 10,
+    "HARDWARE": 10,
+    "NETWORK": 10,
+    "SOFTWARE": 10
+  },
+  "reference_version": "references-v1",
+  "review_reason_counts": {
+    "dev": {
+      "AMBIGUOUS": 2,
+      "CRITICAL": 2,
+      "INCOMPLETE_INFO": 6,
+      "OTHER": 6,
+      "POSSIBLE_MULTI_ISSUE": 2,
+      "URGENCY_CONFLICT": 2
+    },
+    "test": {
+      "AMBIGUOUS": 2,
+      "CRITICAL": 2,
+      "INCOMPLETE_INFO": 2,
+      "OTHER": 2,
+      "POSSIBLE_MULTI_ISSUE": 2
+    },
+    "validation": {
+      "AMBIGUOUS": 2,
+      "CRITICAL": 2,
+      "OTHER": 2,
+      "POSSIBLE_MULTI_ISSUE": 2,
+      "TEXT_TOO_LONG": 2
+    }
+  },
+  "reviewers": [],
+  "rubric_path": "docs/implementation/annotation-rubric.md",
+  "rubric_version": "rubric-v1",
+  "sample_count": 200,
+  "source": "author_created_synthetic",
+  "split_counts": {
+    "dev": 100,
+    "test": 60,
+    "validation": 40
+  },
+  "split_method": "preassigned incident families; pairs of paraphrases stay together; no random split",
+  "split_seed": null,
+  "test_status": "LOCKED_NOT_EVALUATED; labels were created/structurally validated in P1, not a blind human test"
+}

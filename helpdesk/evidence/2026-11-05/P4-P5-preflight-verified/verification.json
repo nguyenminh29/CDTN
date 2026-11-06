@@ -1,0 +1,30 @@
+{
+  "evidence_id": "P4-P5-PREFLIGHT-20261105-v1",
+  "status": "PASS",
+  "timestamp_utc": "2026-11-05T08:16:03.071703+00:00",
+  "checks": {
+    "metadata_read_from_real_mysql": "PASS",
+    "application_files_unchanged_since_audit": "PASS",
+    "only_plan_changed_in_references": "PASS",
+    "task_states_not_inflated": "PASS",
+    "selected_searches_completed_or_missing": "PASS",
+    "local_document_links": "PASS"
+  },
+  "changed_reference_files": [
+    "research/10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md"
+  ],
+  "sources_files_changed": 0,
+  "application_files_checked": 35,
+  "core_tasks_done": 3,
+  "core_task_count": 51,
+  "new_implementation_tasks_done": 0,
+  "new_gates_closed": [],
+  "next_task": "P0-04",
+  "database_writes": false,
+  "limits": [
+    "Preflight only; no P4/P5 implementation acceptance",
+    "Legacy DB unaudited",
+    "Source search limited to recorded locations",
+    "No P3 application found"
+  ]
+}

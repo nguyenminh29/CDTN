@@ -1,0 +1,131 @@
+{
+  "evidence_id": "P3-REVIEW-20261106-01",
+  "timestamp_utc": "2026-11-06T02:25:57.324352+00:00",
+  "result": "PASS",
+  "decision": "G2 functional standalone engine acceptance retained; ready to start P4-01 through P4-05",
+  "tests": {
+    "passed": 132,
+    "seconds": 2.809
+  },
+  "dev_evaluation": {
+    "result": "PASS",
+    "engine_version": "assignment-p3-v1",
+    "scenario_count": 16,
+    "not_engine_acceptance": [
+      {
+        "scenario_id": "F-S07-resource-retry",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S09-unable-owner-kept",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S09-reassign-reject",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S10-stale-version",
+        "stage": "commit",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S10-idempotency",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S10-shift-expires",
+        "stage": "commit",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S12-reopen-no-capacity",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      },
+      {
+        "scenario_id": "F-S12-reopen-resume",
+        "stage": "command",
+        "reason": "requires later command/commit/DB work; not an engine acceptance"
+      }
+    ],
+    "runs": 224,
+    "oracle_checks": 17,
+    "hard_violations": 0,
+    "random_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "sensitivity_runs": 60,
+    "development_counterexample_runs": 28,
+    "comparison_counts": {
+      "cp_vs_baseline_assigned": {
+        "equal": 60,
+        "better": 4
+      },
+      "cp_vs_baseline_weight": {
+        "equal": 60,
+        "better": 4
+      }
+    },
+    "runtime_cp_ms_median": 1.9920499908039346,
+    "runtime_baselines_ms_median": 0.8862000104272738,
+    "limits": [
+      "Synthetic development/gold fixtures, not final experiment or enterprise results.",
+      "Pair risk and queue projection are estimates, not observed SLA breach.",
+      "Independent oracle is a separate implementation, not an independent human reviewer.",
+      "No NLP changes, final test access, DB, API, worker, commit or P4+ implementation."
+    ]
+  },
+  "integrity_before_document_update": "integrity-before-doc-update.json",
+  "post_review_changes": [
+    "research/10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md"
+  ],
+  "source_or_config_changed": false,
+  "DB_accessed": false,
+  "final_test_content_accessed": false,
+  "retained_core_done": 18,
+  "core_total": 51,
+  "gates": {
+    "G0": "RETAINED",
+    "G1": "RETAINED",
+    "G2": "RETAINED",
+    "G3": "NOT_ACCEPTED",
+    "G4": "NOT_ACCEPTED",
+    "G5": "NOT_ACCEPTED"
+  },
+  "limitations": [
+    "Standalone engine only; no DB, API, worker or commit integration verified.",
+    "NLP-QUAL-01 and ENGINE-QUAL-01 remain open; development fixtures do not establish final P9 or enterprise quality.",
+    "Historical P3 evidence preserved; plan status corrected after verifying all original artifact hashes."
+  ],
+  "current_engine_sha256": {
+    "backend/app/assignment/__init__.py": "d158da9bbaf7db5299622e7d521a484acc75e38e75f0d723b64ba0b3eb745e7f",
+    "backend/app/assignment/baselines.py": "fb1f18acf8a9a47c578cbe54faa6b4318d0ac372a237559a3b34d606f62b7e13",
+    "backend/app/assignment/cpsat.py": "4a5593dbbadd02a85b44ed274a3e23f2c63f9c2fc2283007e1bc4d4a4c2627cb",
+    "backend/app/assignment/engine.py": "47e7c15fd4f87451777d9933a4c8be3ba5c3fc029e060d256c28408af1274496",
+    "backend/app/assignment/sla.py": "7964c7028e1004c42ede8e756462a14dbd003e42a4da908a9b5acde18b61027e",
+    "backend/app/assignment/snapshot.py": "5e17d72dbeed03969b5d23d43e062fe61dba79af226ff4c67064dc9ba8fae8f2",
+    "backend/app/assignment/validator.py": "55799acfbe8ff6f5a6ad32aa54e39b2fde551e301dffb1dbcbcc60bbac15f4bf"
+  },
+  "plan_sha256": "b139085215682fa05a0b4370443728cf3ff2e81210ec2d1b4ef646ff0591189a",
+  "artifacts_sha256": {
+    "pytest.xml": "eb55ebaa9f1d657675ab51fe5d53db899a9ffb3317eb635400fe53eb235a2de7",
+    "pytest.log": "a453b215caf964f0b8513f3174e1af126ec5f197796046bbcdf04a7b2beac6c8",
+    "dev/summary.json": "40d1ac1f3c53d8f8b32c24233bf33fa8636152b29f2e0e3ec88942872bc2e67f",
+    "dev/oracle-checks.json": "4bd83f58e6a786a47561bf0b7c3021f80c588670c513315baa6a92259d3fb41a",
+    "integrity-before-doc-update.json": "931e769902b29bfb670b0ee12c60a026485f27beb6bac0d2a5ae1ceb3e087a97"
+  }
+}

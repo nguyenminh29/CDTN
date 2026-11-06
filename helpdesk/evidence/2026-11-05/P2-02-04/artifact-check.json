@@ -1,0 +1,67 @@
+{
+  "result": "PASS",
+  "evidence_id": "NLP-P2-20261105-v1",
+  "summaries": {
+    "dev": {
+      "samples": 100,
+      "grid_rows_checked": 12,
+      "auto_count": 80,
+      "auto_incident_groups": 40,
+      "coverage": 0.8,
+      "selective_error": 0.0,
+      "critical_detected": 2,
+      "critical_gold": 2
+    },
+    "validation": {
+      "samples": 40,
+      "grid_rows_checked": 12,
+      "auto_count": 4,
+      "auto_incident_groups": 2,
+      "coverage": 0.1,
+      "selective_error": 0.0,
+      "critical_detected": 2,
+      "critical_gold": 2
+    }
+  },
+  "runtime_matches_frozen_validation": true,
+  "all_24_grid_aggregates_recomputed_independently": true,
+  "predictions_contract_catalog_evidence_policy_checks": "PASS",
+  "reference_vectors_shape": [
+    50,
+    384
+  ],
+  "test_contents_parsed": false,
+  "test_integrity_hash_only": true,
+  "test_files_unchanged": {
+    "helpdesk\\datasets\\foundation-v1\\test\\inputs.jsonl": "ffa231a20051e64e3a03c68c5c9c5d9516a227425c74c0e0ab8534247db52225",
+    "helpdesk\\datasets\\foundation-v1\\test\\label-lock.json": "b10d17de742a4c12eb43068064aa05106f837ce8e7ab15ad2d1d6b368b886f5f",
+    "helpdesk\\datasets\\foundation-v1\\test\\labels.locked.jsonl": "f4d7f2e98ee7bb49f3f914acc0bf98ebd85feebc7f841a9c3781fc541c4cdf53"
+  },
+  "original_config_lock_preserved": true,
+  "changed_preexisting_files": [
+    "research\\10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md",
+    "helpdesk\\docs\\runbook.md",
+    "helpdesk\\docs\\implementation\\nlp-model.md"
+  ],
+  "pytest_passed": 66,
+  "database": {
+    "status": "CONNECTED",
+    "metadata": {
+      "server_version": "8.4.13",
+      "port": 3307,
+      "db": "helpdesk_dev",
+      "account": "helpdesk_app@127.0.0.1",
+      "session_timezone": "+00:00",
+      "transaction_isolation": "REPEATABLE-READ",
+      "datadir_matches_project": true
+    },
+    "tables": [],
+    "constraints": [],
+    "indexes": [],
+    "database_writes": false,
+    "transaction": "READ ONLY; ROLLBACK",
+    "legacy_database": "NOT_AUDITED_NO_CONNECTION"
+  },
+  "next_stage_not_implemented": "P3 onward",
+  "gate": "G1 functional acceptance only; validation coverage 4/40, no operational quality guarantee"
+}

@@ -1,0 +1,40 @@
+{
+  "runtime_hashes": {
+    "backend\\app\\nlp\\__init__.py": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3",
+    "backend\\app\\nlp\\encoder.py": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf",
+    "backend\\app\\nlp\\model-lock.json": "42ca80a246b220a8e596bb484f3f27abfe5d7fbc2244548937654f3a6eed55e7",
+    "backend\\app\\nlp\\policy.py": "27b8583aa751ffe34aa5776b3221ca03ffa388e88cb17401e993fd81ba4db305",
+    "backend\\app\\nlp\\preprocess.py": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9",
+    "backend\\app\\nlp\\ranking.py": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e",
+    "backend\\app\\nlp\\rules.py": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105",
+    "backend\\app\\nlp\\service.py": "33503d3baf5351b3d8ee7e676842bd49f368b60aee893c330c06eb462124a2da",
+    "backend\\app\\schemas\\nlp.py": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368",
+    "configs\\nlp-rules-v1.json": "dd1c380de255c8b1a86766e117f700e97e38fbf5973670118124ed55b9e3f04e",
+    "configs\\policy-v1.json": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+    "configs\\references-v1.json": "d135cc094092c2137ce8b8fc6dd043d4e6975d0364dcd2eaad9ac74cc13bc523",
+    "configs\\taxonomy-v1.json": "ac1aef6d1fa237567339f38793f62f3634ad7843ac51c8d839c640defcb459d6"
+  },
+  "selection_protocol": {
+    "version": "nlp-selection-v1",
+    "grid": {
+      "tau_margin": [
+        0.03,
+        0.07,
+        0.12
+      ],
+      "tau_score": [
+        0.45,
+        0.55,
+        0.65,
+        0.75
+      ]
+    },
+    "defined_before_validation": true,
+    "eligibility": "zero unsafe_auto_count and zero auto_critical_count on validation",
+    "unsafe_auto": "gold review required OR routed category wrong OR mandatory skill/min_level set wrong OR policy priority wrong",
+    "selection": "eligible max auto_count; ties higher tau_margin, then higher tau_score",
+    "no_eligible_candidate": "do not write candidate or close G1; return to dev in a new version",
+    "test_access": "No paths in test/ may be opened for content; existing hashes only",
+    "limits": "Synthetic single-author grouped validation, not an operational risk guarantee; P9 remains locked"
+  }
+}

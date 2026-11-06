@@ -1,0 +1,203 @@
+{
+  "total_runs": 840,
+  "summary": [
+    {
+      "regime": "normal",
+      "algorithm": "random",
+      "runs": 200,
+      "assigned_rate": 0.6859999999999999,
+      "weighted_coverage": 0.7081059421623007,
+      "mean_blocked": 2.315,
+      "mean_total_ms": 1.3422974999730286,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.13
+    },
+    {
+      "regime": "normal",
+      "algorithm": "round_robin",
+      "runs": 20,
+      "assigned_rate": 0.725,
+      "weighted_coverage": 0.7384341361215773,
+      "mean_blocked": 2.15,
+      "mean_total_ms": 1.219470000023648,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.25
+    },
+    {
+      "regime": "normal",
+      "algorithm": "least_workload",
+      "runs": 20,
+      "assigned_rate": 0.785,
+      "weighted_coverage": 0.8283857629653666,
+      "mean_blocked": 1.6,
+      "mean_total_ms": 1.0574900000847265,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.05
+    },
+    {
+      "regime": "normal",
+      "algorithm": "skill_first",
+      "runs": 20,
+      "assigned_rate": 0.725,
+      "weighted_coverage": 0.7635861602035212,
+      "mean_blocked": 2.15,
+      "mean_total_ms": 1.1304099999961181,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.1
+    },
+    {
+      "regime": "normal",
+      "algorithm": "OR_full",
+      "runs": 20,
+      "assigned_rate": 0.795,
+      "weighted_coverage": 0.8422126884553355,
+      "mean_blocked": 1.75,
+      "mean_total_ms": 19.937465000020893,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.45
+    },
+    {
+      "regime": "scarce",
+      "algorithm": "random",
+      "runs": 200,
+      "assigned_rate": 0.4640625,
+      "weighted_coverage": 0.4968097751767617,
+      "mean_blocked": 2.86,
+      "mean_total_ms": 1.4652484999987792,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.31
+    },
+    {
+      "regime": "scarce",
+      "algorithm": "round_robin",
+      "runs": 20,
+      "assigned_rate": 0.50625,
+      "weighted_coverage": 0.5204344652414606,
+      "mean_blocked": 2.5,
+      "mean_total_ms": 1.5330750001339766,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.65
+    },
+    {
+      "regime": "scarce",
+      "algorithm": "least_workload",
+      "runs": 20,
+      "assigned_rate": 0.53125,
+      "weighted_coverage": 0.5521380018445365,
+      "mean_blocked": 2.2,
+      "mean_total_ms": 1.4640449998751137,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.35
+    },
+    {
+      "regime": "scarce",
+      "algorithm": "skill_first",
+      "runs": 20,
+      "assigned_rate": 0.4875,
+      "weighted_coverage": 0.5122089124371034,
+      "mean_blocked": 2.75,
+      "mean_total_ms": 1.6139899998506735,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.5
+    },
+    {
+      "regime": "scarce",
+      "algorithm": "OR_full",
+      "runs": 20,
+      "assigned_rate": 0.534375,
+      "weighted_coverage": 0.5575733424028265,
+      "mean_blocked": 2.45,
+      "mean_total_ms": 21.242339999980686,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.85
+    },
+    {
+      "regime": "overloaded",
+      "algorithm": "random",
+      "runs": 200,
+      "assigned_rate": 0.49824999999999997,
+      "weighted_coverage": 0.5657212699295724,
+      "mean_blocked": 5.47,
+      "mean_total_ms": 2.0023514999866165,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.775
+    },
+    {
+      "regime": "overloaded",
+      "algorithm": "round_robin",
+      "runs": 20,
+      "assigned_rate": 0.5325,
+      "weighted_coverage": 0.6110419940203999,
+      "mean_blocked": 5.4,
+      "mean_total_ms": 2.3576000001867214,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.35
+    },
+    {
+      "regime": "overloaded",
+      "algorithm": "least_workload",
+      "runs": 20,
+      "assigned_rate": 0.6525,
+      "weighted_coverage": 0.7634739408272598,
+      "mean_blocked": 3.95,
+      "mean_total_ms": 2.202110000052926,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.8
+    },
+    {
+      "regime": "overloaded",
+      "algorithm": "skill_first",
+      "runs": 20,
+      "assigned_rate": 0.5,
+      "weighted_coverage": 0.5750732957264632,
+      "mean_blocked": 4.95,
+      "mean_total_ms": 2.3356149999926856,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 1.85
+    },
+    {
+      "regime": "overloaded",
+      "algorithm": "OR_full",
+      "runs": 20,
+      "assigned_rate": 0.5425,
+      "weighted_coverage": 0.6086996238490834,
+      "mean_blocked": 4.65,
+      "mean_total_ms": 89.4561600000543,
+      "projected_late": 0,
+      "mean_late_if_25pct_longer": 2.3
+    }
+  ],
+  "blindspot_example": {
+    "n": 2,
+    "assigned": 1,
+    "assigned_rate": 0.5,
+    "weighted_coverage": 0.5,
+    "hard_violations": 0,
+    "violation_reasons": [],
+    "max_util": 0.5,
+    "std_util": 0.0,
+    "mean_skill_fit": 0.8,
+    "projected_late_assigned": 0,
+    "projected_late_minutes": 0,
+    "guarded_assigned": 1,
+    "guarded_review": 0,
+    "guarded_weighted_coverage": 0.5,
+    "assignment": {
+      "T1": "A"
+    },
+    "blocked": {
+      "T2": "SLA_RISK_POST"
+    },
+    "iterations": 2,
+    "statuses": [
+      "OPTIMAL",
+      "OPTIMAL"
+    ],
+    "algorithm": "OR_full",
+    "seed": 0,
+    "snapshot_id": "batch_sla_proxy_blindspot",
+    "regime": "controlled",
+    "total_ms": 2.8998000007049995,
+    "projected_late_if_25pct_longer": 0
+  }
+}

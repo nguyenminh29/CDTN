@@ -1,0 +1,12 @@
+{
+  "files_sha256": {
+    "configs/contracts-v1.schema.json": "fbf34bc06a72c442a1f87942d5945697f0c5f469079c8e316e43c3b4f8e678fd",
+    "configs/policy-v1.json": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9",
+    "configs/references-v1.json": "d135cc094092c2137ce8b8fc6dd043d4e6975d0364dcd2eaad9ac74cc13bc523",
+    "configs/resources-v1.json": "b543b695a95e82e79b6f1c28468cf11044309a23bc75bc7b705bd382e67b9e15",
+    "configs/taxonomy-v1.json": "ac1aef6d1fa237567339f38793f62f3634ad7843ac51c8d839c640defcb459d6"
+  },
+  "rubric_sha256": "40d79e338effc7f1e82ef47fe032c1adb3cafb00dcc2a3864082f040e556079a",
+  "source": "P0-P1 synthetic initial configuration; thresholds and policy parameters not validated",
+  "version": "foundation-config-lock-v1"
+}

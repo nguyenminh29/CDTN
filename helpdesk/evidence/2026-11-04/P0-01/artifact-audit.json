@@ -1,0 +1,536 @@
+{
+  "captured_at": "2026-11-04T17:22:43.336994+07:00",
+  "method": "stdlib metadata, JSON parsing and SHA-256 only; no model inference, solve, SQL or experiment rerun",
+  "runtime_for_this_audit_only": {
+    "executable": "C:\\Users\\AD\\.codex\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\work\\feasibility-20261017\\.venv\\Scripts\\python.exe",
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "logical_cpus": 12,
+    "sandbox_package_metadata": {
+      "ortools": "9.15.6755",
+      "onnxruntime": "1.31.0",
+      "tokenizers": "0.23.3",
+      "numpy": "2.5.4",
+      "sentence-transformers": null,
+      "torch": null,
+      "fastapi": null,
+      "uvicorn": null,
+      "sqlalchemy": null,
+      "alembic": null,
+      "pymysql": null,
+      "pytest": null
+    }
+  },
+  "project_disk_free_bytes": 268861263872,
+  "sources_files": [],
+  "application_git_directory_exists": false,
+  "project_git_directory_exists": false,
+  "pilot_data": {
+    "version": "pilot-synthetic-20261017-v1",
+    "samples": 150,
+    "split_counts": {
+      "reference": 50,
+      "validation": 40,
+      "test": 60
+    },
+    "categories": {
+      "NETWORK": 30,
+      "HARDWARE": 28,
+      "SOFTWARE": 27,
+      "ACCOUNT_ACCESS": 26,
+      "EMAIL_COLLAB": 27,
+      "OTHER": 12
+    },
+    "source_counts": {
+      "author_created_synthetic": 150
+    },
+    "incident_groups": 150,
+    "split_overlap": [
+      {
+        "splits": [
+          "reference",
+          "test"
+        ],
+        "group_overlap": 0,
+        "exact_description_overlap": 0
+      },
+      {
+        "splits": [
+          "reference",
+          "validation"
+        ],
+        "group_overlap": 0,
+        "exact_description_overlap": 0
+      },
+      {
+        "splits": [
+          "test",
+          "validation"
+        ],
+        "group_overlap": 0,
+        "exact_description_overlap": 0
+      }
+    ],
+    "manifest_test_status": "exploratory pilot; now consumed, new independent holdout required before adopting a changed method",
+    "semantic_leakage_audited": false
+  },
+  "pilot_engine_snapshots": {
+    "count": 69,
+    "regimes": {
+      "not_set": 9,
+      "normal": 20,
+      "scarce": 20,
+      "overloaded": 20
+    },
+    "unique_snapshot_ids": 69,
+    "not_final_experiment_evidence": true
+  },
+  "model": {
+    "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "backend": "onnxruntime CPU FP32; exported model.onnx",
+    "local_files_checked": [
+      {
+        "file": "config.json",
+        "exists": true,
+        "bytes": 645,
+        "sha256": "6300193cb75e01cf80c96decef7187dfb33094d97cc1490b7ead6ff134476e4e",
+        "matches_manifest": true
+      },
+      {
+        "file": "tokenizer.json",
+        "exists": true,
+        "bytes": 9081518,
+        "sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+        "matches_manifest": true
+      },
+      {
+        "file": "tokenizer_config.json",
+        "exists": true,
+        "bytes": 526,
+        "sha256": "5036ea374ffedd706e3bef33e2e0d6953cb868ef8a490e76e32ba0faa37a6b9b",
+        "matches_manifest": true
+      },
+      {
+        "file": "sentence_bert_config.json",
+        "exists": true,
+        "bytes": 53,
+        "sha256": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f",
+        "matches_manifest": true
+      },
+      {
+        "file": "1_Pooling/config.json",
+        "exists": true,
+        "bytes": 190,
+        "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+        "matches_manifest": true
+      },
+      {
+        "file": "README.md",
+        "exists": true,
+        "bytes": 3888,
+        "sha256": "1e98ea05b0de579fcaad3d625b62ea55647142ed674d5f5ebf1440e4bbbb6f23",
+        "matches_manifest": true
+      },
+      {
+        "file": "onnx/model.onnx",
+        "exists": true,
+        "bytes": 470301610,
+        "sha256": "10f7a088420252b26caf819236ca2c9d2987afd0fc06fec7553b542a5655a05a",
+        "matches_manifest": true
+      }
+    ],
+    "pytorch_weight_files": [],
+    "license_revalidation_pending": true
+  },
+  "pilot_script_manifest_checks": [
+    {
+      "file": "assignment_experiment.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "build_dataset.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "build_report.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "edge_verification.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "fetch_model.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "guard_experiment.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "nlp_experiment.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "pipeline_and_verify.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "queue_candidate_experiment.py",
+      "exists": true,
+      "matches_manifest": true
+    }
+  ],
+  "lab_manifest_checks": [
+    {
+      "file": "01_NEN_TANG_OR_TOOLS.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "02_CAU_HOI_TU_KIEM_TRA.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "03_DAP_AN_TU_KIEM_TRA.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "BONUS_STATUS.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "bonus_status.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "CHAY_LABS.ps1",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "KET_QUA_DA_CHAY.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "README.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "requirements.txt",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "run_all.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\lab_01.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\lab_02.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\lab_03.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\lab_04.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\lab_05.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\lab_06.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\lab_07.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\lab_08.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\lab_09.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\lab_10.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\lab_bonus_status.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\summary_all.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "ket_qua\\tinh_tay_tong_hop.json",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\01_bien_nhi_phan\\lab.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\01_bien_nhi_phan\\LOI_GIAI.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\01_bien_nhi_phan\\README.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\02_dieu_kien_bat_buoc\\lab.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\02_dieu_kien_bat_buoc\\LOI_GIAI.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\02_dieu_kien_bat_buoc\\README.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\03_phut_so_viec_va_chua_giao\\lab.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\03_phut_so_viec_va_chua_giao\\LOI_GIAI.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\03_phut_so_viec_va_chua_giao\\README.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\04_batch_va_greedy\\lab.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\04_batch_va_greedy\\LOI_GIAI.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\04_batch_va_greedy\\README.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\05_skill_cost_va_so_nguyen\\lab.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\05_skill_cost_va_so_nguyen\\LOI_GIAI.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\05_skill_cost_va_so_nguyen\\README.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\06_can_bang_tai\\lab.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\06_can_bang_tai\\LOI_GIAI.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\06_can_bang_tai\\README.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\07_uu_tien_trong_so\\lab.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\07_uu_tien_trong_so\\LOI_GIAI.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\07_uu_tien_trong_so\\README.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\08_he_so_M\\lab.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\08_he_so_M\\LOI_GIAI.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\08_he_so_M\\README.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\09_sla_risk_proxy\\lab.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\09_sla_risk_proxy\\LOI_GIAI.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\09_sla_risk_proxy\\README.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\10_deadline_theo_hang_doi\\lab.py",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\10_deadline_theo_hang_doi\\LOI_GIAI.md",
+      "exists": true,
+      "matches_manifest": true
+    },
+    {
+      "file": "labs\\10_deadline_theo_hang_doi\\README.md",
+      "exists": true,
+      "matches_manifest": true
+    }
+  ],
+  "reference_files_hashed": 65,
+  "pilot_files_hashed": 41,
+  "docx_candidates_metadata_only": [
+    {
+      "path": "D:\\BM CĐTN\\BM-01_PhieuDangKyDeTai_CDTN_A44189.docx",
+      "bytes": 27511,
+      "sha256": "919f5f7e7b3ee6bd969bcf4e8ad158f97ea8bc9c29abf6da1894611b680dae64"
+    },
+    {
+      "path": "D:\\BM CĐTN\\BM-02_De_cuong_chi_tiet_A44189.docx",
+      "bytes": 36499,
+      "sha256": "657a044f79a369ad300c25a2bc521e230cebc3180785029a8136a97b75595dd2"
+    },
+    {
+      "path": "D:\\BM CĐTN\\BM-03_Phiếu Báo Cáo Tiến Độ Giữa Kỳ (Tuần 7+11)_A44189.docx",
+      "bytes": 23917,
+      "sha256": "f6ee637ce769360b8d931b20828ccc7628855a87b120580677eca9c61e972444"
+    }
+  ],
+  "external_research_copy_comparison": [
+    {
+      "file": "00_Muc_luc_va_Doi_chieu_BM02.md",
+      "external_exists": true,
+      "same_sha256": true
+    },
+    {
+      "file": "01_Nghiep_vu_Use_Case_UI_UX.md",
+      "external_exists": true,
+      "same_sha256": true
+    },
+    {
+      "file": "02_Kien_truc_Du_lieu_API.md",
+      "external_exists": true,
+      "same_sha256": true
+    },
+    {
+      "file": "03_NLP_Service.md",
+      "external_exists": true,
+      "same_sha256": true
+    },
+    {
+      "file": "04_Assignment_Engine_OR_Tools.md",
+      "external_exists": true,
+      "same_sha256": true
+    },
+    {
+      "file": "05_Kiem_thu_Thuc_nghiem_Tien_do.md",
+      "external_exists": true,
+      "same_sha256": true
+    },
+    {
+      "file": "07_Phan_tich_kha_thi_NLP_OR_Tools_va_Sandbox_CHO_DUYET.md",
+      "external_exists": true,
+      "same_sha256": true
+    },
+    {
+      "file": "09_Thiet_ke_Ky_thuat_Chi_tiet_PoC.md",
+      "external_exists": true,
+      "same_sha256": true
+    },
+    {
+      "file": "10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md",
+      "external_exists": false,
+      "same_sha256": false
+    },
+    {
+      "file": "README.md",
+      "external_exists": true,
+      "same_sha256": false
+    },
+    {
+      "file": "START_HERE.md",
+      "external_exists": false,
+      "same_sha256": false
+    }
+  ]
+}

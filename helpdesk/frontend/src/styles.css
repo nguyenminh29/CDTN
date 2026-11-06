@@ -1,0 +1,11 @@
+body { margin: 0; font-family: Arial, sans-serif; }
+.app-layout { min-height: 100vh; background: #f5f7fa; }
+.app-header { display: flex; align-items: center; background: #fff; border-bottom: 1px solid #e8edf3; padding-inline: 32px; }
+.app-header .ant-typography { margin: 0; color: #17365d; }
+.app-content { width: min(960px, 100%); box-sizing: border-box; margin-inline: auto; padding: 32px; }
+.app-content > .ant-typography { margin-top: 0; margin-bottom: 24px; }
+.workspace-card { margin-top: 24px; padding-block: 48px; }
+@media (max-width: 600px) {
+  .app-header { padding-inline: 20px; }
+  .app-content { padding: 24px 16px; }
+}

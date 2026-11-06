@@ -1,0 +1,5549 @@
+{
+  "collected_at": "2026-11-06T03:45:07.353Z",
+  "database": ".codegraph/codegraph.db",
+  "access": "SQLite readOnly; no CodeGraph MCP tool exposed",
+  "metadata": [
+    {
+      "key": "indexed_at_commit",
+      "value": "",
+      "updated_at": 1793936049430
+    },
+    {
+      "key": "indexed_dirty_paths",
+      "value": "",
+      "updated_at": 1793936049430
+    },
+    {
+      "key": "index_state",
+      "value": "complete",
+      "updated_at": 1793936055211
+    },
+    {
+      "key": "indexed_with_version",
+      "value": "1.6.2",
+      "updated_at": 1793936055129
+    },
+    {
+      "key": "indexed_with_extraction_version",
+      "value": "27",
+      "updated_at": 1793936055129
+    },
+    {
+      "key": "index_files_discovered",
+      "value": "149",
+      "updated_at": 1793936055212
+    },
+    {
+      "key": "index_files_accounted",
+      "value": "149",
+      "updated_at": 1793936055212
+    }
+  ],
+  "totals": {
+    "files": 149,
+    "nodes": 1977,
+    "edges": 4500
+  },
+  "scope_counts": {
+    "runtime": {
+      "files": 39,
+      "nodes": 505
+    },
+    "helpdesk/backend/migrations": {
+      "files": 4,
+      "nodes": 59
+    },
+    "helpdesk/evidence": {
+      "files": 44,
+      "nodes": 440
+    },
+    "helpdesk/build-and-smoke": {
+      "files": 4,
+      "nodes": 27
+    },
+    "helpdesk/scripts": {
+      "files": 26,
+      "nodes": 436
+    },
+    "helpdesk/tests": {
+      "files": 6,
+      "nodes": 233
+    },
+    "outputs": {
+      "files": 1,
+      "nodes": 23
+    },
+    "research": {
+      "files": 12,
+      "nodes": 71
+    },
+    "work": {
+      "files": 13,
+      "nodes": 183
+    }
+  },
+  "freshness_counts": {
+    "match": 149
+  },
+  "freshness": [
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "state": "match",
+      "indexed_hash": "5e0ae4f47ee0d6fdbd9ca5aa9c604c1915dfe787f3e9ab6600e21da61b3d9ea6",
+      "current_hash": "5e0ae4f47ee0d6fdbd9ca5aa9c604c1915dfe787f3e9ab6600e21da61b3d9ea6"
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "state": "match",
+      "indexed_hash": "af26f009d54a33fefd544b41d6e36eb0ca45503834f27689e5086173ebca4da9",
+      "current_hash": "af26f009d54a33fefd544b41d6e36eb0ca45503834f27689e5086173ebca4da9"
+    },
+    {
+      "path": "helpdesk/backend/app/api/tickets.py",
+      "state": "match",
+      "indexed_hash": "ae9edb4a5deca1811dbbf517dab0fa4d6e5e0270ce6baf7262aca66c348547e1",
+      "current_hash": "ae9edb4a5deca1811dbbf517dab0fa4d6e5e0270ce6baf7262aca66c348547e1"
+    },
+    {
+      "path": "helpdesk/backend/app/api/__init__.py",
+      "state": "match",
+      "indexed_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/baselines.py",
+      "state": "match",
+      "indexed_hash": "fb1f18acf8a9a47c578cbe54faa6b4318d0ac372a237559a3b34d606f62b7e13",
+      "current_hash": "fb1f18acf8a9a47c578cbe54faa6b4318d0ac372a237559a3b34d606f62b7e13"
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/cpsat.py",
+      "state": "match",
+      "indexed_hash": "4a5593dbbadd02a85b44ed274a3e23f2c63f9c2fc2283007e1bc4d4a4c2627cb",
+      "current_hash": "4a5593dbbadd02a85b44ed274a3e23f2c63f9c2fc2283007e1bc4d4a4c2627cb"
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/engine.py",
+      "state": "match",
+      "indexed_hash": "47e7c15fd4f87451777d9933a4c8be3ba5c3fc029e060d256c28408af1274496",
+      "current_hash": "47e7c15fd4f87451777d9933a4c8be3ba5c3fc029e060d256c28408af1274496"
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/sla.py",
+      "state": "match",
+      "indexed_hash": "7964c7028e1004c42ede8e756462a14dbd003e42a4da908a9b5acde18b61027e",
+      "current_hash": "7964c7028e1004c42ede8e756462a14dbd003e42a4da908a9b5acde18b61027e"
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "state": "match",
+      "indexed_hash": "5e17d72dbeed03969b5d23d43e062fe61dba79af226ff4c67064dc9ba8fae8f2",
+      "current_hash": "5e17d72dbeed03969b5d23d43e062fe61dba79af226ff4c67064dc9ba8fae8f2"
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/validator.py",
+      "state": "match",
+      "indexed_hash": "55799acfbe8ff6f5a6ad32aa54e39b2fde551e301dffb1dbcbcc60bbac15f4bf",
+      "current_hash": "55799acfbe8ff6f5a6ad32aa54e39b2fde551e301dffb1dbcbcc60bbac15f4bf"
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/__init__.py",
+      "state": "match",
+      "indexed_hash": "d158da9bbaf7db5299622e7d521a484acc75e38e75f0d723b64ba0b3eb745e7f",
+      "current_hash": "d158da9bbaf7db5299622e7d521a484acc75e38e75f0d723b64ba0b3eb745e7f"
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "state": "match",
+      "indexed_hash": "dd598278ef43a1d2a78794e533f1341ff7c2f21fc04faeab8c737712d9cf68f7",
+      "current_hash": "dd598278ef43a1d2a78794e533f1341ff7c2f21fc04faeab8c737712d9cf68f7"
+    },
+    {
+      "path": "helpdesk/backend/app/core/config.py",
+      "state": "match",
+      "indexed_hash": "1d56616d1635cfdc8cf7dc5cb4e3796031c514f5da58159fa144edabbce6ab83",
+      "current_hash": "1d56616d1635cfdc8cf7dc5cb4e3796031c514f5da58159fa144edabbce6ab83"
+    },
+    {
+      "path": "helpdesk/backend/app/core/database.py",
+      "state": "match",
+      "indexed_hash": "45df27e9d0cbfddcdc61141e4a3b7390a988967d04463d659c84c5e6f4e233ee",
+      "current_hash": "45df27e9d0cbfddcdc61141e4a3b7390a988967d04463d659c84c5e6f4e233ee"
+    },
+    {
+      "path": "helpdesk/backend/app/core/__init__.py",
+      "state": "match",
+      "indexed_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "helpdesk/backend/app/main.py",
+      "state": "match",
+      "indexed_hash": "0eaf2f7f12f26e9ca945e25f50d1437a94c00d8203c8c6cfeac6c571dfdcc787",
+      "current_hash": "0eaf2f7f12f26e9ca945e25f50d1437a94c00d8203c8c6cfeac6c571dfdcc787"
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/encoder.py",
+      "state": "match",
+      "indexed_hash": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf",
+      "current_hash": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf"
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/policy.py",
+      "state": "match",
+      "indexed_hash": "27b8583aa751ffe34aa5776b3221ca03ffa388e88cb17401e993fd81ba4db305",
+      "current_hash": "27b8583aa751ffe34aa5776b3221ca03ffa388e88cb17401e993fd81ba4db305"
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/preprocess.py",
+      "state": "match",
+      "indexed_hash": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9",
+      "current_hash": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9"
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/ranking.py",
+      "state": "match",
+      "indexed_hash": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e",
+      "current_hash": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e"
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/rules.py",
+      "state": "match",
+      "indexed_hash": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105",
+      "current_hash": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105"
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/service.py",
+      "state": "match",
+      "indexed_hash": "33503d3baf5351b3d8ee7e676842bd49f368b60aee893c330c06eb462124a2da",
+      "current_hash": "33503d3baf5351b3d8ee7e676842bd49f368b60aee893c330c06eb462124a2da"
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/__init__.py",
+      "state": "match",
+      "indexed_hash": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3",
+      "current_hash": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3"
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/configuration.py",
+      "state": "match",
+      "indexed_hash": "061c069bc88d21f6587badb80a104e7904c85760d01863d7d9ca0b15bf4ff90c",
+      "current_hash": "061c069bc88d21f6587badb80a104e7904c85760d01863d7d9ca0b15bf4ff90c"
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "state": "match",
+      "indexed_hash": "03e7fac5a174872cb298c229f55d422054b6ef183bcc174026dc8f886569e1e3",
+      "current_hash": "03e7fac5a174872cb298c229f55d422054b6ef183bcc174026dc8f886569e1e3"
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/dataset.py",
+      "state": "match",
+      "indexed_hash": "ca16920a06ab44a65c5eb0f5693b9abef6545038afddeae235fbc006448680b4",
+      "current_hash": "ca16920a06ab44a65c5eb0f5693b9abef6545038afddeae235fbc006448680b4"
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "state": "match",
+      "indexed_hash": "1e2cacde056ef90e0ce4d2b4f5431048a3e2a5e66b22ace568d8ed7ad5681b40",
+      "current_hash": "1e2cacde056ef90e0ce4d2b4f5431048a3e2a5e66b22ace568d8ed7ad5681b40"
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "state": "match",
+      "indexed_hash": "6c492a753e69a62fdc1c253550811847165a1677a2276ee37e42549e936214db",
+      "current_hash": "6c492a753e69a62fdc1c253550811847165a1677a2276ee37e42549e936214db"
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/nlp.py",
+      "state": "match",
+      "indexed_hash": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368",
+      "current_hash": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368"
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/__init__.py",
+      "state": "match",
+      "indexed_hash": "07acec70409eb45959a62cb060d48b33f9966d0b6d2089d91ff086f39af1d3f2",
+      "current_hash": "07acec70409eb45959a62cb060d48b33f9966d0b6d2089d91ff086f39af1d3f2"
+    },
+    {
+      "path": "helpdesk/backend/app/services/commands.py",
+      "state": "match",
+      "indexed_hash": "5e2c6d0e9c4892ed9d347e4a93e870b83cb0441551c5e564f1b44136e224c462",
+      "current_hash": "5e2c6d0e9c4892ed9d347e4a93e870b83cb0441551c5e564f1b44136e224c462"
+    },
+    {
+      "path": "helpdesk/backend/app/services/resources.py",
+      "state": "match",
+      "indexed_hash": "9419e1d0cda37769365a20b90b8a147e1c66c45049b78dfab2b1bfd07661d1a8",
+      "current_hash": "9419e1d0cda37769365a20b90b8a147e1c66c45049b78dfab2b1bfd07661d1a8"
+    },
+    {
+      "path": "helpdesk/backend/app/services/seed.py",
+      "state": "match",
+      "indexed_hash": "5c8b67ce5c1107db27cbb4b652f8b87d10e61476740114b811622378b3919c71",
+      "current_hash": "5c8b67ce5c1107db27cbb4b652f8b87d10e61476740114b811622378b3919c71"
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "state": "match",
+      "indexed_hash": "f4286502c696b53e3ca7466b156d9ae9fe7b31dde72c2736f790f9f08f063a6a",
+      "current_hash": "f4286502c696b53e3ca7466b156d9ae9fe7b31dde72c2736f790f9f08f063a6a"
+    },
+    {
+      "path": "helpdesk/backend/app/services/__init__.py",
+      "state": "match",
+      "indexed_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "helpdesk/backend/app/__init__.py",
+      "state": "match",
+      "indexed_hash": "e742af13011958a57d130342173c06becd5e1e954f53b0cff4ec1b0e802d932c",
+      "current_hash": "e742af13011958a57d130342173c06becd5e1e954f53b0cff4ec1b0e802d932c"
+    },
+    {
+      "path": "helpdesk/backend/migrations/env.py",
+      "state": "match",
+      "indexed_hash": "cf47dc91e20bd8f74749687146c26d58f647e3122a7edf9c21dec260e80df674",
+      "current_hash": "cf47dc91e20bd8f74749687146c26d58f647e3122a7edf9c21dec260e80df674"
+    },
+    {
+      "path": "helpdesk/backend/migrations/schema_v1.py",
+      "state": "match",
+      "indexed_hash": "8f0eecc2654ebc5060e663c04ed1aad5184227106fa62935a82c62296649c82d",
+      "current_hash": "8f0eecc2654ebc5060e663c04ed1aad5184227106fa62935a82c62296649c82d"
+    },
+    {
+      "path": "helpdesk/backend/migrations/versions/p4_001.py",
+      "state": "match",
+      "indexed_hash": "9cef88a86dc927f0b9ea23d1b85c19a30bc017a0a48d2ff2366679db1f2b1bdb",
+      "current_hash": "9cef88a86dc927f0b9ea23d1b85c19a30bc017a0a48d2ff2366679db1f2b1bdb"
+    },
+    {
+      "path": "helpdesk/backend/migrations/versions/p4_002.py",
+      "state": "match",
+      "indexed_hash": "aecf5a435dc5eac5701d8963344bc08675acda6d76714914af056980193b9769",
+      "current_hash": "aecf5a435dc5eac5701d8963344bc08675acda6d76714914af056980193b9769"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-04/P0-01/audit_artifacts.py",
+      "state": "match",
+      "indexed_hash": "b8d2b38bc3cc1d5ff281b582d0cddf36d08cfa6598c98fbf39829e320dd6a100",
+      "current_hash": "b8d2b38bc3cc1d5ff281b582d0cddf36d08cfa6598c98fbf39829e320dd6a100"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-04/P0-01/verify_inventory.py",
+      "state": "match",
+      "indexed_hash": "e80af958c1d94e4a1b025f6629d6f4452f3bf1ee19c487a7acfbb0772724d898",
+      "current_hash": "e80af958c1d94e4a1b025f6629d6f4452f3bf1ee19c487a7acfbb0772724d898"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P0-02/verify_delivery.py",
+      "state": "match",
+      "indexed_hash": "473200a63aaf2ac6fbb16e722309d85146bfe6b384d60c56ca746945d1491494",
+      "current_hash": "473200a63aaf2ac6fbb16e722309d85146bfe6b384d60c56ca746945d1491494"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P0-03/verify_delivery.py",
+      "state": "match",
+      "indexed_hash": "996ebfe90e36e68b5a18ba509846c9df3be01d897cf9bb94d4ebfd8528ff7cc9",
+      "current_hash": "996ebfe90e36e68b5a18ba509846c9df3be01d897cf9bb94d4ebfd8528ff7cc9"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v1/runtime-snapshot/backend/app/nlp/encoder.py",
+      "state": "match",
+      "indexed_hash": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf",
+      "current_hash": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v1/runtime-snapshot/backend/app/nlp/policy.py",
+      "state": "match",
+      "indexed_hash": "231b3bf7aacfdd7cd381a25829640b9d3669147aadb400c18961e254e6c4c94e",
+      "current_hash": "231b3bf7aacfdd7cd381a25829640b9d3669147aadb400c18961e254e6c4c94e"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v1/runtime-snapshot/backend/app/nlp/preprocess.py",
+      "state": "match",
+      "indexed_hash": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9",
+      "current_hash": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v1/runtime-snapshot/backend/app/nlp/ranking.py",
+      "state": "match",
+      "indexed_hash": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e",
+      "current_hash": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v1/runtime-snapshot/backend/app/nlp/rules.py",
+      "state": "match",
+      "indexed_hash": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105",
+      "current_hash": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v1/runtime-snapshot/backend/app/nlp/service.py",
+      "state": "match",
+      "indexed_hash": "c6fc938ca8b069e999edf5e4332fc0eef4203d7113bdc2b7b1c4e6643622c131",
+      "current_hash": "c6fc938ca8b069e999edf5e4332fc0eef4203d7113bdc2b7b1c4e6643622c131"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v1/runtime-snapshot/backend/app/nlp/__init__.py",
+      "state": "match",
+      "indexed_hash": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3",
+      "current_hash": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v1/runtime-snapshot/backend/app/schemas/nlp.py",
+      "state": "match",
+      "indexed_hash": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368",
+      "current_hash": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v2/runtime-snapshot/backend/app/nlp/encoder.py",
+      "state": "match",
+      "indexed_hash": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf",
+      "current_hash": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v2/runtime-snapshot/backend/app/nlp/policy.py",
+      "state": "match",
+      "indexed_hash": "27b8583aa751ffe34aa5776b3221ca03ffa388e88cb17401e993fd81ba4db305",
+      "current_hash": "27b8583aa751ffe34aa5776b3221ca03ffa388e88cb17401e993fd81ba4db305"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v2/runtime-snapshot/backend/app/nlp/preprocess.py",
+      "state": "match",
+      "indexed_hash": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9",
+      "current_hash": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v2/runtime-snapshot/backend/app/nlp/ranking.py",
+      "state": "match",
+      "indexed_hash": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e",
+      "current_hash": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v2/runtime-snapshot/backend/app/nlp/rules.py",
+      "state": "match",
+      "indexed_hash": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105",
+      "current_hash": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v2/runtime-snapshot/backend/app/nlp/service.py",
+      "state": "match",
+      "indexed_hash": "33503d3baf5351b3d8ee7e676842bd49f368b60aee893c330c06eb462124a2da",
+      "current_hash": "33503d3baf5351b3d8ee7e676842bd49f368b60aee893c330c06eb462124a2da"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v2/runtime-snapshot/backend/app/nlp/__init__.py",
+      "state": "match",
+      "indexed_hash": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3",
+      "current_hash": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/dev-v2/runtime-snapshot/backend/app/schemas/nlp.py",
+      "state": "match",
+      "indexed_hash": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368",
+      "current_hash": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/validation-v1/runtime-snapshot/backend/app/nlp/encoder.py",
+      "state": "match",
+      "indexed_hash": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf",
+      "current_hash": "2a32708e17a8b8f98c69ed8bd8011e0b3c5447ca226fb8059175cdeab3ee3adf"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/validation-v1/runtime-snapshot/backend/app/nlp/policy.py",
+      "state": "match",
+      "indexed_hash": "27b8583aa751ffe34aa5776b3221ca03ffa388e88cb17401e993fd81ba4db305",
+      "current_hash": "27b8583aa751ffe34aa5776b3221ca03ffa388e88cb17401e993fd81ba4db305"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/validation-v1/runtime-snapshot/backend/app/nlp/preprocess.py",
+      "state": "match",
+      "indexed_hash": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9",
+      "current_hash": "e9d883bfe4a3c2d08bca2146a87b48d8365760fa4642ff615dc9e74e54c846c9"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/validation-v1/runtime-snapshot/backend/app/nlp/ranking.py",
+      "state": "match",
+      "indexed_hash": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e",
+      "current_hash": "1b9de5451f792bfa958ce12a5e4e4edf421b6b561bedfb1d43236535ce6ffc3e"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/validation-v1/runtime-snapshot/backend/app/nlp/rules.py",
+      "state": "match",
+      "indexed_hash": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105",
+      "current_hash": "908b863cb34ed9c7319696c8522d772df373724dd3749de0cec4db5959d01105"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/validation-v1/runtime-snapshot/backend/app/nlp/service.py",
+      "state": "match",
+      "indexed_hash": "33503d3baf5351b3d8ee7e676842bd49f368b60aee893c330c06eb462124a2da",
+      "current_hash": "33503d3baf5351b3d8ee7e676842bd49f368b60aee893c330c06eb462124a2da"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/validation-v1/runtime-snapshot/backend/app/nlp/__init__.py",
+      "state": "match",
+      "indexed_hash": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3",
+      "current_hash": "b2e34643c66ac4f157242d6016b97c8571b7ca7ee5137f9dc181c3aa1df344c3"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P2-02-04/validation-v1/runtime-snapshot/backend/app/schemas/nlp.py",
+      "state": "match",
+      "indexed_hash": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368",
+      "current_hash": "a4811b954b612bc8ddfaa09fb1a157706710e04cfdd97376031392f979083368"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-05/P4-P5-preflight-verified/verify_delivery.py",
+      "state": "match",
+      "indexed_hash": "a6846f6442c652c5dff06d32dec56589f5fd73874b4fef6cbf641f14b4cc05f5",
+      "current_hash": "a6846f6442c652c5dff06d32dec56589f5fd73874b4fef6cbf641f14b4cc05f5"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P3-01-05/pytest-final.xml",
+      "state": "match",
+      "indexed_hash": "f111164a899dc69d9bf3e8a21f8d6c8c3ddbfc26a7bd2fafae30a780d99dd0ee",
+      "current_hash": "f111164a899dc69d9bf3e8a21f8d6c8c3ddbfc26a7bd2fafae30a780d99dd0ee"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P3-01-05/pytest-p3-final-source.xml",
+      "state": "match",
+      "indexed_hash": "7902964f39d82d341f22cb26304a76373f30493efd446b0db7f055db14a4ca02",
+      "current_hash": "7902964f39d82d341f22cb26304a76373f30493efd446b0db7f055db14a4ca02"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P3-review-01/pytest.xml",
+      "state": "match",
+      "indexed_hash": "eb55ebaa9f1d657675ab51fe5d53db899a9ffb3317eb635400fe53eb235a2de7",
+      "current_hash": "eb55ebaa9f1d657675ab51fe5d53db899a9ffb3317eb635400fe53eb235a2de7"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-01-05/p4-all.xml",
+      "state": "match",
+      "indexed_hash": "6629ae939e4d7b5a02e026689d2d8879dc36ebfc0ae252c3444b54eb81b6d4ce",
+      "current_hash": "6629ae939e4d7b5a02e026689d2d8879dc36ebfc0ae252c3444b54eb81b6d4ce"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-01-05/p401-final.xml",
+      "state": "match",
+      "indexed_hash": "395e30e95547342ca602cb7547821590a6865df209224e2c3590abf6863afa21",
+      "current_hash": "395e30e95547342ca602cb7547821590a6865df209224e2c3590abf6863afa21"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-01-05/p401.xml",
+      "state": "match",
+      "indexed_hash": "ca77c45db6c218db68744ed5aa02cf4cb077450a66f44425f995ef8ca5b32902",
+      "current_hash": "ca77c45db6c218db68744ed5aa02cf4cb077450a66f44425f995ef8ca5b32902"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-01-05/p402.xml",
+      "state": "match",
+      "indexed_hash": "6ebea950c05aa6fa9f085322b3fc0cc4ef80c387ec1aa7ff2212aba07ea2905d",
+      "current_hash": "6ebea950c05aa6fa9f085322b3fc0cc4ef80c387ec1aa7ff2212aba07ea2905d"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-01-05/p403-p404-final.xml",
+      "state": "match",
+      "indexed_hash": "8464b392527d6098accab1e13e1165a556dfd816bf8a54ae81c93d471335f871",
+      "current_hash": "8464b392527d6098accab1e13e1165a556dfd816bf8a54ae81c93d471335f871"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-01-05/p403-p404.xml",
+      "state": "match",
+      "indexed_hash": "87ab1377f27d5c73428bfb3449882a0e3527176ad6f49960eee6c5183a646c92",
+      "current_hash": "87ab1377f27d5c73428bfb3449882a0e3527176ad6f49960eee6c5183a646c92"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-01-05/p403.xml",
+      "state": "match",
+      "indexed_hash": "3fb5b7a03c5a7e33090ad0e5333d0908349ee3766387a7bbda2764c2c6ef6c8c",
+      "current_hash": "3fb5b7a03c5a7e33090ad0e5333d0908349ee3766387a7bbda2764c2c6ef6c8c"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-01-05/p405-final.xml",
+      "state": "match",
+      "indexed_hash": "d2bdfd7a32efdb9799c61b1d2fc9dabc79f63cd4d80b3f3307f239cbcd3b4b18",
+      "current_hash": "d2bdfd7a32efdb9799c61b1d2fc9dabc79f63cd4d80b3f3307f239cbcd3b4b18"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-01-05/p405.xml",
+      "state": "match",
+      "indexed_hash": "0f62257b36d94a798c5bc1b419eaf82a7be1bafb1627a899dae94808156147d9",
+      "current_hash": "0f62257b36d94a798c5bc1b419eaf82a7be1bafb1627a899dae94808156147d9"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-01-05/regression-final.xml",
+      "state": "match",
+      "indexed_hash": "74c4b59de08aa099518ea4b12de6abb4971ac23d3aae66730a6ebd6f62cc8741",
+      "current_hash": "74c4b59de08aa099518ea4b12de6abb4971ac23d3aae66730a6ebd6f62cc8741"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-01-05/regression.xml",
+      "state": "match",
+      "indexed_hash": "297fc461bcf569879e547360463048ed8e153303352d6efd7033134f94fc0403",
+      "current_hash": "297fc461bcf569879e547360463048ed8e153303352d6efd7033134f94fc0403"
+    },
+    {
+      "path": "helpdesk/evidence/2026-11-06/P4-review-01/pytest-native.xml",
+      "state": "match",
+      "indexed_hash": "9a9de2c65e8533ba57ee67ebba8f3ec30da79afe324379069a6f9c655a3c8ac1",
+      "current_hash": "9a9de2c65e8533ba57ee67ebba8f3ec30da79afe324379069a6f9c655a3c8ac1"
+    },
+    {
+      "path": "helpdesk/frontend/environment-smoke/main.tsx",
+      "state": "match",
+      "indexed_hash": "739600eb71fe2547e924c42512446dc553bbfe01039dd58851a15c9beacbe7d2",
+      "current_hash": "739600eb71fe2547e924c42512446dc553bbfe01039dd58851a15c9beacbe7d2"
+    },
+    {
+      "path": "helpdesk/frontend/scripts/app.mjs",
+      "state": "match",
+      "indexed_hash": "d08ccf13c679887e490ef7098d9b996eb9360d3ede4af16feae6df6e39f11ba5",
+      "current_hash": "d08ccf13c679887e490ef7098d9b996eb9360d3ede4af16feae6df6e39f11ba5"
+    },
+    {
+      "path": "helpdesk/frontend/scripts/build-environment.mjs",
+      "state": "match",
+      "indexed_hash": "6f73514ffa58d91f3b8033e33b97a3b8456e0e25f029fce76bf7c3e064df334e",
+      "current_hash": "6f73514ffa58d91f3b8033e33b97a3b8456e0e25f029fce76bf7c3e064df334e"
+    },
+    {
+      "path": "helpdesk/frontend/src/api.ts",
+      "state": "match",
+      "indexed_hash": "653934fa47b9a0092d8346d450bb6f81226334472aa2181cb77a2e25f058ea8d",
+      "current_hash": "653934fa47b9a0092d8346d450bb6f81226334472aa2181cb77a2e25f058ea8d"
+    },
+    {
+      "path": "helpdesk/frontend/src/App.tsx",
+      "state": "match",
+      "indexed_hash": "c96eb6425e0bca8ee61a5c7aaaeecd90435beb73b49ff81a73ddcfb8e7e79bf3",
+      "current_hash": "c96eb6425e0bca8ee61a5c7aaaeecd90435beb73b49ff81a73ddcfb8e7e79bf3"
+    },
+    {
+      "path": "helpdesk/frontend/src/main.tsx",
+      "state": "match",
+      "indexed_hash": "934318c5d10a0ddccd1f4ebf35b2f1d4e3beef842cf510cc0a2e1e34e460130a",
+      "current_hash": "934318c5d10a0ddccd1f4ebf35b2f1d4e3beef842cf510cc0a2e1e34e460130a"
+    },
+    {
+      "path": "helpdesk/frontend/vite.config.mjs",
+      "state": "match",
+      "indexed_hash": "590010a6c120d1adc4d7d53700b6a3d6510c346ce671688c64458e2c2d0a96a4",
+      "current_hash": "590010a6c120d1adc4d7d53700b6a3d6510c346ce671688c64458e2c2d0a96a4"
+    },
+    {
+      "path": "helpdesk/scripts/audit-p4-inputs.py",
+      "state": "match",
+      "indexed_hash": "01edde8096501f89d6338231c348287e65aa61b9a26ee16bb2b4e285a5cd7a08",
+      "current_hash": "01edde8096501f89d6338231c348287e65aa61b9a26ee16bb2b4e285a5cd7a08"
+    },
+    {
+      "path": "helpdesk/scripts/audit-p4-p5-readiness.py",
+      "state": "match",
+      "indexed_hash": "443a6727fcaa368f171b5f86524ccce06b6ed49762dba7edc145566f90134899",
+      "current_hash": "443a6727fcaa368f171b5f86524ccce06b6ed49762dba7edc145566f90134899"
+    },
+    {
+      "path": "helpdesk/scripts/cache-nlp-model.py",
+      "state": "match",
+      "indexed_hash": "98e739d752c98f7af0abd414324a63c1f35685e6a7c3b4f22e887b37aa5c0f5c",
+      "current_hash": "98e739d752c98f7af0abd414324a63c1f35685e6a7c3b4f22e887b37aa5c0f5c"
+    },
+    {
+      "path": "helpdesk/scripts/cache-smoke-model.py",
+      "state": "match",
+      "indexed_hash": "6be66d31f3bfe62883ed2bcbaed418fa9290b49cac8f7a3eb1dd06618ae4a070",
+      "current_hash": "6be66d31f3bfe62883ed2bcbaed418fa9290b49cac8f7a3eb1dd06618ae4a070"
+    },
+    {
+      "path": "helpdesk/scripts/check-assignment-stage.py",
+      "state": "match",
+      "indexed_hash": "0c75e01c494f157ea88479729062275c12c7a2012285aa137698b9a05e921dab",
+      "current_hash": "0c75e01c494f157ea88479729062275c12c7a2012285aa137698b9a05e921dab"
+    },
+    {
+      "path": "helpdesk/scripts/check-local-app.py",
+      "state": "match",
+      "indexed_hash": "06d9fe7250f393f3358bd4d27f629b9d774aae9362b4ce3da054ac7083d8e0e5",
+      "current_hash": "06d9fe7250f393f3358bd4d27f629b9d774aae9362b4ce3da054ac7083d8e0e5"
+    },
+    {
+      "path": "helpdesk/scripts/check-nlp-model.py",
+      "state": "match",
+      "indexed_hash": "204fba5185dbeb52e7420c49eff07f0f9bbf2c1fea5b1bd8dd4a921322c5e4eb",
+      "current_hash": "204fba5185dbeb52e7420c49eff07f0f9bbf2c1fea5b1bd8dd4a921322c5e4eb"
+    },
+    {
+      "path": "helpdesk/scripts/check-p4-http.py",
+      "state": "match",
+      "indexed_hash": "71e29cfd26965f45794f55e244051ef3f8291ea8d312580d7a27f1ddee8db603",
+      "current_hash": "71e29cfd26965f45794f55e244051ef3f8291ea8d312580d7a27f1ddee8db603"
+    },
+    {
+      "path": "helpdesk/scripts/document-p4-schema.py",
+      "state": "match",
+      "indexed_hash": "ff43fe5592eb9ffc6dc1bf232665648dc7eecea11de0bed7a85938328a9c3faa",
+      "current_hash": "ff43fe5592eb9ffc6dc1bf232665648dc7eecea11de0bed7a85938328a9c3faa"
+    },
+    {
+      "path": "helpdesk/scripts/finalize-environment.py",
+      "state": "match",
+      "indexed_hash": "02941823c54c3827ee694dd75763a0b23de03305b0e15b7c5b11bf00f1b3b63b",
+      "current_hash": "02941823c54c3827ee694dd75763a0b23de03305b0e15b7c5b11bf00f1b3b63b"
+    },
+    {
+      "path": "helpdesk/scripts/finalize-foundation-evidence.py",
+      "state": "match",
+      "indexed_hash": "1e0abb7766044741e692ee4b17faf1347e99900d7ed1d633f397128513a041a1",
+      "current_hash": "1e0abb7766044741e692ee4b17faf1347e99900d7ed1d633f397128513a041a1"
+    },
+    {
+      "path": "helpdesk/scripts/foundation_common.py",
+      "state": "match",
+      "indexed_hash": "5faddf5edac1940480e4b04fad780beb7005d59c9d8eeb46f4e947cd9c808da8",
+      "current_hash": "5faddf5edac1940480e4b04fad780beb7005d59c9d8eeb46f4e947cd9c808da8"
+    },
+    {
+      "path": "helpdesk/scripts/foundation_dataset_source.py",
+      "state": "match",
+      "indexed_hash": "5c1c9b4ba150ae6b0a5ff2f70a134bc6481c5fe078307206421e1cec8449f198",
+      "current_hash": "5c1c9b4ba150ae6b0a5ff2f70a134bc6481c5fe078307206421e1cec8449f198"
+    },
+    {
+      "path": "helpdesk/scripts/migrate-and-seed.py",
+      "state": "match",
+      "indexed_hash": "b6e1ab26081b3328a0b519272f0148c3d20fe5592c6aa9265521e0058ff5ce18",
+      "current_hash": "b6e1ab26081b3328a0b519272f0148c3d20fe5592c6aa9265521e0058ff5ce18"
+    },
+    {
+      "path": "helpdesk/scripts/prepare-foundation-config.py",
+      "state": "match",
+      "indexed_hash": "fa19385bf5da5d5071afa4cce0599e315798681b663f688088e6f306174be3ba",
+      "current_hash": "fa19385bf5da5d5071afa4cce0599e315798681b663f688088e6f306174be3ba"
+    },
+    {
+      "path": "helpdesk/scripts/prepare-foundation-data.py",
+      "state": "match",
+      "indexed_hash": "0a4aded8bcf4db2425e4d9ca618d323568d5c0b17fc223dbb8a2f932d4207340",
+      "current_hash": "0a4aded8bcf4db2425e4d9ca618d323568d5c0b17fc223dbb8a2f932d4207340"
+    },
+    {
+      "path": "helpdesk/scripts/prepare-foundation-scenarios.py",
+      "state": "match",
+      "indexed_hash": "cb1f6db75e330bd7a1269f10cf8da93b2c23a271f34be692151aba768c3e1a7c",
+      "current_hash": "cb1f6db75e330bd7a1269f10cf8da93b2c23a271f34be692151aba768c3e1a7c"
+    },
+    {
+      "path": "helpdesk/scripts/prepare-local-db.py",
+      "state": "match",
+      "indexed_hash": "99690699ee0a73859aae635ee24e29937d04170b176ea98e3ad7acc9c8ecf0e4",
+      "current_hash": "99690699ee0a73859aae635ee24e29937d04170b176ea98e3ad7acc9c8ecf0e4"
+    },
+    {
+      "path": "helpdesk/scripts/run-nlp-validation.py",
+      "state": "match",
+      "indexed_hash": "a15d59765e05f0e0720e301094328f7577b93b226617eb7e4e790528ea4063e0",
+      "current_hash": "a15d59765e05f0e0720e301094328f7577b93b226617eb7e4e790528ea4063e0"
+    },
+    {
+      "path": "helpdesk/scripts/smoke-environment.py",
+      "state": "match",
+      "indexed_hash": "c05b92485fdd8a6f61d0cd2c69661cadcb93a8f76fc0a15e65ef4bca07ed4c7c",
+      "current_hash": "c05b92485fdd8a6f61d0cd2c69661cadcb93a8f76fc0a15e65ef4bca07ed4c7c"
+    },
+    {
+      "path": "helpdesk/scripts/stop-local-db.py",
+      "state": "match",
+      "indexed_hash": "54882dc4f87c785c1dfac0e4d48fad7b836292ce883e7e70906966739240fcc2",
+      "current_hash": "54882dc4f87c785c1dfac0e4d48fad7b836292ce883e7e70906966739240fcc2"
+    },
+    {
+      "path": "helpdesk/scripts/update-p4-plan.py",
+      "state": "match",
+      "indexed_hash": "83e23492ed098d1c4afe5d84a69d5c18c801ee8b5cd08db5d90edb978a8f9fcb",
+      "current_hash": "83e23492ed098d1c4afe5d84a69d5c18c801ee8b5cd08db5d90edb978a8f9fcb"
+    },
+    {
+      "path": "helpdesk/scripts/verify-assignment-stage.py",
+      "state": "match",
+      "indexed_hash": "efa6ed97b3eeb97a7424ad7464d1ba2f1a1f4f235e3a412c00edcb9bb224637e",
+      "current_hash": "efa6ed97b3eeb97a7424ad7464d1ba2f1a1f4f235e3a412c00edcb9bb224637e"
+    },
+    {
+      "path": "helpdesk/scripts/verify-foundation.py",
+      "state": "match",
+      "indexed_hash": "d51e43f42fbecf2693bc7bf3a7c6915835c71649fa082238f1cb8b8b2a5b48bf",
+      "current_hash": "d51e43f42fbecf2693bc7bf3a7c6915835c71649fa082238f1cb8b8b2a5b48bf"
+    },
+    {
+      "path": "helpdesk/scripts/verify-nlp-stage.py",
+      "state": "match",
+      "indexed_hash": "d7edf2f72f98aee34564f41438595fa0a7658ac9c2c209cb70a66d3b9c9f2d1c",
+      "current_hash": "d7edf2f72f98aee34564f41438595fa0a7658ac9c2c209cb70a66d3b9c9f2d1c"
+    },
+    {
+      "path": "helpdesk/scripts/verify-p4-stage.py",
+      "state": "match",
+      "indexed_hash": "16da40ec66b14ee0e9c3ee6a85613d48c8f4c8f88077bbb2915b7716cb126e06",
+      "current_hash": "16da40ec66b14ee0e9c3ee6a85613d48c8f4c8f88077bbb2915b7716cb126e06"
+    },
+    {
+      "path": "helpdesk/tests/test_assignment.py",
+      "state": "match",
+      "indexed_hash": "3464317ff26e4692f9115466647b3d426667434364a5734e04ff04f696daceb8",
+      "current_hash": "3464317ff26e4692f9115466647b3d426667434364a5734e04ff04f696daceb8"
+    },
+    {
+      "path": "helpdesk/tests/test_foundation_contracts.py",
+      "state": "match",
+      "indexed_hash": "ec3215f8038e215b566a32b2f25cd57b50cf87abdf135f4aa37f4c0bee0c4c1b",
+      "current_hash": "ec3215f8038e215b566a32b2f25cd57b50cf87abdf135f4aa37f4c0bee0c4c1b"
+    },
+    {
+      "path": "helpdesk/tests/test_health.py",
+      "state": "match",
+      "indexed_hash": "3011c08d2f2d7d217840f90b7033c3b29362455ccad3a826926f26b48bc19068",
+      "current_hash": "3011c08d2f2d7d217840f90b7033c3b29362455ccad3a826926f26b48bc19068"
+    },
+    {
+      "path": "helpdesk/tests/test_nlp_encoder.py",
+      "state": "match",
+      "indexed_hash": "12a2e0bf8e63eabb959ac4be978df70357aa22d323ec775782e12f7a43d3eb25",
+      "current_hash": "12a2e0bf8e63eabb959ac4be978df70357aa22d323ec775782e12f7a43d3eb25"
+    },
+    {
+      "path": "helpdesk/tests/test_nlp_service.py",
+      "state": "match",
+      "indexed_hash": "ed946a5bf8dee9cecf8ccf1accae0a9d84562adb499d6c5a5af10289ce074c6f",
+      "current_hash": "ed946a5bf8dee9cecf8ccf1accae0a9d84562adb499d6c5a5af10289ce074c6f"
+    },
+    {
+      "path": "helpdesk/tests/test_p4_mysql.py",
+      "state": "match",
+      "indexed_hash": "a9efff1fc053193daed19d620bccc5b273970dd3b4198502583ddd6526d92073",
+      "current_hash": "a9efff1fc053193daed19d620bccc5b273970dd3b4198502583ddd6526d92073"
+    },
+    {
+      "path": "outputs/bm03-work/fill.py",
+      "state": "match",
+      "indexed_hash": "d096c32d5f976d893a98b2361a2cdc5a73215c2e9d99abb7992075d5345d1687",
+      "current_hash": "d096c32d5f976d893a98b2361a2cdc5a73215c2e9d99abb7992075d5345d1687"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/bonus_status.py",
+      "state": "match",
+      "indexed_hash": "9440a4532c3d4d4d1dd90a38457003787b365bfe5cf4d22743b6a1deab187bda",
+      "current_hash": "9440a4532c3d4d4d1dd90a38457003787b365bfe5cf4d22743b6a1deab187bda"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/01_bien_nhi_phan/lab.py",
+      "state": "match",
+      "indexed_hash": "b2e235e05fd6b437563ab98e287f02a3159cf525c7c074cba4194e8427e94766",
+      "current_hash": "b2e235e05fd6b437563ab98e287f02a3159cf525c7c074cba4194e8427e94766"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/02_dieu_kien_bat_buoc/lab.py",
+      "state": "match",
+      "indexed_hash": "9b6eb11a4815e9cdb33bd011468c5dc1ecaeceb3a4b381f25e92c4c17772a1e7",
+      "current_hash": "9b6eb11a4815e9cdb33bd011468c5dc1ecaeceb3a4b381f25e92c4c17772a1e7"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/03_phut_so_viec_va_chua_giao/lab.py",
+      "state": "match",
+      "indexed_hash": "69cbcf1f693d0c1d8b80a770a030fab0902d50dcc51bf483bb5d931441aefea5",
+      "current_hash": "69cbcf1f693d0c1d8b80a770a030fab0902d50dcc51bf483bb5d931441aefea5"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/04_batch_va_greedy/lab.py",
+      "state": "match",
+      "indexed_hash": "97c2f9091df68253edb0aaceee9ab5f06b67bb7fc0f0b835f9b72ca243b534a8",
+      "current_hash": "97c2f9091df68253edb0aaceee9ab5f06b67bb7fc0f0b835f9b72ca243b534a8"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/05_skill_cost_va_so_nguyen/lab.py",
+      "state": "match",
+      "indexed_hash": "03bd5567813e203f09144b6656c094447b5dcc11044631b2aef1d024f30e9740",
+      "current_hash": "03bd5567813e203f09144b6656c094447b5dcc11044631b2aef1d024f30e9740"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/06_can_bang_tai/lab.py",
+      "state": "match",
+      "indexed_hash": "f47e582caf83243f8c4fd94a47a6d11a11c58a6492ca504872f574d7b342fb92",
+      "current_hash": "f47e582caf83243f8c4fd94a47a6d11a11c58a6492ca504872f574d7b342fb92"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/07_uu_tien_trong_so/lab.py",
+      "state": "match",
+      "indexed_hash": "422c3b925b8e01d22b91db51d292c1a52fbd8a166dfecad8264b97bd848fe212",
+      "current_hash": "422c3b925b8e01d22b91db51d292c1a52fbd8a166dfecad8264b97bd848fe212"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/08_he_so_M/lab.py",
+      "state": "match",
+      "indexed_hash": "810cab779b6f35d113f2dea1581771d7953f84848c8ff47cee60673d2603e8ac",
+      "current_hash": "810cab779b6f35d113f2dea1581771d7953f84848c8ff47cee60673d2603e8ac"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/09_sla_risk_proxy/lab.py",
+      "state": "match",
+      "indexed_hash": "de3edf7a0aba0bdbf21ccc60011d87525c1ddf509faf57c0b415bdc329caac93",
+      "current_hash": "de3edf7a0aba0bdbf21ccc60011d87525c1ddf509faf57c0b415bdc329caac93"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/10_deadline_theo_hang_doi/lab.py",
+      "state": "match",
+      "indexed_hash": "3c16bab248a7e0fb47638a626ddf953ad69c0263da4926fff82c851ea150a6a5",
+      "current_hash": "3c16bab248a7e0fb47638a626ddf953ad69c0263da4926fff82c851ea150a6a5"
+    },
+    {
+      "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/run_all.py",
+      "state": "match",
+      "indexed_hash": "0ceaa748280012d4e7758e907aec9418f52e58f5926966d42c2d67e2c1102ab8",
+      "current_hash": "0ceaa748280012d4e7758e907aec9418f52e58f5926966d42c2d67e2c1102ab8"
+    },
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "state": "match",
+      "indexed_hash": "201cfdfe3926e9a4d530f92d13ba3b02a4c8c0a2d6e99e9bece9d7e61c51e474",
+      "current_hash": "201cfdfe3926e9a4d530f92d13ba3b02a4c8c0a2d6e99e9bece9d7e61c51e474"
+    },
+    {
+      "path": "work/feasibility-20261017/build_dataset.py",
+      "state": "match",
+      "indexed_hash": "65bab9b9fb7fbb8bc73ff9e59fd776d50d6dc921be15c9ea7913ced38686c5ad",
+      "current_hash": "65bab9b9fb7fbb8bc73ff9e59fd776d50d6dc921be15c9ea7913ced38686c5ad"
+    },
+    {
+      "path": "work/feasibility-20261017/build_report.py",
+      "state": "match",
+      "indexed_hash": "24b4b45ed8114fec13b011b78c97332ff8bd100a6587a22cd41e168cd4ffdd10",
+      "current_hash": "24b4b45ed8114fec13b011b78c97332ff8bd100a6587a22cd41e168cd4ffdd10"
+    },
+    {
+      "path": "work/feasibility-20261017/check_deliverables.py",
+      "state": "match",
+      "indexed_hash": "37a57dcb3512e72239acb28ff6723c4c4f51070891ee3b440d8fe1664d631934",
+      "current_hash": "37a57dcb3512e72239acb28ff6723c4c4f51070891ee3b440d8fe1664d631934"
+    },
+    {
+      "path": "work/feasibility-20261017/edge_verification.py",
+      "state": "match",
+      "indexed_hash": "ce9c0bead59cde0e4494cfca3581292c058c30c599d294450cfca47d32b85167",
+      "current_hash": "ce9c0bead59cde0e4494cfca3581292c058c30c599d294450cfca47d32b85167"
+    },
+    {
+      "path": "work/feasibility-20261017/fetch_model.py",
+      "state": "match",
+      "indexed_hash": "e000b4c7e1f28b0b2958ceafd0a6b12ada370117e17248e30156330849f31b63",
+      "current_hash": "e000b4c7e1f28b0b2958ceafd0a6b12ada370117e17248e30156330849f31b63"
+    },
+    {
+      "path": "work/feasibility-20261017/guard_experiment.py",
+      "state": "match",
+      "indexed_hash": "68a59213296ce5d57ab66c0b75290aed9105994505220f99191cd37712ddccff",
+      "current_hash": "68a59213296ce5d57ab66c0b75290aed9105994505220f99191cd37712ddccff"
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "state": "match",
+      "indexed_hash": "888be342e403764d63a53990400584e9cb67c9fe52dd2771933b94831edba3d8",
+      "current_hash": "888be342e403764d63a53990400584e9cb67c9fe52dd2771933b94831edba3d8"
+    },
+    {
+      "path": "work/feasibility-20261017/pipeline_and_verify.py",
+      "state": "match",
+      "indexed_hash": "5291292dfb534bbaf0b4982f4e331b9cf852988ef9503bbd158cae62731a2580",
+      "current_hash": "5291292dfb534bbaf0b4982f4e331b9cf852988ef9503bbd158cae62731a2580"
+    },
+    {
+      "path": "work/feasibility-20261017/queue_candidate_experiment.py",
+      "state": "match",
+      "indexed_hash": "61c5d14a11b29c289a29ce0aac8387154229357aeb998c63f7cb6c818cdb0229",
+      "current_hash": "61c5d14a11b29c289a29ce0aac8387154229357aeb998c63f7cb6c818cdb0229"
+    },
+    {
+      "path": "work/or-tools-learning-20261017/build_material.py",
+      "state": "match",
+      "indexed_hash": "e12869414147a0c866e400e9d1d2ffad4c6d67ca9e1b59e5d21dadb7073739e3",
+      "current_hash": "e12869414147a0c866e400e9d1d2ffad4c6d67ca9e1b59e5d21dadb7073739e3"
+    },
+    {
+      "path": "work/or-tools-learning-20261017/export_pack.py",
+      "state": "match",
+      "indexed_hash": "ed9680a113679a275f8a41d5c70f7a7dea4c5da01898911ee4c11886ace1f2d7",
+      "current_hash": "ed9680a113679a275f8a41d5c70f7a7dea4c5da01898911ee4c11886ace1f2d7"
+    },
+    {
+      "path": "work/or-tools-learning-20261017/finalize_local.py",
+      "state": "match",
+      "indexed_hash": "61ea05ce8c4c0df642f79c8d0eff2503fbca6a9dd0279b117d79658aa00f597d",
+      "current_hash": "61ea05ce8c4c0df642f79c8d0eff2503fbca6a9dd0279b117d79658aa00f597d"
+    }
+  ],
+  "parse_errors": [],
+  "unresolved_statuses": [
+    {
+      "language": "javascript",
+      "status": "failed",
+      "total": 47
+    },
+    {
+      "language": "python",
+      "status": "failed",
+      "total": 7448
+    },
+    {
+      "language": "tsx",
+      "status": "failed",
+      "total": 47
+    },
+    {
+      "language": "typescript",
+      "status": "failed",
+      "total": 6
+    }
+  ],
+  "runtime": {
+    "actual_files": 40,
+    "indexed_files": 39,
+    "nodes": 505,
+    "node_kinds": {
+      "file": 39,
+      "import": 199,
+      "function": 108,
+      "class": 87,
+      "variable": 25,
+      "method": 41,
+      "type_alias": 2,
+      "property": 3,
+      "constant": 1
+    },
+    "resolved_import_file_pairs": 78,
+    "import_cycles": [],
+    "missing_from_index": [
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "lines": 86,
+        "indexed": false
+      }
+    ],
+    "inventory": [
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "lines": 48,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/api/routes.py",
+        "lines": 70,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "lines": 56,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/api/__init__.py",
+        "lines": 1,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/baselines.py",
+        "lines": 63,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/cpsat.py",
+        "lines": 104,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/engine.py",
+        "lines": 121,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/sla.py",
+        "lines": 59,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/snapshot.py",
+        "lines": 138,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/validator.py",
+        "lines": 56,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/__init__.py",
+        "lines": 1,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/core/auth.py",
+        "lines": 94,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/core/config.py",
+        "lines": 35,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/core/database.py",
+        "lines": 52,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/core/__init__.py",
+        "lines": 1,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/main.py",
+        "lines": 57,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "lines": 86,
+        "indexed": false
+      },
+      {
+        "path": "helpdesk/backend/app/nlp/encoder.py",
+        "lines": 114,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/nlp/policy.py",
+        "lines": 67,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/nlp/preprocess.py",
+        "lines": 18,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/nlp/ranking.py",
+        "lines": 68,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/nlp/rules.py",
+        "lines": 60,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/nlp/service.py",
+        "lines": 133,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/nlp/__init__.py",
+        "lines": 1,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/configuration.py",
+        "lines": 113,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/contracts.py",
+        "lines": 407,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/dataset.py",
+        "lines": 71,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/enums.py",
+        "lines": 138,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/http.py",
+        "lines": 67,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/nlp.py",
+        "lines": 39,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/__init__.py",
+        "lines": 1,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/services/commands.py",
+        "lines": 68,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "lines": 112,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "lines": 59,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "lines": 144,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/services/__init__.py",
+        "lines": 1,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/backend/app/__init__.py",
+        "lines": 1,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/frontend/src/api.ts",
+        "lines": 19,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/frontend/src/App.tsx",
+        "lines": 43,
+        "indexed": true
+      },
+      {
+        "path": "helpdesk/frontend/src/main.tsx",
+        "lines": 9,
+        "indexed": true
+      }
+    ]
+  },
+  "source_crosscheck": {
+    "wildcard_imports": [
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 9,
+        "text": "from app.services.resources import *"
+      },
+      {
+        "path": "helpdesk/backend/app/api/routes.py",
+        "line": 9,
+        "text": "from app.core.auth import *"
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 11,
+        "text": "from app.services.tickets import *"
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 5,
+        "text": "from app.models import *"
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 7,
+        "text": "from app.models import *"
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 5,
+        "text": "from app.models import *"
+      }
+    ],
+    "long_lines": [
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 22,
+        "length": 154
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 23,
+        "length": 122
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 24,
+        "length": 125
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 29,
+        "length": 124
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 32,
+        "length": 125
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 38,
+        "length": 125
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 42,
+        "length": 144
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 46,
+        "length": 150
+      },
+      {
+        "path": "helpdesk/backend/app/api/routes.py",
+        "line": 34,
+        "length": 121
+      },
+      {
+        "path": "helpdesk/backend/app/api/routes.py",
+        "line": 39,
+        "length": 122
+      },
+      {
+        "path": "helpdesk/backend/app/api/routes.py",
+        "line": 44,
+        "length": 146
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 20,
+        "length": 149
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 23,
+        "length": 129
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 29,
+        "length": 137
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 33,
+        "length": 139
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 35,
+        "length": 142
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 36,
+        "length": 124
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 41,
+        "length": 121
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 45,
+        "length": 164
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 49,
+        "length": 162
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/baselines.py",
+        "line": 62,
+        "length": 127
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/baselines.py",
+        "line": 63,
+        "length": 142
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/cpsat.py",
+        "line": 98,
+        "length": 128
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/cpsat.py",
+        "line": 104,
+        "length": 122
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/engine.py",
+        "line": 19,
+        "length": 129
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/engine.py",
+        "line": 54,
+        "length": 151
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/engine.py",
+        "line": 106,
+        "length": 135
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/engine.py",
+        "line": 119,
+        "length": 153
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/sla.py",
+        "line": 21,
+        "length": 139
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/snapshot.py",
+        "line": 21,
+        "length": 136
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/snapshot.py",
+        "line": 64,
+        "length": 129
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/validator.py",
+        "line": 16,
+        "length": 136
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/validator.py",
+        "line": 34,
+        "length": 132
+      },
+      {
+        "path": "helpdesk/backend/app/assignment/validator.py",
+        "line": 48,
+        "length": 130
+      },
+      {
+        "path": "helpdesk/backend/app/core/auth.py",
+        "line": 18,
+        "length": 201
+      },
+      {
+        "path": "helpdesk/backend/app/core/auth.py",
+        "line": 59,
+        "length": 150
+      },
+      {
+        "path": "helpdesk/backend/app/core/auth.py",
+        "line": 76,
+        "length": 125
+      },
+      {
+        "path": "helpdesk/backend/app/core/auth.py",
+        "line": 91,
+        "length": 123
+      },
+      {
+        "path": "helpdesk/backend/app/core/config.py",
+        "line": 28,
+        "length": 126
+      },
+      {
+        "path": "helpdesk/backend/app/core/database.py",
+        "line": 31,
+        "length": 135
+      },
+      {
+        "path": "helpdesk/backend/app/main.py",
+        "line": 27,
+        "length": 132
+      },
+      {
+        "path": "helpdesk/backend/app/main.py",
+        "line": 44,
+        "length": 169
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 17,
+        "length": 121
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 19,
+        "length": 143
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 24,
+        "length": 136
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 26,
+        "length": 121
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 29,
+        "length": 149
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 30,
+        "length": 157
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 32,
+        "length": 168
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 33,
+        "length": 124
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 34,
+        "length": 154
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 35,
+        "length": 128
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 37,
+        "length": 141
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 39,
+        "length": 128
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 42,
+        "length": 126
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 43,
+        "length": 132
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 44,
+        "length": 131
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 46,
+        "length": 142
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 48,
+        "length": 142
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 49,
+        "length": 151
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 51,
+        "length": 144
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 52,
+        "length": 157
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 54,
+        "length": 140
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 55,
+        "length": 154
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 58,
+        "length": 132
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 59,
+        "length": 147
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 62,
+        "length": 123
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 64,
+        "length": 135
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 65,
+        "length": 134
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 68,
+        "length": 128
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 69,
+        "length": 122
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 70,
+        "length": 141
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 71,
+        "length": 132
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 72,
+        "length": 122
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 75,
+        "length": 127
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 76,
+        "length": 142
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 77,
+        "length": 131
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 78,
+        "length": 139
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 79,
+        "length": 144
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 81,
+        "length": 174
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 82,
+        "length": 189
+      },
+      {
+        "path": "helpdesk/backend/app/models/__init__.py",
+        "line": 84,
+        "length": 121
+      },
+      {
+        "path": "helpdesk/backend/app/nlp/ranking.py",
+        "line": 53,
+        "length": 135
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/configuration.py",
+        "line": 86,
+        "length": 123
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/contracts.py",
+        "line": 36,
+        "length": 133
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/contracts.py",
+        "line": 122,
+        "length": 133
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/contracts.py",
+        "line": 163,
+        "length": 154
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/contracts.py",
+        "line": 240,
+        "length": 127
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/contracts.py",
+        "line": 288,
+        "length": 177
+      },
+      {
+        "path": "helpdesk/backend/app/schemas/http.py",
+        "line": 61,
+        "length": 134
+      },
+      {
+        "path": "helpdesk/backend/app/services/commands.py",
+        "line": 27,
+        "length": 124
+      },
+      {
+        "path": "helpdesk/backend/app/services/commands.py",
+        "line": 47,
+        "length": 181
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 25,
+        "length": 129
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 33,
+        "length": 152
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 41,
+        "length": 151
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 42,
+        "length": 153
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 43,
+        "length": 148
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 49,
+        "length": 133
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 50,
+        "length": 127
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 51,
+        "length": 151
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 53,
+        "length": 169
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 61,
+        "length": 128
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 69,
+        "length": 163
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 71,
+        "length": 168
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 81,
+        "length": 130
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 82,
+        "length": 136
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 85,
+        "length": 186
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 96,
+        "length": 145
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 98,
+        "length": 167
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 108,
+        "length": 128
+      },
+      {
+        "path": "helpdesk/backend/app/services/resources.py",
+        "line": 109,
+        "length": 151
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 16,
+        "length": 127
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 21,
+        "length": 134
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 30,
+        "length": 153
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 33,
+        "length": 134
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 41,
+        "length": 197
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 42,
+        "length": 121
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 46,
+        "length": 138
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 47,
+        "length": 134
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 48,
+        "length": 188
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 49,
+        "length": 128
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 50,
+        "length": 174
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 53,
+        "length": 129
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 54,
+        "length": 197
+      },
+      {
+        "path": "helpdesk/backend/app/services/seed.py",
+        "line": 56,
+        "length": 173
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 15,
+        "length": 161
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 16,
+        "length": 130
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 31,
+        "length": 178
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 34,
+        "length": 174
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 38,
+        "length": 156
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 46,
+        "length": 190
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 47,
+        "length": 191
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 59,
+        "length": 143
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 61,
+        "length": 157
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 71,
+        "length": 129
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 77,
+        "length": 156
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 83,
+        "length": 147
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 86,
+        "length": 137
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 98,
+        "length": 164
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 100,
+        "length": 133
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 102,
+        "length": 144
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 107,
+        "length": 139
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 108,
+        "length": 185
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 113,
+        "length": 140
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 121,
+        "length": 154
+      },
+      {
+        "path": "helpdesk/backend/app/services/tickets.py",
+        "line": 123,
+        "length": 131
+      }
+    ],
+    "routes": [
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 14,
+        "method": "GET",
+        "route": "/technicians/workload"
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 25,
+        "method": "PUT",
+        "route": "/technicians/{tid}/capacity"
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 28,
+        "method": "PUT",
+        "route": "/technicians/{tid}/availability"
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 31,
+        "method": "PUT",
+        "route": "/technicians/{tid}/skills"
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 34,
+        "method": "GET",
+        "route": "/policies"
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 39,
+        "method": "POST",
+        "route": "/policies"
+      },
+      {
+        "path": "helpdesk/backend/app/api/resources.py",
+        "line": 43,
+        "method": "POST",
+        "route": "/policies/{pid}/activate"
+      },
+      {
+        "path": "helpdesk/backend/app/api/routes.py",
+        "line": 55,
+        "method": "POST",
+        "route": "/auth/token"
+      },
+      {
+        "path": "helpdesk/backend/app/api/routes.py",
+        "line": 58,
+        "method": "GET",
+        "route": "/users/me"
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 16,
+        "method": "POST",
+        "route": "/tickets"
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 21,
+        "method": "GET",
+        "route": "/tickets"
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 37,
+        "method": "GET",
+        "route": "/tickets/{tid}"
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 40,
+        "method": "POST",
+        "route": "/tickets/{tid}/supplements"
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 46,
+        "method": "POST",
+        "route": "/tickets/{tid}/comments"
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 50,
+        "method": "GET",
+        "route": "/tickets/{tid}/comments"
+      },
+      {
+        "path": "helpdesk/backend/app/api/tickets.py",
+        "line": 53,
+        "method": "GET",
+        "route": "/tickets/{tid}/events"
+      },
+      {
+        "path": "helpdesk/backend/app/main.py",
+        "line": 30,
+        "method": "GET",
+        "route": "/health/live"
+      },
+      {
+        "path": "helpdesk/backend/app/main.py",
+        "line": 34,
+        "method": "GET",
+        "route": "/health/ready"
+      }
+    ],
+    "table_names": [
+      "users",
+      "roles",
+      "user_roles",
+      "technicians",
+      "skills",
+      "categories",
+      "technician_skills",
+      "policy_versions",
+      "tickets",
+      "nlp_analyses",
+      "ticket_required_skills",
+      "assignment_runs",
+      "ticket_assignments",
+      "ticket_events",
+      "ticket_comments",
+      "review_cases",
+      "worker_jobs",
+      "notifications",
+      "dispatch_state",
+      "idempotency_records"
+    ],
+    "historical_junit": {
+      "path": "helpdesk/evidence/2026-11-06/P4-review-01/pytest-native.xml",
+      "suite_attributes": "<testsuite name=\"pytest\" errors=\"0\" failures=\"0\" skipped=\"0\" tests=\"217\" time=\"43.858\" timestamp=\"2026-11-06T10:02:46.408984+07:00\" hostname=\"minh\">",
+      "testcase_count": 217
+    }
+  },
+  "resolved_runtime_imports": [
+    {
+      "from": "helpdesk/backend/app/api/resources.py",
+      "to": "helpdesk/backend/app/core/auth.py"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py",
+      "to": "helpdesk/backend/app/schemas/http.py"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py",
+      "to": "helpdesk/backend/app/services/commands.py"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py",
+      "to": "helpdesk/backend/app/services/resources.py"
+    },
+    {
+      "from": "helpdesk/backend/app/api/routes.py",
+      "to": "helpdesk/backend/app/core/auth.py"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py",
+      "to": "helpdesk/backend/app/schemas/http.py"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py",
+      "to": "helpdesk/backend/app/core/auth.py"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py",
+      "to": "helpdesk/backend/app/services/commands.py"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py",
+      "to": "helpdesk/backend/app/services/tickets.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/baselines.py",
+      "to": "helpdesk/backend/app/assignment/snapshot.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/cpsat.py",
+      "to": "helpdesk/backend/app/assignment/snapshot.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py",
+      "to": "helpdesk/backend/app/schemas/configuration.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py",
+      "to": "helpdesk/backend/app/assignment/cpsat.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py",
+      "to": "helpdesk/backend/app/assignment/sla.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py",
+      "to": "helpdesk/backend/app/assignment/snapshot.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py",
+      "to": "helpdesk/backend/app/assignment/validator.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/sla.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/sla.py",
+      "to": "helpdesk/backend/app/assignment/snapshot.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/snapshot.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/snapshot.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/validator.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/validator.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/core/auth.py",
+      "to": "helpdesk/backend/app/core/config.py"
+    },
+    {
+      "from": "helpdesk/backend/app/main.py",
+      "to": "helpdesk/backend/app/core/config.py"
+    },
+    {
+      "from": "helpdesk/backend/app/main.py",
+      "to": "helpdesk/backend/app/core/database.py"
+    },
+    {
+      "from": "helpdesk/backend/app/main.py",
+      "to": "helpdesk/backend/app/api/routes.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/encoder.py",
+      "to": "helpdesk/backend/app/core/config.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/policy.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/policy.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/policy.py",
+      "to": "helpdesk/backend/app/schemas/nlp.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/ranking.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/ranking.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/ranking.py",
+      "to": "helpdesk/backend/app/nlp/preprocess.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/rules.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/rules.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/rules.py",
+      "to": "helpdesk/backend/app/nlp/preprocess.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py",
+      "to": "helpdesk/backend/app/core/config.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py",
+      "to": "helpdesk/backend/app/schemas/configuration.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py",
+      "to": "helpdesk/backend/app/schemas/nlp.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py",
+      "to": "helpdesk/backend/app/nlp/encoder.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py",
+      "to": "helpdesk/backend/app/nlp/policy.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py",
+      "to": "helpdesk/backend/app/nlp/preprocess.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py",
+      "to": "helpdesk/backend/app/nlp/ranking.py"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py",
+      "to": "helpdesk/backend/app/nlp/rules.py"
+    },
+    {
+      "from": "helpdesk/backend/app/schemas/configuration.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/schemas/configuration.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/schemas/contracts.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/schemas/dataset.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/schemas/dataset.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/schemas/http.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/schemas/http.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/schemas/http.py",
+      "to": "helpdesk/backend/app/schemas/configuration.py"
+    },
+    {
+      "from": "helpdesk/backend/app/schemas/nlp.py",
+      "to": "helpdesk/backend/app/schemas/contracts.py"
+    },
+    {
+      "from": "helpdesk/backend/app/schemas/nlp.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/commands.py",
+      "to": "helpdesk/backend/app/core/auth.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/commands.py",
+      "to": "helpdesk/backend/app/services/seed.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py",
+      "to": "helpdesk/backend/app/core/auth.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py",
+      "to": "helpdesk/backend/app/services/commands.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py",
+      "to": "helpdesk/backend/app/services/seed.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py",
+      "to": "helpdesk/backend/app/schemas/configuration.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py",
+      "to": "helpdesk/backend/app/core/config.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py",
+      "to": "helpdesk/backend/app/core/config.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py",
+      "to": "helpdesk/backend/app/schemas/configuration.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py",
+      "to": "helpdesk/backend/app/core/config.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py",
+      "to": "helpdesk/backend/app/core/auth.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py",
+      "to": "helpdesk/backend/app/services/commands.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py",
+      "to": "helpdesk/backend/app/services/resources.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py",
+      "to": "helpdesk/backend/app/services/seed.py"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py",
+      "to": "helpdesk/backend/app/schemas/enums.py"
+    },
+    {
+      "from": "helpdesk/frontend/src/App.tsx",
+      "to": "helpdesk/frontend/src/api.ts"
+    },
+    {
+      "from": "helpdesk/frontend/src/main.tsx",
+      "to": "helpdesk/frontend/src/App.tsx"
+    }
+  ],
+  "runtime_call_edges": [
+    {
+      "from": "helpdesk/backend/app/api/resources.py:read_workload",
+      "to": "helpdesk/backend/app/core/auth.py:require",
+      "line": 16,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"require\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:read_workload",
+      "to": "helpdesk/backend/app/services/resources.py:workload",
+      "line": 18,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"workload\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:read_workload",
+      "to": "helpdesk/backend/app/services/resources.py:resource_json",
+      "line": 20,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"resource_json\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:auth",
+      "to": "helpdesk/backend/app/services/resources.py:resource_auth",
+      "line": 22,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"resource_auth\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:resource_command",
+      "to": "helpdesk/backend/app/api/resources.py:result",
+      "line": 23,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"result\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:resource_command",
+      "to": "helpdesk/backend/app/services/commands.py:execute",
+      "line": 23,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"execute\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:resource_command",
+      "to": "helpdesk/backend/app/services/resources.py:change_resource",
+      "line": 24,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"change_resource\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:capacity",
+      "to": "helpdesk/backend/app/api/resources.py:resource_command",
+      "line": 27,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"resource_command\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:availability",
+      "to": "helpdesk/backend/app/api/resources.py:resource_command",
+      "line": 30,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"resource_command\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:skills_command",
+      "to": "helpdesk/backend/app/api/resources.py:resource_command",
+      "line": 33,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"resource_command\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:read_policies",
+      "to": "helpdesk/backend/app/core/auth.py:require",
+      "line": 36,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"require\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:read_policies",
+      "to": "helpdesk/backend/app/services/resources.py:resource_json",
+      "line": 38,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"resource_json\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:add_policy",
+      "to": "helpdesk/backend/app/api/resources.py:result",
+      "line": 41,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"result\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:add_policy",
+      "to": "helpdesk/backend/app/services/commands.py:execute",
+      "line": 41,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"execute\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:add_policy",
+      "to": "helpdesk/backend/app/core/auth.py:require",
+      "line": 42,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"require\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:add_policy",
+      "to": "helpdesk/backend/app/services/resources.py:create_policy",
+      "line": 42,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"create_policy\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:activate",
+      "to": "helpdesk/backend/app/api/resources.py:result",
+      "line": 45,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"result\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:activate",
+      "to": "helpdesk/backend/app/services/commands.py:execute",
+      "line": 45,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"execute\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:activate",
+      "to": "helpdesk/backend/app/core/auth.py:require",
+      "line": 46,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"require\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/resources.py:activate",
+      "to": "helpdesk/backend/app/services/resources.py:activate_policy",
+      "line": 46,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"activate_policy\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/routes.py:actor",
+      "to": "helpdesk/backend/app/core/auth.py:decode_token",
+      "line": 52,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"decode_token\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/routes.py:actor",
+      "to": "helpdesk/backend/app/api/routes.py:engine",
+      "line": 53,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"engine\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/routes.py:actor",
+      "to": "helpdesk/backend/app/core/auth.py:principal",
+      "line": 53,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"principal\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/routes.py:authenticate",
+      "to": "helpdesk/backend/app/api/routes.py:engine",
+      "line": 57,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"engine\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/routes.py:authenticate",
+      "to": "helpdesk/backend/app/core/auth.py:login",
+      "line": 57,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"login\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/routes.py:install_api",
+      "to": "helpdesk/backend/app/api/resources.py:install_resources",
+      "line": 63,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"install_resources\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/routes.py:install_api",
+      "to": "helpdesk/backend/app/api/tickets.py:install_tickets",
+      "line": 65,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"install_tickets\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:create",
+      "to": "helpdesk/backend/app/services/tickets.py:preliminary_hint",
+      "line": 18,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"preliminary_hint\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:create",
+      "to": "helpdesk/backend/app/api/tickets.py:result",
+      "line": 19,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"result\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:create",
+      "to": "helpdesk/backend/app/services/commands.py:execute",
+      "line": 19,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"execute\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:create",
+      "to": "helpdesk/backend/app/core/auth.py:require",
+      "line": 20,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"require\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:create",
+      "to": "helpdesk/backend/app/services/tickets.py:create_ticket",
+      "line": 20,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"create_ticket\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:listing",
+      "to": "helpdesk/backend/app/core/auth.py:scope",
+      "line": 25,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"scope\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:listing",
+      "to": "helpdesk/backend/app/core/auth.py:require",
+      "line": 32,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"require\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:listing",
+      "to": "helpdesk/backend/app/services/resources.py:resource_json",
+      "line": 36,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"resource_json\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:listing",
+      "to": "helpdesk/backend/app/services/tickets.py:public_ticket",
+      "line": 36,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"public_ticket\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:detail",
+      "to": "helpdesk/backend/app/services/tickets.py:ticket_view",
+      "line": 39,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"ticket_view\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:detail",
+      "to": "helpdesk/backend/app/core/auth.py:get_ticket",
+      "line": 39,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"get_ticket\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:supplements",
+      "to": "helpdesk/backend/app/core/auth.py:get_ticket",
+      "line": 42,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"get_ticket\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:supplements",
+      "to": "helpdesk/backend/app/services/tickets.py:preliminary_hint",
+      "line": 43,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"preliminary_hint\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:supplements",
+      "to": "helpdesk/backend/app/api/tickets.py:result",
+      "line": 44,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"result\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:supplements",
+      "to": "helpdesk/backend/app/services/commands.py:execute",
+      "line": 44,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"execute\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:supplements",
+      "to": "helpdesk/backend/app/services/tickets.py:supplement_auth",
+      "line": 45,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"supplement_auth\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:supplements",
+      "to": "helpdesk/backend/app/services/tickets.py:supplement",
+      "line": 45,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"supplement\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:comment",
+      "to": "helpdesk/backend/app/api/tickets.py:result",
+      "line": 48,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"result\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:comment",
+      "to": "helpdesk/backend/app/services/commands.py:execute",
+      "line": 48,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"execute\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:comment",
+      "to": "helpdesk/backend/app/services/tickets.py:comment_auth",
+      "line": 49,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"comment_auth\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:comment",
+      "to": "helpdesk/backend/app/services/tickets.py:add_comment",
+      "line": 49,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"add_comment\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:comments_get",
+      "to": "helpdesk/backend/app/services/tickets.py:comment_page",
+      "line": 52,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"comment_page\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:comments_get",
+      "to": "helpdesk/backend/app/core/auth.py:get_ticket",
+      "line": 52,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"get_ticket\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:events_get",
+      "to": "helpdesk/backend/app/services/tickets.py:event_page",
+      "line": 55,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"event_page\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/api/tickets.py:events_get",
+      "to": "helpdesk/backend/app/core/auth.py:get_ticket",
+      "line": 55,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"get_ticket\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/baselines.py:greedy",
+      "to": "helpdesk/backend/app/assignment/baselines.py:summary",
+      "line": 31,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"instance-method\",\"refName\":\"session.summary\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/baselines.py:greedy",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:ordered_tickets",
+      "line": 38,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"ordered_tickets\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/baselines.py:greedy",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:fit",
+      "line": 54,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"fit\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/baselines.py:greedy",
+      "to": "helpdesk/backend/app/assignment/baselines.py:summary",
+      "line": 61,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"instance-method\",\"refName\":\"session.summary\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/baselines.py:greedy",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:ordered_tickets",
+      "line": 61,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"ordered_tickets\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/cpsat.py:solve",
+      "to": "helpdesk/backend/app/assignment/cpsat.py:checked_bounds",
+      "line": 58,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"checked_bounds\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/cpsat.py:solve",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:skill_cost",
+      "line": 61,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"skill_cost\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:__init__",
+      "to": "helpdesk/backend/app/schemas/configuration.py:load_configuration",
+      "line": 36,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"load_configuration\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:propose",
+      "to": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "line": 41,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"_propose\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:validate_snapshot",
+      "line": 46,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"validate_snapshot\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:resources",
+      "line": 48,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"resources\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:filter_candidates",
+      "line": 49,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"filter_candidates\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:fingerprint",
+      "line": 50,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"fingerprint\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:information_reasons",
+      "line": 59,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"information_reasons\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:information_reasons",
+      "line": 59,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"information_reasons\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/sla.py:pair_risks",
+      "line": 61,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"pair_risks\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/sla.py:before_solve",
+      "line": 62,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"before_solve\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/baselines.py:checkpoint",
+      "line": 73,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"instance-method\",\"refName\":\"baseline_state.checkpoint\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/cpsat.py:solve",
+      "line": 78,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"solve\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/baselines.py:restore",
+      "line": 83,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"instance-method\",\"refName\":\"baseline_state.restore\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/baselines.py:greedy",
+      "line": 84,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"greedy\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/validator.py:validate_proposal_independently",
+      "line": 98,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"validate_proposal_independently\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/sla.py:project",
+      "line": 99,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"project\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:skill_cost",
+      "line": 105,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"skill_cost\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/cpsat.py:components",
+      "line": 106,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"components\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/cpsat.py:checked_bounds",
+      "line": 106,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"checked_bounds\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/engine.py:_propose",
+      "to": "helpdesk/backend/app/assignment/baselines.py:restore",
+      "line": 118,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"instance-method\",\"refName\":\"baseline_state.restore\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/sla.py:pair_risks",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:working_minutes",
+      "line": 12,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"working_minutes\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/sla.py:project",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:working_minutes",
+      "line": 54,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"working_minutes\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/snapshot.py:resources",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:working_minutes",
+      "line": 66,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"working_minutes\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/snapshot.py:resources",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:available",
+      "line": 68,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"available\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/snapshot.py:skill_cost",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:fit",
+      "line": 92,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"fit\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/snapshot.py:filter_candidates",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:information_reasons",
+      "line": 100,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"information_reasons\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/snapshot.py:filter_candidates",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:available",
+      "line": 106,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"available\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/assignment/snapshot.py:filter_candidates",
+      "to": "helpdesk/backend/app/assignment/snapshot.py:available",
+      "line": 126,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"available\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/core/auth.py:token_for",
+      "to": "helpdesk/backend/app/core/auth.py:secret",
+      "line": 55,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"secret\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/core/auth.py:decode_token",
+      "to": "helpdesk/backend/app/core/auth.py:secret",
+      "line": 59,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"secret\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/core/auth.py:login",
+      "to": "helpdesk/backend/app/core/auth.py:principal",
+      "line": 68,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"principal\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/core/auth.py:login",
+      "to": "helpdesk/backend/app/core/auth.py:token_for",
+      "line": 69,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"token_for\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/core/auth.py:get_ticket",
+      "to": "helpdesk/backend/app/core/auth.py:scope",
+      "line": 81,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"scope\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/main.py:lifespan",
+      "to": "helpdesk/backend/app/core/database.py:close",
+      "line": 22,
+      "metadata": "{\"confidence\":0.8,\"resolvedBy\":\"instance-method\",\"refName\":\"database.close\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/main.py:ready",
+      "to": "helpdesk/backend/app/core/database.py:status",
+      "line": 36,
+      "metadata": "{\"confidence\":0.8,\"resolvedBy\":\"instance-method\",\"refName\":\"database.status\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/main.py:create_app",
+      "to": "helpdesk/backend/app/api/routes.py:install_api",
+      "line": 54,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"install_api\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/encoder.py:verify_cache",
+      "to": "helpdesk/backend/app/nlp/encoder.py:model_lock",
+      "line": 39,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"model_lock\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/encoder.py:__init__",
+      "to": "helpdesk/backend/app/nlp/encoder.py:verify_cache",
+      "line": 61,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"verify_cache\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/encoder.py:encode",
+      "to": "helpdesk/backend/app/nlp/encoder.py:token_count",
+      "line": 102,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"token_count\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/policy.py:apply_policy",
+      "to": "helpdesk/backend/app/schemas/contracts.py:effective_fingerprint",
+      "line": 31,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"effective_fingerprint\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/preprocess.py:render",
+      "to": "helpdesk/backend/app/nlp/preprocess.py:normalize",
+      "line": 14,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"normalize\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/preprocess.py:render",
+      "to": "helpdesk/backend/app/nlp/preprocess.py:normalize",
+      "line": 14,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"normalize\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/ranking.py:reference_embeddings",
+      "to": "helpdesk/backend/app/nlp/ranking.py:digest_file",
+      "line": 42,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"digest_file\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/ranking.py:reference_embeddings",
+      "to": "helpdesk/backend/app/nlp/preprocess.py:render",
+      "line": 56,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"render\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/ranking.py:reference_embeddings",
+      "to": "helpdesk/backend/app/nlp/ranking.py:digest_file",
+      "line": 68,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"digest_file\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/rules.py:evidence",
+      "to": "helpdesk/backend/app/nlp/preprocess.py:clauses",
+      "line": 12,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"clauses\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/rules.py:signals",
+      "to": "helpdesk/backend/app/nlp/rules.py:evidence",
+      "line": 34,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"evidence\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/rules.py:tasks",
+      "to": "helpdesk/backend/app/nlp/rules.py:evidence",
+      "line": 58,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"evidence\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:__init__",
+      "to": "helpdesk/backend/app/schemas/configuration.py:load_configuration",
+      "line": 33,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"load_configuration\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:__init__",
+      "to": "helpdesk/backend/app/nlp/ranking.py:reference_embeddings",
+      "line": 36,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"reference_embeddings\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:__init__",
+      "to": "helpdesk/backend/app/nlp/ranking.py:digest_file",
+      "line": 51,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"digest_file\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:features",
+      "to": "helpdesk/backend/app/nlp/preprocess.py:render",
+      "line": 60,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"render\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:features",
+      "to": "helpdesk/backend/app/nlp/ranking.py:rank_categories",
+      "line": 73,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"rank_categories\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:analyze",
+      "to": "helpdesk/backend/app/nlp/service.py:analyze_features",
+      "line": 120,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"analyze_features\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:analyze",
+      "to": "helpdesk/backend/app/nlp/service.py:features",
+      "line": 120,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"features\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:run_features",
+      "to": "helpdesk/backend/app/nlp/service.py:analyze_features",
+      "line": 123,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"analyze_features\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:run_features",
+      "to": "helpdesk/backend/app/nlp/policy.py:apply_policy",
+      "line": 124,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"apply_policy\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:run_features",
+      "to": "helpdesk/backend/app/nlp/policy.py:evaluate_gate",
+      "line": 126,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"evaluate_gate\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:run",
+      "to": "helpdesk/backend/app/nlp/service.py:run_features",
+      "line": 132,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"run_features\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/nlp/service.py:run",
+      "to": "helpdesk/backend/app/nlp/service.py:features",
+      "line": 132,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"features\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/schemas/contracts.py:validation_binding",
+      "to": "helpdesk/backend/app/schemas/contracts.py:effective_fingerprint",
+      "line": 161,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"effective_fingerprint\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/commands.py:execute",
+      "to": "helpdesk/backend/app/services/commands.py:lock_resources",
+      "line": 42,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"lock_resources\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/commands.py:execute",
+      "to": "helpdesk/backend/app/core/auth.py:principal",
+      "line": 43,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"principal\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/commands.py:execute",
+      "to": "helpdesk/backend/app/services/seed.py:canonical_hash",
+      "line": 49,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"canonical_hash\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:validate_policy",
+      "to": "helpdesk/backend/app/schemas/configuration.py:load_configuration",
+      "line": 19,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"load_configuration\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:workload",
+      "to": "helpdesk/backend/app/services/resources.py:utc",
+      "line": 29,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"utc\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:workload",
+      "to": "helpdesk/backend/app/services/resources.py:active_policy",
+      "line": 29,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"active_policy\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:change_resource",
+      "to": "helpdesk/backend/app/services/commands.py:expected",
+      "line": 65,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"expected\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:change_resource",
+      "to": "helpdesk/backend/app/services/resources.py:workload",
+      "line": 79,
+      "metadata": "{\"confidence\":0.7,\"resolvedBy\":\"exact-match\",\"refName\":\"workload\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:change_resource",
+      "to": "helpdesk/backend/app/services/commands.py:event",
+      "line": 81,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"event\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:change_resource",
+      "to": "helpdesk/backend/app/services/commands.py:notify",
+      "line": 86,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"notify\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:change_resource",
+      "to": "helpdesk/backend/app/services/resources.py:resource_json",
+      "line": 88,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"resource_json\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:resource_json",
+      "to": "helpdesk/backend/app/services/resources.py:utc",
+      "line": 92,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"utc\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:create_policy",
+      "to": "helpdesk/backend/app/services/resources.py:validate_policy",
+      "line": 95,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"validate_policy\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:create_policy",
+      "to": "helpdesk/backend/app/services/seed.py:canonical_hash",
+      "line": 98,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"canonical_hash\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:create_policy",
+      "to": "helpdesk/backend/app/services/commands.py:event",
+      "line": 99,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"event\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:activate_policy",
+      "to": "helpdesk/backend/app/services/commands.py:expected",
+      "line": 105,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"expected\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:activate_policy",
+      "to": "helpdesk/backend/app/services/resources.py:validate_policy",
+      "line": 107,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"validate_policy\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/resources.py:activate_policy",
+      "to": "helpdesk/backend/app/services/commands.py:event",
+      "line": 110,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"event\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/schemas/configuration.py:load_configuration",
+      "line": 17,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"load_configuration\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/services/seed.py:ensure",
+      "line": 26,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"ensure\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/services/seed.py:ensure",
+      "line": 33,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"ensure\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/services/seed.py:ensure",
+      "line": 34,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"ensure\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/services/seed.py:ensure",
+      "line": 36,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"ensure\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/services/seed.py:ensure",
+      "line": 38,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"ensure\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/services/seed.py:ensure",
+      "line": 40,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"ensure\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/services/seed.py:canonical_hash",
+      "line": 41,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"canonical_hash\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/services/seed.py:canonical_hash",
+      "line": 42,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"canonical_hash\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/services/seed.py:ensure",
+      "line": 49,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"ensure\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/services/seed.py:ensure",
+      "line": 53,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"ensure\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/seed.py:seed",
+      "to": "helpdesk/backend/app/services/seed.py:ensure",
+      "line": 55,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"ensure\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:analysis_hash",
+      "to": "helpdesk/backend/app/services/seed.py:canonical_hash",
+      "line": 16,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"canonical_hash\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:preliminary_hint",
+      "to": "helpdesk/backend/app/nlp/rules.py:evidence",
+      "line": 23,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"evidence\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:preliminary_hint",
+      "to": "helpdesk/backend/app/nlp/preprocess.py:normalize",
+      "line": 23,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"normalize\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:open_review",
+      "to": "helpdesk/backend/app/services/tickets.py:supervisors",
+      "line": 35,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"supervisors\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:open_review",
+      "to": "helpdesk/backend/app/services/commands.py:notify",
+      "line": 35,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"notify\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:ticket_view",
+      "to": "helpdesk/backend/app/core/auth.py:is_staff",
+      "line": 43,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"is_staff\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:ticket_view",
+      "to": "helpdesk/backend/app/services/tickets.py:public_ticket",
+      "line": 44,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"public_ticket\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:ticket_view",
+      "to": "helpdesk/backend/app/services/tickets.py:comment_page",
+      "line": 49,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"comment_page\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:ticket_view",
+      "to": "helpdesk/backend/app/services/resources.py:resource_json",
+      "line": 50,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"resource_json\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:create_ticket",
+      "to": "helpdesk/backend/app/services/resources.py:active_policy",
+      "line": 53,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"active_policy\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:create_ticket",
+      "to": "helpdesk/backend/app/services/commands.py:event",
+      "line": 61,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"event\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:create_ticket",
+      "to": "helpdesk/backend/app/services/tickets.py:add_analysis_job",
+      "line": 62,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"add_analysis_job\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:create_ticket",
+      "to": "helpdesk/backend/app/services/tickets.py:analysis_hash",
+      "line": 62,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"analysis_hash\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:create_ticket",
+      "to": "helpdesk/backend/app/services/commands.py:notify",
+      "line": 63,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"notify\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:create_ticket",
+      "to": "helpdesk/backend/app/services/tickets.py:open_review",
+      "line": 64,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"open_review\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:create_ticket",
+      "to": "helpdesk/backend/app/core/auth.py:get_ticket",
+      "line": 65,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"get_ticket\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:create_ticket",
+      "to": "helpdesk/backend/app/services/tickets.py:ticket_view",
+      "line": 66,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"ticket_view\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:supplement_auth",
+      "to": "helpdesk/backend/app/core/auth.py:get_ticket",
+      "line": 70,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"get_ticket\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:supplement",
+      "to": "helpdesk/backend/app/services/commands.py:expected",
+      "line": 76,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"expected\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:supplement",
+      "to": "helpdesk/backend/app/services/commands.py:event",
+      "line": 85,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"event\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:supplement",
+      "to": "helpdesk/backend/app/services/commands.py:event",
+      "line": 107,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"event\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:supplement",
+      "to": "helpdesk/backend/app/services/tickets.py:add_analysis_job",
+      "line": 110,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"add_analysis_job\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:supplement",
+      "to": "helpdesk/backend/app/services/tickets.py:analysis_hash",
+      "line": 110,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"analysis_hash\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:supplement",
+      "to": "helpdesk/backend/app/services/tickets.py:open_review",
+      "line": 111,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"open_review\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:supplement",
+      "to": "helpdesk/backend/app/services/tickets.py:open_review",
+      "line": 112,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"exact-match\",\"refName\":\"open_review\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:comment_auth",
+      "to": "helpdesk/backend/app/core/auth.py:get_ticket",
+      "line": 116,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"get_ticket\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:comment_auth",
+      "to": "helpdesk/backend/app/core/auth.py:is_staff",
+      "line": 117,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"is_staff\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:add_comment",
+      "to": "helpdesk/backend/app/services/commands.py:event",
+      "line": 123,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"event\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:add_comment",
+      "to": "helpdesk/backend/app/services/commands.py:notify",
+      "line": 125,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"notify\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:comment_page",
+      "to": "helpdesk/backend/app/core/auth.py:is_staff",
+      "line": 130,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"is_staff\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:comment_page",
+      "to": "helpdesk/backend/app/services/resources.py:resource_json",
+      "line": 133,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"resource_json\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:event_page",
+      "to": "helpdesk/backend/app/core/auth.py:is_staff",
+      "line": 136,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"is_staff\"}"
+    },
+    {
+      "from": "helpdesk/backend/app/services/tickets.py:event_page",
+      "to": "helpdesk/backend/app/services/resources.py:resource_json",
+      "line": 142,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"resource_json\"}"
+    },
+    {
+      "from": "helpdesk/frontend/src/App.tsx:App",
+      "to": "helpdesk/frontend/src/api.ts:getHealth",
+      "line": 16,
+      "metadata": "{\"confidence\":0.9,\"resolvedBy\":\"import\",\"refName\":\"getHealth\"}"
+    }
+  ],
+  "runtime_symbols": [
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "kind": "function",
+      "name": "install_resources",
+      "start": 11,
+      "end": 47
+    },
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "kind": "function",
+      "name": "result",
+      "start": 13,
+      "end": 13
+    },
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "kind": "function",
+      "name": "read_workload",
+      "start": 15,
+      "end": 20
+    },
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "kind": "function",
+      "name": "resource_command",
+      "start": 21,
+      "end": 24
+    },
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "kind": "function",
+      "name": "auth",
+      "start": 22,
+      "end": 22
+    },
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "kind": "function",
+      "name": "capacity",
+      "start": 26,
+      "end": 27
+    },
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "kind": "function",
+      "name": "availability",
+      "start": 29,
+      "end": 30
+    },
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "kind": "function",
+      "name": "skills_command",
+      "start": 32,
+      "end": 33
+    },
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "kind": "function",
+      "name": "read_policies",
+      "start": 35,
+      "end": 38
+    },
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "kind": "function",
+      "name": "add_policy",
+      "start": 40,
+      "end": 42
+    },
+    {
+      "path": "helpdesk/backend/app/api/resources.py",
+      "kind": "function",
+      "name": "activate",
+      "start": 44,
+      "end": 46
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "kind": "class",
+      "name": "Login",
+      "start": 11,
+      "end": 14
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "kind": "function",
+      "name": "install_api",
+      "start": 18,
+      "end": 67
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "kind": "function",
+      "name": "correlation",
+      "start": 22,
+      "end": 26
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "kind": "function",
+      "name": "domain_error",
+      "start": 28,
+      "end": 30
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "kind": "function",
+      "name": "invalid_request",
+      "start": 33,
+      "end": 35
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "kind": "function",
+      "name": "invalid_timezone",
+      "start": 38,
+      "end": 40
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "kind": "function",
+      "name": "unavailable",
+      "start": 43,
+      "end": 45
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "kind": "function",
+      "name": "engine",
+      "start": 46,
+      "end": 49
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "kind": "function",
+      "name": "actor",
+      "start": 50,
+      "end": 53
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "kind": "function",
+      "name": "authenticate",
+      "start": 56,
+      "end": 57
+    },
+    {
+      "path": "helpdesk/backend/app/api/routes.py",
+      "kind": "function",
+      "name": "me",
+      "start": 59,
+      "end": 60
+    },
+    {
+      "path": "helpdesk/backend/app/api/tickets.py",
+      "kind": "function",
+      "name": "install_tickets",
+      "start": 13,
+      "end": 56
+    },
+    {
+      "path": "helpdesk/backend/app/api/tickets.py",
+      "kind": "function",
+      "name": "result",
+      "start": 15,
+      "end": 15
+    },
+    {
+      "path": "helpdesk/backend/app/api/tickets.py",
+      "kind": "function",
+      "name": "create",
+      "start": 17,
+      "end": 20
+    },
+    {
+      "path": "helpdesk/backend/app/api/tickets.py",
+      "kind": "function",
+      "name": "listing",
+      "start": 22,
+      "end": 36
+    },
+    {
+      "path": "helpdesk/backend/app/api/tickets.py",
+      "kind": "function",
+      "name": "detail",
+      "start": 38,
+      "end": 39
+    },
+    {
+      "path": "helpdesk/backend/app/api/tickets.py",
+      "kind": "function",
+      "name": "supplements",
+      "start": 41,
+      "end": 45
+    },
+    {
+      "path": "helpdesk/backend/app/api/tickets.py",
+      "kind": "function",
+      "name": "comment",
+      "start": 47,
+      "end": 49
+    },
+    {
+      "path": "helpdesk/backend/app/api/tickets.py",
+      "kind": "function",
+      "name": "comments_get",
+      "start": 51,
+      "end": 52
+    },
+    {
+      "path": "helpdesk/backend/app/api/tickets.py",
+      "kind": "function",
+      "name": "events_get",
+      "start": 54,
+      "end": 55
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/baselines.py",
+      "kind": "class",
+      "name": "BaselineState",
+      "start": 10,
+      "end": 27
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/baselines.py",
+      "kind": "method",
+      "name": "__init__",
+      "start": 12,
+      "end": 16
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/baselines.py",
+      "kind": "method",
+      "name": "checkpoint",
+      "start": 18,
+      "end": 19
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/baselines.py",
+      "kind": "method",
+      "name": "restore",
+      "start": 21,
+      "end": 23
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/baselines.py",
+      "kind": "method",
+      "name": "summary",
+      "start": 25,
+      "end": 27
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/baselines.py",
+      "kind": "function",
+      "name": "greedy",
+      "start": 30,
+      "end": 63
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/cpsat.py",
+      "kind": "class",
+      "name": "Bounds",
+      "start": 15,
+      "end": 19
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/cpsat.py",
+      "kind": "function",
+      "name": "checked_bounds",
+      "start": 22,
+      "end": 37
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/cpsat.py",
+      "kind": "function",
+      "name": "components",
+      "start": 40,
+      "end": 54
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/cpsat.py",
+      "kind": "function",
+      "name": "solve",
+      "start": 57,
+      "end": 104
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/engine.py",
+      "kind": "class",
+      "name": "DispatchResult",
+      "start": 23,
+      "end": 31
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/engine.py",
+      "kind": "method",
+      "name": "to_dict",
+      "start": 29,
+      "end": 31
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/engine.py",
+      "kind": "class",
+      "name": "AssignmentEngine",
+      "start": 34,
+      "end": 121
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/engine.py",
+      "kind": "method",
+      "name": "__init__",
+      "start": 35,
+      "end": 37
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/engine.py",
+      "kind": "method",
+      "name": "propose",
+      "start": 39,
+      "end": 43
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/engine.py",
+      "kind": "method",
+      "name": "_propose",
+      "start": 45,
+      "end": 121
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/sla.py",
+      "kind": "function",
+      "name": "pair_risks",
+      "start": 9,
+      "end": 13
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/sla.py",
+      "kind": "function",
+      "name": "before_solve",
+      "start": 16,
+      "end": 23
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/sla.py",
+      "kind": "function",
+      "name": "project",
+      "start": 26,
+      "end": 59
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "kind": "function",
+      "name": "fingerprint",
+      "start": 14,
+      "end": 16
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "kind": "function",
+      "name": "validate_snapshot",
+      "start": 19,
+      "end": 38
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "kind": "function",
+      "name": "available",
+      "start": 41,
+      "end": 44
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "kind": "function",
+      "name": "working_minutes",
+      "start": 47,
+      "end": 48
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "kind": "class",
+      "name": "Resource",
+      "start": 52,
+      "end": 58
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "kind": "function",
+      "name": "resources",
+      "start": 61,
+      "end": 69
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "kind": "function",
+      "name": "information_reasons",
+      "start": 72,
+      "end": 80
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "kind": "function",
+      "name": "fit",
+      "start": 83,
+      "end": 87
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "kind": "function",
+      "name": "skill_cost",
+      "start": 90,
+      "end": 92
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "kind": "function",
+      "name": "filter_candidates",
+      "start": 95,
+      "end": 134
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/snapshot.py",
+      "kind": "function",
+      "name": "ordered_tickets",
+      "start": 137,
+      "end": 138
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/validator.py",
+      "kind": "class",
+      "name": "InvalidProposal",
+      "start": 8,
+      "end": 9
+    },
+    {
+      "path": "helpdesk/backend/app/assignment/validator.py",
+      "kind": "function",
+      "name": "validate_proposal_independently",
+      "start": 12,
+      "end": 56
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "class",
+      "name": "DomainError",
+      "start": 11,
+      "end": 13
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "method",
+      "name": "__init__",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "class",
+      "name": "Principal",
+      "start": 26,
+      "end": 30
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "function",
+      "name": "principal",
+      "start": 32,
+      "end": 36
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "function",
+      "name": "require",
+      "start": 38,
+      "end": 39
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "function",
+      "name": "secret",
+      "start": 41,
+      "end": 50
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "function",
+      "name": "token_for",
+      "start": 52,
+      "end": 55
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "function",
+      "name": "decode_token",
+      "start": 57,
+      "end": 61
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "function",
+      "name": "login",
+      "start": 63,
+      "end": 69
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "function",
+      "name": "scope",
+      "start": 71,
+      "end": 78
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "function",
+      "name": "get_ticket",
+      "start": 80,
+      "end": 85
+    },
+    {
+      "path": "helpdesk/backend/app/core/auth.py",
+      "kind": "function",
+      "name": "is_staff",
+      "start": 87,
+      "end": 91
+    },
+    {
+      "path": "helpdesk/backend/app/core/config.py",
+      "kind": "class",
+      "name": "Settings",
+      "start": 10,
+      "end": 34
+    },
+    {
+      "path": "helpdesk/backend/app/core/config.py",
+      "kind": "method",
+      "name": "explicit_origins",
+      "start": 23,
+      "end": 30
+    },
+    {
+      "path": "helpdesk/backend/app/core/config.py",
+      "kind": "method",
+      "name": "db_config_path",
+      "start": 33,
+      "end": 34
+    },
+    {
+      "path": "helpdesk/backend/app/core/database.py",
+      "kind": "class",
+      "name": "DatabaseConfig",
+      "start": 10,
+      "end": 16
+    },
+    {
+      "path": "helpdesk/backend/app/core/database.py",
+      "kind": "class",
+      "name": "Database",
+      "start": 19,
+      "end": 51
+    },
+    {
+      "path": "helpdesk/backend/app/core/database.py",
+      "kind": "method",
+      "name": "__init__",
+      "start": 20,
+      "end": 37
+    },
+    {
+      "path": "helpdesk/backend/app/core/database.py",
+      "kind": "method",
+      "name": "status",
+      "start": 39,
+      "end": 47
+    },
+    {
+      "path": "helpdesk/backend/app/core/database.py",
+      "kind": "method",
+      "name": "close",
+      "start": 49,
+      "end": 51
+    },
+    {
+      "path": "helpdesk/backend/app/main.py",
+      "kind": "function",
+      "name": "create_app",
+      "start": 13,
+      "end": 55
+    },
+    {
+      "path": "helpdesk/backend/app/main.py",
+      "kind": "function",
+      "name": "lifespan",
+      "start": 18,
+      "end": 22
+    },
+    {
+      "path": "helpdesk/backend/app/main.py",
+      "kind": "function",
+      "name": "live",
+      "start": 31,
+      "end": 32
+    },
+    {
+      "path": "helpdesk/backend/app/main.py",
+      "kind": "function",
+      "name": "ready",
+      "start": 35,
+      "end": 52
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/encoder.py",
+      "kind": "class",
+      "name": "ModelCacheError",
+      "start": 19,
+      "end": 20
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/encoder.py",
+      "kind": "class",
+      "name": "TextTooLongError",
+      "start": 23,
+      "end": 24
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/encoder.py",
+      "kind": "function",
+      "name": "model_lock",
+      "start": 27,
+      "end": 33
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/encoder.py",
+      "kind": "function",
+      "name": "verify_cache",
+      "start": 36,
+      "end": 51
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/encoder.py",
+      "kind": "class",
+      "name": "LocalMiniLMEncoder",
+      "start": 54,
+      "end": 114
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/encoder.py",
+      "kind": "method",
+      "name": "__init__",
+      "start": 57,
+      "end": 84
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/encoder.py",
+      "kind": "method",
+      "name": "token_count",
+      "start": 86,
+      "end": 92
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/encoder.py",
+      "kind": "method",
+      "name": "encode",
+      "start": 94,
+      "end": 114
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/policy.py",
+      "kind": "function",
+      "name": "apply_policy",
+      "start": 9,
+      "end": 34
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/policy.py",
+      "kind": "function",
+      "name": "evaluate_gate",
+      "start": 37,
+      "end": 67
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/preprocess.py",
+      "kind": "function",
+      "name": "normalize",
+      "start": 9,
+      "end": 10
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/preprocess.py",
+      "kind": "function",
+      "name": "render",
+      "start": 13,
+      "end": 14
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/preprocess.py",
+      "kind": "function",
+      "name": "clauses",
+      "start": 17,
+      "end": 18
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/ranking.py",
+      "kind": "function",
+      "name": "digest_file",
+      "start": 13,
+      "end": 15
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/ranking.py",
+      "kind": "function",
+      "name": "rank_categories",
+      "start": 18,
+      "end": 28
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/ranking.py",
+      "kind": "function",
+      "name": "reference_embeddings",
+      "start": 31,
+      "end": 68
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/rules.py",
+      "kind": "function",
+      "name": "evidence",
+      "start": 11,
+      "end": 14
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/rules.py",
+      "kind": "class",
+      "name": "RuleEngine",
+      "start": 17,
+      "end": 60
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/rules.py",
+      "kind": "method",
+      "name": "__init__",
+      "start": 18,
+      "end": 31
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/rules.py",
+      "kind": "method",
+      "name": "signals",
+      "start": 33,
+      "end": 55
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/rules.py",
+      "kind": "method",
+      "name": "tasks",
+      "start": 57,
+      "end": 60
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/service.py",
+      "kind": "class",
+      "name": "Features",
+      "start": 20,
+      "end": 27
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/service.py",
+      "kind": "class",
+      "name": "NLPService",
+      "start": 30,
+      "end": 133
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/service.py",
+      "kind": "method",
+      "name": "__init__",
+      "start": 31,
+      "end": 55
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/service.py",
+      "kind": "method",
+      "name": "features",
+      "start": 57,
+      "end": 76
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/service.py",
+      "kind": "method",
+      "name": "analyze_features",
+      "start": 78,
+      "end": 117
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/service.py",
+      "kind": "method",
+      "name": "analyze",
+      "start": 119,
+      "end": 120
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/service.py",
+      "kind": "method",
+      "name": "run_features",
+      "start": 122,
+      "end": 129
+    },
+    {
+      "path": "helpdesk/backend/app/nlp/service.py",
+      "kind": "method",
+      "name": "run",
+      "start": 131,
+      "end": 133
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/configuration.py",
+      "kind": "class",
+      "name": "CategoryEntry",
+      "start": 13,
+      "end": 16
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/configuration.py",
+      "kind": "class",
+      "name": "SkillEntry",
+      "start": 19,
+      "end": 21
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/configuration.py",
+      "kind": "class",
+      "name": "Taxonomy",
+      "start": 24,
+      "end": 38
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/configuration.py",
+      "kind": "method",
+      "name": "complete_unique_catalog",
+      "start": 31,
+      "end": 38
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/configuration.py",
+      "kind": "class",
+      "name": "TaskPolicy",
+      "start": 41,
+      "end": 44
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/configuration.py",
+      "kind": "class",
+      "name": "SolverConfig",
+      "start": 47,
+      "end": 62
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/configuration.py",
+      "kind": "class",
+      "name": "Policy",
+      "start": 65,
+      "end": 99
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/configuration.py",
+      "kind": "method",
+      "name": "closed_policy_shape",
+      "start": 84,
+      "end": 99
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/configuration.py",
+      "kind": "function",
+      "name": "load_configuration",
+      "start": 102,
+      "end": 113
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "function",
+      "name": "utc_only",
+      "start": 21,
+      "end": 24
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "function",
+      "name": "effective_fingerprint",
+      "start": 33,
+      "end": 36
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "Contract",
+      "start": 39,
+      "end": 40
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "CreateTicket",
+      "start": 43,
+      "end": 47
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "VersionMetadata",
+      "start": 50,
+      "end": 57
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "AnalysisRequest",
+      "start": 60,
+      "end": 68
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "RequiredSkill",
+      "start": 71,
+      "end": 84
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "method",
+      "name": "evidence_for_rule",
+      "start": 81,
+      "end": 84
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "CategoryScore",
+      "start": 87,
+      "end": 90
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "UrgencySuggestion",
+      "start": 93,
+      "end": 96
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "AnalysisResult",
+      "start": 99,
+      "end": 129
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "method",
+      "name": "ranked_category_margin",
+      "start": 116,
+      "end": 129
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ValidationMarker",
+      "start": 132,
+      "end": 136
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "EffectiveTicketData",
+      "start": 139,
+      "end": 167
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "method",
+      "name": "validation_binding",
+      "start": 156,
+      "end": 167
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "SkillAssessment",
+      "start": 170,
+      "end": 174
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "TechnicianResource",
+      "start": 177,
+      "end": 198
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "method",
+      "name": "valid_resource",
+      "start": 193,
+      "end": 198
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "SnapshotTicket",
+      "start": 201,
+      "end": 207
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ExistingAssignment",
+      "start": 210,
+      "end": 219
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "DispatchSnapshot",
+      "start": 222,
+      "end": 250
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "method",
+      "name": "coherent_snapshot",
+      "start": 236,
+      "end": 250
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ProposedAssignment",
+      "start": 253,
+      "end": 255
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "Unassigned",
+      "start": 258,
+      "end": 260
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "Proposal",
+      "start": 263,
+      "end": 293
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "method",
+      "name": "no_nonexistent_solution",
+      "start": 282,
+      "end": 293
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "CommitResult",
+      "start": 296,
+      "end": 307
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "method",
+      "name": "no_owner_on_failure",
+      "start": 304,
+      "end": 307
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "CommandContext",
+      "start": 310,
+      "end": 315
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "VersionedCommand",
+      "start": 318,
+      "end": 319
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ReasonedCommand",
+      "start": 322,
+      "end": 323
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "Correction",
+      "start": 326,
+      "end": 331
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ReviewDecision",
+      "start": 334,
+      "end": 352
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "method",
+      "name": "action_payload",
+      "start": 342,
+      "end": 352
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ReopenRequest",
+      "start": 355,
+      "end": 356
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ManualAssign",
+      "start": 359,
+      "end": 361
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "Reassign",
+      "start": 364,
+      "end": 365
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ProgressCommand",
+      "start": 368,
+      "end": 370
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ResolveCommand",
+      "start": 373,
+      "end": 374
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "CommentCommand",
+      "start": 377,
+      "end": 379
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ReviewCase",
+      "start": 382,
+      "end": 396
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "method",
+      "name": "resource_review_never_blocks_retry",
+      "start": 392,
+      "end": 396
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ErrorDetail",
+      "start": 399,
+      "end": 403
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/contracts.py",
+      "kind": "class",
+      "name": "ErrorEnvelope",
+      "start": 406,
+      "end": 407
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/dataset.py",
+      "kind": "class",
+      "name": "TicketInput",
+      "start": 11,
+      "end": 21
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/dataset.py",
+      "kind": "class",
+      "name": "Annotation",
+      "start": 24,
+      "end": 50
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/dataset.py",
+      "kind": "method",
+      "name": "uncertainty_is_not_certainty",
+      "start": 41,
+      "end": 50
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/dataset.py",
+      "kind": "class",
+      "name": "ScenarioExpected",
+      "start": 53,
+      "end": 62
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/dataset.py",
+      "kind": "class",
+      "name": "DevelopmentScenario",
+      "start": 65,
+      "end": 71
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "Role",
+      "start": 4,
+      "end": 9
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "Category",
+      "start": 12,
+      "end": 18
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "SkillCode",
+      "start": 21,
+      "end": 33
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "Level",
+      "start": 36,
+      "end": 39
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "Priority",
+      "start": 42,
+      "end": 46
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "TicketStatus",
+      "start": 49,
+      "end": 55
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "DispatchStatus",
+      "start": 58,
+      "end": 65
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "ReviewStatus",
+      "start": 68,
+      "end": 71
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "Reason",
+      "start": 74,
+      "end": 100
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "ReviewAction",
+      "start": 103,
+      "end": 109
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "SolverStatus",
+      "start": 112,
+      "end": 118
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "RunStatus",
+      "start": 121,
+      "end": 125
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "RequirementSource",
+      "start": 128,
+      "end": 133
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/enums.py",
+      "kind": "class",
+      "name": "Visibility",
+      "start": 136,
+      "end": 138
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "kind": "class",
+      "name": "Capacity",
+      "start": 10,
+      "end": 13
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "kind": "class",
+      "name": "Availability",
+      "start": 15,
+      "end": 31
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "kind": "method",
+      "name": "schedule",
+      "start": 25,
+      "end": 31
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "kind": "class",
+      "name": "VerifiedSkill",
+      "start": 33,
+      "end": 35
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "kind": "class",
+      "name": "SkillUpdate",
+      "start": 37,
+      "end": 43
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "kind": "method",
+      "name": "unique",
+      "start": 41,
+      "end": 43
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "kind": "class",
+      "name": "PolicyCreate",
+      "start": 45,
+      "end": 47
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "kind": "class",
+      "name": "Activate",
+      "start": 49,
+      "end": 50
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "kind": "class",
+      "name": "Supplement",
+      "start": 52,
+      "end": 62
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "kind": "method",
+      "name": "changed",
+      "start": 60,
+      "end": 62
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/http.py",
+      "kind": "class",
+      "name": "Comment",
+      "start": 64,
+      "end": 66
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/nlp.py",
+      "kind": "class",
+      "name": "Thresholds",
+      "start": 10,
+      "end": 12
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/nlp.py",
+      "kind": "class",
+      "name": "PolicyResult",
+      "start": 15,
+      "end": 21
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/nlp.py",
+      "kind": "class",
+      "name": "GateResult",
+      "start": 24,
+      "end": 29
+    },
+    {
+      "path": "helpdesk/backend/app/schemas/nlp.py",
+      "kind": "class",
+      "name": "PipelineResult",
+      "start": 32,
+      "end": 39
+    },
+    {
+      "path": "helpdesk/backend/app/services/commands.py",
+      "kind": "function",
+      "name": "lock_resources",
+      "start": 11,
+      "end": 18
+    },
+    {
+      "path": "helpdesk/backend/app/services/commands.py",
+      "kind": "function",
+      "name": "expected",
+      "start": 21,
+      "end": 22
+    },
+    {
+      "path": "helpdesk/backend/app/services/commands.py",
+      "kind": "function",
+      "name": "event",
+      "start": 25,
+      "end": 27
+    },
+    {
+      "path": "helpdesk/backend/app/services/commands.py",
+      "kind": "function",
+      "name": "notify",
+      "start": 30,
+      "end": 33
+    },
+    {
+      "path": "helpdesk/backend/app/services/commands.py",
+      "kind": "function",
+      "name": "execute",
+      "start": 36,
+      "end": 66
+    },
+    {
+      "path": "helpdesk/backend/app/services/resources.py",
+      "kind": "function",
+      "name": "utc",
+      "start": 13,
+      "end": 13
+    },
+    {
+      "path": "helpdesk/backend/app/services/resources.py",
+      "kind": "function",
+      "name": "active_policy",
+      "start": 14,
+      "end": 16
+    },
+    {
+      "path": "helpdesk/backend/app/services/resources.py",
+      "kind": "function",
+      "name": "validate_policy",
+      "start": 18,
+      "end": 26
+    },
+    {
+      "path": "helpdesk/backend/app/services/resources.py",
+      "kind": "function",
+      "name": "workload",
+      "start": 28,
+      "end": 55
+    },
+    {
+      "path": "helpdesk/backend/app/services/resources.py",
+      "kind": "function",
+      "name": "resource_auth",
+      "start": 57,
+      "end": 62
+    },
+    {
+      "path": "helpdesk/backend/app/services/resources.py",
+      "kind": "function",
+      "name": "change_resource",
+      "start": 64,
+      "end": 88
+    },
+    {
+      "path": "helpdesk/backend/app/services/resources.py",
+      "kind": "function",
+      "name": "resource_json",
+      "start": 90,
+      "end": 92
+    },
+    {
+      "path": "helpdesk/backend/app/services/resources.py",
+      "kind": "function",
+      "name": "create_policy",
+      "start": 94,
+      "end": 100
+    },
+    {
+      "path": "helpdesk/backend/app/services/resources.py",
+      "kind": "function",
+      "name": "activate_policy",
+      "start": 102,
+      "end": 112
+    },
+    {
+      "path": "helpdesk/backend/app/services/seed.py",
+      "kind": "function",
+      "name": "canonical_hash",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "path": "helpdesk/backend/app/services/seed.py",
+      "kind": "function",
+      "name": "seed",
+      "start": 15,
+      "end": 56
+    },
+    {
+      "path": "helpdesk/backend/app/services/seed.py",
+      "kind": "function",
+      "name": "ensure",
+      "start": 18,
+      "end": 24
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "analysis_hash",
+      "start": 14,
+      "end": 16
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "preliminary_hint",
+      "start": 18,
+      "end": 23
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "add_analysis_job",
+      "start": 25,
+      "end": 28
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "supervisors",
+      "start": 30,
+      "end": 31
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "open_review",
+      "start": 33,
+      "end": 35
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "public_ticket",
+      "start": 37,
+      "end": 40
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "ticket_view",
+      "start": 42,
+      "end": 50
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "create_ticket",
+      "start": 52,
+      "end": 67
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "supplement_auth",
+      "start": 69,
+      "end": 73
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "supplement",
+      "start": 75,
+      "end": 113
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "comment_auth",
+      "start": 115,
+      "end": 118
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "add_comment",
+      "start": 120,
+      "end": 126
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "comment_page",
+      "start": 128,
+      "end": 133
+    },
+    {
+      "path": "helpdesk/backend/app/services/tickets.py",
+      "kind": "function",
+      "name": "event_page",
+      "start": 135,
+      "end": 142
+    },
+    {
+      "path": "helpdesk/frontend/src/api.ts",
+      "kind": "function",
+      "name": "getHealth",
+      "start": 9,
+      "end": 19
+    },
+    {
+      "path": "helpdesk/frontend/src/App.tsx",
+      "kind": "function",
+      "name": "App",
+      "start": 7,
+      "end": 43
+    }
+  ],
+  "work_symbols": [
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "kind": "function",
+      "name": "tech",
+      "start": 10,
+      "end": 11
+    },
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "kind": "function",
+      "name": "ticket",
+      "start": 12,
+      "end": 12
+    },
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "kind": "function",
+      "name": "capacity",
+      "start": 13,
+      "end": 13
+    },
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "kind": "function",
+      "name": "slots",
+      "start": 14,
+      "end": 14
+    },
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "kind": "function",
+      "name": "eligible",
+      "start": 15,
+      "end": 16
+    },
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "kind": "function",
+      "name": "costs",
+      "start": 17,
+      "end": 21
+    },
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "kind": "function",
+      "name": "metrics",
+      "start": 23,
+      "end": 56
+    },
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "kind": "function",
+      "name": "propose",
+      "start": 58,
+      "end": 127
+    },
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "kind": "function",
+      "name": "controlled",
+      "start": 129,
+      "end": 139
+    },
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "kind": "function",
+      "name": "synthetic",
+      "start": 141,
+      "end": 153
+    },
+    {
+      "path": "work/feasibility-20261017/assignment_experiment.py",
+      "kind": "function",
+      "name": "run",
+      "start": 155,
+      "end": 189
+    },
+    {
+      "path": "work/feasibility-20261017/build_dataset.py",
+      "kind": "function",
+      "name": "build",
+      "start": 144,
+      "end": 191
+    },
+    {
+      "path": "work/feasibility-20261017/build_report.py",
+      "kind": "function",
+      "name": "read",
+      "start": 11,
+      "end": 11
+    },
+    {
+      "path": "work/feasibility-20261017/build_report.py",
+      "kind": "function",
+      "name": "pct",
+      "start": 12,
+      "end": 12
+    },
+    {
+      "path": "work/feasibility-20261017/build_report.py",
+      "kind": "function",
+      "name": "num",
+      "start": 13,
+      "end": 13
+    },
+    {
+      "path": "work/feasibility-20261017/build_report.py",
+      "kind": "function",
+      "name": "table",
+      "start": 14,
+      "end": 15
+    },
+    {
+      "path": "work/feasibility-20261017/build_report.py",
+      "kind": "function",
+      "name": "find",
+      "start": 16,
+      "end": 16
+    },
+    {
+      "path": "work/feasibility-20261017/build_report.py",
+      "kind": "function",
+      "name": "build",
+      "start": 18,
+      "end": 510
+    },
+    {
+      "path": "work/feasibility-20261017/build_report.py",
+      "kind": "function",
+      "name": "writecsv",
+      "start": 478,
+      "end": 482
+    },
+    {
+      "path": "work/feasibility-20261017/edge_verification.py",
+      "kind": "function",
+      "name": "main",
+      "start": 5,
+      "end": 16
+    },
+    {
+      "path": "work/feasibility-20261017/fetch_model.py",
+      "kind": "function",
+      "name": "fetch",
+      "start": 6,
+      "end": 44
+    },
+    {
+      "path": "work/feasibility-20261017/guard_experiment.py",
+      "kind": "function",
+      "name": "dump",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "path": "work/feasibility-20261017/guard_experiment.py",
+      "kind": "function",
+      "name": "late_ids",
+      "start": 9,
+      "end": 16
+    },
+    {
+      "path": "work/feasibility-20261017/guard_experiment.py",
+      "kind": "function",
+      "name": "guarded",
+      "start": 18,
+      "end": 40
+    },
+    {
+      "path": "work/feasibility-20261017/guard_experiment.py",
+      "kind": "function",
+      "name": "main",
+      "start": 42,
+      "end": 63
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "kind": "function",
+      "name": "dump",
+      "start": 12,
+      "end": 13
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "kind": "class",
+      "name": "Encoder",
+      "start": 15,
+      "end": 44
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "kind": "method",
+      "name": "__init__",
+      "start": 16,
+      "end": 24
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "kind": "method",
+      "name": "lengths",
+      "start": 25,
+      "end": 29
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "kind": "method",
+      "name": "encode",
+      "start": 30,
+      "end": 44
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "kind": "function",
+      "name": "skill",
+      "start": 46,
+      "end": 55
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "kind": "function",
+      "name": "input_flags",
+      "start": 57,
+      "end": 66
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "kind": "function",
+      "name": "macro_f1",
+      "start": 68,
+      "end": 75
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "kind": "function",
+      "name": "evaluate",
+      "start": 77,
+      "end": 89
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "kind": "function",
+      "name": "run",
+      "start": 91,
+      "end": 157
+    },
+    {
+      "path": "work/feasibility-20261017/nlp_experiment.py",
+      "kind": "function",
+      "name": "predict",
+      "start": 108,
+      "end": 117
+    },
+    {
+      "path": "work/feasibility-20261017/pipeline_and_verify.py",
+      "kind": "function",
+      "name": "read",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "path": "work/feasibility-20261017/pipeline_and_verify.py",
+      "kind": "function",
+      "name": "dump",
+      "start": 9,
+      "end": 9
+    },
+    {
+      "path": "work/feasibility-20261017/pipeline_and_verify.py",
+      "kind": "function",
+      "name": "exact_check",
+      "start": 11,
+      "end": 46
+    },
+    {
+      "path": "work/feasibility-20261017/pipeline_and_verify.py",
+      "kind": "function",
+      "name": "objective",
+      "start": 19,
+      "end": 26
+    },
+    {
+      "path": "work/feasibility-20261017/pipeline_and_verify.py",
+      "kind": "function",
+      "name": "resource_pool",
+      "start": 48,
+      "end": 55
+    },
+    {
+      "path": "work/feasibility-20261017/pipeline_and_verify.py",
+      "kind": "function",
+      "name": "pipeline",
+      "start": 57,
+      "end": 88
+    },
+    {
+      "path": "work/feasibility-20261017/pipeline_and_verify.py",
+      "kind": "function",
+      "name": "main",
+      "start": 90,
+      "end": 110
+    },
+    {
+      "path": "work/feasibility-20261017/queue_candidate_experiment.py",
+      "kind": "function",
+      "name": "main",
+      "start": 7,
+      "end": 30
+    },
+    {
+      "path": "work/or-tools-learning-20261017/build_material.py",
+      "kind": "function",
+      "name": "main",
+      "start": 176,
+      "end": 322
+    },
+    {
+      "path": "work/or-tools-learning-20261017/export_pack.py",
+      "kind": "function",
+      "name": "main",
+      "start": 11,
+      "end": 35
+    },
+    {
+      "path": "work/or-tools-learning-20261017/finalize_local.py",
+      "kind": "function",
+      "name": "read",
+      "start": 11,
+      "end": 12
+    },
+    {
+      "path": "work/or-tools-learning-20261017/finalize_local.py",
+      "kind": "function",
+      "name": "main",
+      "start": 14,
+      "end": 112
+    }
+  ]
+}

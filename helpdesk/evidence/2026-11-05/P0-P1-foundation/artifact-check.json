@@ -1,0 +1,221 @@
+{
+  "evidence_id": "FOUNDATION-20261105-v1",
+  "checked_at": "2026-11-05T09:09:49.762878+00:00",
+  "result": "PASS",
+  "retained_done": {
+    "P0-02": {
+      "historical_result": "PASS",
+      "source_and_lock_files_checked": 3,
+      "mismatches": []
+    },
+    "P0-03": {
+      "historical_result": "PASS",
+      "source_and_lock_files_checked": 13,
+      "mismatches": []
+    },
+    "P2-01": {
+      "historical_result": "PASS",
+      "files_checked": 4,
+      "encoder_rerun": false
+    },
+    "P0-01": {
+      "inventory_present": true,
+      "historical_result": true
+    }
+  },
+  "reference_changes_this_stage": [
+    "research\\10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md"
+  ],
+  "dataset_samples": 200,
+  "incident_groups": 100,
+  "split_counts": {
+    "dev": 100,
+    "test": 60,
+    "validation": 40
+  },
+  "group_family_overlap": {
+    "dev:validation:incident_group_id": 0,
+    "dev:validation:family_id": 0,
+    "dev:test:incident_group_id": 0,
+    "dev:test:family_id": 0,
+    "validation:test:incident_group_id": 0,
+    "validation:test:family_id": 0
+  },
+  "normalized_exact_cross_split_overlap": 0,
+  "exact_pilot_description_overlap": 0,
+  "near_duplicate_screen": {
+    "method": "token-set Jaccard >= 0.65 across splits",
+    "candidate_pairs": [],
+    "limit": "lexical screen only; does not prove absence of all semantic similarity"
+  },
+  "reference_counts": {
+    "NETWORK": 10,
+    "HARDWARE": 10,
+    "SOFTWARE": 10,
+    "ACCOUNT_ACCESS": 10,
+    "EMAIL_COLLAB": 10
+  },
+  "holdout": {
+    "label_hash_matches_lock": true,
+    "labels_opened_by_this_audit": false,
+    "predictions_or_metrics_computed": false
+  },
+  "scenario_checks": [
+    {
+      "scenario_id": "F-S01-normal",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S01-existing-fixed",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S02-rare-skill",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S03-priority-capacity",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S04-one-no-skill",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S04-no-resources",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S05-off-shift",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S05-leave-unavailable",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-minutes-short",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-slots-full",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S06-near-deadline",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S06-breached-no-skill",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S07-information-review",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S07-resource-retry",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S08-critical",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S09-unable-owner-kept",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S09-reassign-reject",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S10-stale-version",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S10-idempotency",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S10-shift-expires",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S11-existing-overload",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S11-waiting-reservation",
+      "check": "schema_plus_tiny_fixture_arithmetic",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S12-reopen-no-capacity",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    },
+    {
+      "scenario_id": "F-S12-reopen-resume",
+      "check": "schema_and_expected_contract_only",
+      "result": "PASS",
+      "not_application_acceptance": true
+    }
+  ],
+  "all_S01_to_S12_covered": true,
+  "not_run": [
+    "environment installation/smoke",
+    "encoder/inference",
+    "reference embeddings or ranking",
+    "rule/gate",
+    "solver",
+    "API commands",
+    "DB writes or migration"
+  ],
+  "preserved_sources_count": 0,
+  "manifest_sha256": "2a69a1dbf174933d1effdc3cad3852c82eab4093e6f8f758ed07d573913e7107"
+}

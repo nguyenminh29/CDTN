@@ -1,0 +1,55 @@
+ENV-20261105-v1 | P0-02 | Windows x64 | 2026-11-05 (Asia/Barnaul)
+Python: 3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]
+Venv executable: C:\Users\AD\.codex\.chatgpt-projects\g-p-6ac071b07cb88191927555708c8dd823\helpdesk\.venv\Scripts\python.exe
+Node: v24.22.2
+npm: 11.19.1
+MySQL CONNECTED SERVER: 8.4.13; 127.0.0.1:3307
+Database: helpdesk_dev; account: helpdesk_app@127.0.0.1; tables: []
+Default engine: InnoDB; charset: utf8mb4; collation: utf8mb4_0900_ai_ci
+Session timezone: +00:00; isolation: REPEATABLE-READ
+Secrets: private .local/*.json only; omitted from evidence and lockfiles.
+Existing MySQL80/Node22 left in place. Legacy Helpdesk DB remains unaudited.
+
+BACKEND IMPORTED PACKAGES:
+fastapi==0.162.0
+uvicorn==0.54.0
+pydantic==2.14.2
+pydantic-settings==2.16.2
+SQLAlchemy==2.1.8
+PyMySQL==1.2.3
+alembic==1.20.1
+sentence-transformers==5.7.0
+transformers==4.57.6
+torch==2.15.0+cpu
+numpy==2.5.4
+ortools==9.15.6755
+PyJWT==2.15.1
+pwdlib==0.3.1
+argon2-cffi==25.1.0
+pytest==9.2.0
+httpx==0.28.1
+scikit-learn==1.9.1
+
+FRONTEND BUILD PACKAGES:
+antd==5.29.3
+react==19.3.1
+react-dom==19.3.1
+react-router-dom==7.18.5
+@types/react==19.3.0
+@types/react-dom==19.3.0
+typescript==5.9.3
+vite==7.3.7
+
+VERIFIED:
+pip check: PASS
+TypeScript + Vite build (React / Router / Ant Design fixture): PASS
+FastAPI / HTTPX + Pydantic / settings + Argon2 + JWT fixture: PASS
+SQLAlchemy / PyMySQL: SELECT server metadata, temporary InnoDB UTF-8 roundtrip + rollback: PASS
+Project DB graceful SHUTDOWN / restart / app reconnect without init SQL: PASS
+CP-SAT: OPTIMAL; objective=12.0; assignments=[[0, 1], [1, 0]]
+MiniLM: torch CPU / offline; revision=e8f8c211226b894fcb81acc59f3b34ba3efd5f42; shape=[3, 384]; max_seq_length=128
+Model process load=1.366s; first encode=0.061s; warm batch encode=0.027s
+Timing: one environment smoke run; not a cold disk benchmark, quality evaluation or final experiment.
+
+BOUNDARY: No business schema, app API/UI, worker, contracts or policy implemented.
+P0-03 / P2-01 / P3 / P4-01 and G0 are NOT accepted by these smoke checks.

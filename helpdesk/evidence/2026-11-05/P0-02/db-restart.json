@@ -1,0 +1,27 @@
+{
+  "server_version": "8.4.13",
+  "port": 3307,
+  "datadir": "D:\\CodexData\\.chatgpt-projects\\g-p-6ac071b07cb88191927555708c8dd823\\helpdesk\\.local\\mysql-data\\",
+  "db": "helpdesk_dev",
+  "account": "helpdesk_app@127.0.0.1",
+  "server_charset": "utf8mb4",
+  "server_collation": "utf8mb4_0900_ai_ci",
+  "session_timezone": "+00:00",
+  "default_engine": "InnoDB",
+  "isolation_level": "REPEATABLE-READ",
+  "bind_address": "127.0.0.1",
+  "schema": {
+    "charset": "utf8mb4",
+    "collation": "utf8mb4_0900_ai_ci"
+  },
+  "grants": [
+    "GRANT USAGE ON *.* TO `helpdesk_app`@`127.0.0.1`",
+    "GRANT ALL PRIVILEGES ON `helpdesk_dev`.* TO `helpdesk_app`@`127.0.0.1`"
+  ],
+  "tables_before": [],
+  "status": "PASS",
+  "unicode_roundtrip": true,
+  "rollback_verified": true,
+  "tables_after": [],
+  "scope": "connectivity + temporary InnoDB table only; not schema/concurrency acceptance"
+}

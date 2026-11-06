@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "checks": {
+    "P4_original_artifacts": {
+      "checked": 65,
+      "mismatches": []
+    },
+    "synced_sources": {
+      "checked": 0,
+      "mismatches": []
+    },
+    "engine_source": {
+      "checked": 7,
+      "mismatches": []
+    },
+    "locked_configuration": {
+      "checked": 5,
+      "mismatches": []
+    },
+    "holdout_hashes_only": {
+      "checked": 3,
+      "mismatches": []
+    },
+    "artifact_manifest_binding": {
+      "matches": true
+    }
+  }
+}

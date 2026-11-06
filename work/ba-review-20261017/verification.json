@@ -1,0 +1,143 @@
+{
+  "date": "2026-10-17",
+  "changedExistingFiles": [
+    "research\\00_Muc_luc_va_Doi_chieu_BM02.md",
+    "research\\01_Nghiep_vu_Use_Case_UI_UX.md",
+    "research\\02_Kien_truc_Du_lieu_API.md",
+    "research\\05_Kiem_thu_Thuc_nghiem_Tien_do.md",
+    "research\\README.md",
+    "research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\summary_all.json",
+    "research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\10_deadline_theo_hang_doi\\lab.py"
+  ],
+  "newDeliverable": "research/09_Thiet_ke_Ky_thuat_Chi_tiet_PoC.md",
+  "checks": {
+    "baSections": true,
+    "businessProblems": true,
+    "businessGoals": true,
+    "baFindings": true,
+    "technicalSections": true,
+    "acceptanceCases": true,
+    "newLocalLinksValid": true,
+    "codeFencesBalanced": true,
+    "noUnicodeReplacement": true,
+    "coreNlpEngineAndExcluded07Unchanged": true
+  },
+  "knownPreexistingMissingSourceLinks": [
+    {
+      "File": "00_Muc_luc_va_Doi_chieu_BM02.md",
+      "Target": "06_BM02_Nguyen_van_Doi_chieu.md"
+    },
+    {
+      "File": "01_Nghiep_vu_Use_Case_UI_UX.md",
+      "Target": "06_BM02_Nguyen_van_Doi_chieu.md"
+    },
+    {
+      "File": "02_Kien_truc_Du_lieu_API.md",
+      "Target": "06_BM02_Nguyen_van_Doi_chieu.md"
+    },
+    {
+      "File": "03_NLP_Service.md",
+      "Target": "06_BM02_Nguyen_van_Doi_chieu.md"
+    },
+    {
+      "File": "04_Assignment_Engine_OR_Tools.md",
+      "Target": "06_BM02_Nguyen_van_Doi_chieu.md"
+    },
+    {
+      "File": "05_Kiem_thu_Thuc_nghiem_Tien_do.md",
+      "Target": "06_BM02_Nguyen_van_Doi_chieu.md"
+    }
+  ],
+  "protectedReferenceFilesChecked": 29,
+  "sourcesFileCount": 0,
+  "verificationScope": "Document consistency and file integrity only; no application/runtime tests performed.",
+  "filesEditedByThisTask": [
+    "research\\00_Muc_luc_va_Doi_chieu_BM02.md",
+    "research\\01_Nghiep_vu_Use_Case_UI_UX.md",
+    "research\\02_Kien_truc_Du_lieu_API.md",
+    "research\\05_Kiem_thu_Thuc_nghiem_Tien_do.md",
+    "research\\README.md"
+  ],
+  "observedChangesOutsideThisTasksEdits": [
+    "research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\ket_qua\\summary_all.json",
+    "research\\08_OR_Tools_Hoc_tu_goc_va_Lab_nho\\labs\\10_deadline_theo_hang_doi\\lab.py"
+  ],
+  "concurrentChangeReview": "Lab 10 and its summary changed outside this tasks edit operations. Re-read current lab: it still marks the deadline constraint CHO DUYET. No lab content was reverted or adopted as an approved requirement.",
+  "requirementAudit": [
+    {
+      "Requirement": "Đọc và phân tích nghiệp vụ research/01",
+      "File": "research/01_Nghiep_vu_Use_Case_UI_UX.md",
+      "Anchor": "## 2A.",
+      "Evidence": "Phát biểu vấn đề; bảng BP-01–05; AS-IS giả định và quy trình đích; mục tiêu BG-01–05; tám nhận xét BA có phân biệt điểm đã đúng.",
+      "Line": 17,
+      "Status": "Verified as documentation deliverable; application behavior remains proposed."
+    },
+    {
+      "Requirement": "Làm chặt nghiệp vụ và nêu cải thiện có căn cứ",
+      "File": "research/01_Nghiep_vu_Use_Case_UI_UX.md",
+      "Anchor": "### 5.4.",
+      "Evidence": "Phân loại blocker với review nguồn lực; request-info trước/sau giao; pending reopen cần estimate dương từ IT; không reset SLA hoặc mất owner.",
+      "Line": 328,
+      "Status": "Verified as documentation deliverable; application behavior remains proposed."
+    },
+    {
+      "Requirement": "Bám sát các file còn lại và bỏ qua file 07",
+      "File": "research/00_Muc_luc_va_Doi_chieu_BM02.md",
+      "Anchor": "**Bổ sung chỉ dẫn",
+      "Evidence": "Đối chiếu 00–05; 02 và 05 đã đồng bộ; hash 03/04/07 giữ nguyên. Lab 10 vẫn ghi CHỜ DUYỆT, không nhập deadline constraint mới.",
+      "Line": 13,
+      "Status": "Verified as documentation deliverable; application behavior remains proposed."
+    },
+    {
+      "Requirement": "Đề nghị công nghệ phù hợp và thiết kế đủ triển khai PoC",
+      "File": "research/09_Thiet_ke_Ky_thuat_Chi_tiet_PoC.md",
+      "Anchor": "## 2.",
+      "Evidence": "Stack có lý do và nguồn chính thức; deployment, modules, DTO/version, trạng thái, NLP, solver, DB, transaction, worker config, API, UI, SLA và lộ trình nghiệm thu.",
+      "Line": 16,
+      "Status": "Verified as documentation deliverable; application behavior remains proposed."
+    },
+    {
+      "Requirement": "Giữ phạm vi công nghệ, không yêu cầu Clean Architecture hoặc hệ phân tán",
+      "File": "research/09_Thiet_ke_Ky_thuat_Chi_tiet_PoC.md",
+      "Anchor": "Giữ một bộ phận IT",
+      "Evidence": "FastAPI/React/MySQL/NLP local/CP-SAT; một API và một worker cùng ứng dụng; giữ objective/ràng buộc hiện có, không LLM/RAG/fine-tune/vector DB/lập lịch nhiều ca.",
+      "Line": 14,
+      "Status": "Verified as documentation deliverable; application behavior remains proposed."
+    },
+    {
+      "Requirement": "Kiểm chứng giải pháp, không dựng số liệu hiệu quả",
+      "File": "research/05_Kiem_thu_Thuc_nghiem_Tien_do.md",
+      "Anchor": "| AT-24",
+      "Evidence": "Giữ ba tầng đánh giá và bốn baseline; AT-24–29 bổ sung theo quyết định BA; tất cả là kế hoạch, chưa gắn nhãn pass của ứng dụng.",
+      "Line": 212,
+      "Status": "Verified as documentation deliverable; application behavior remains proposed."
+    }
+  ],
+  "finalDeliverableHashes": [
+    {
+      "Path": "research/00_Muc_luc_va_Doi_chieu_BM02.md",
+      "Hash": "1C98537E55F35EC7DD325134CCAA10E73AEE32ABB8B65B78B04651F7C8BDD830"
+    },
+    {
+      "Path": "research/01_Nghiep_vu_Use_Case_UI_UX.md",
+      "Hash": "C6D25F8A36E6A67343EAB824297D2E3375AB08DAEDAF89C71A3EDFC31A32F066"
+    },
+    {
+      "Path": "research/02_Kien_truc_Du_lieu_API.md",
+      "Hash": "96292A7993E82CCDCD7FD9A61AAB5C34601D730E27A42298489B61EBF9B969E5"
+    },
+    {
+      "Path": "research/05_Kiem_thu_Thuc_nghiem_Tien_do.md",
+      "Hash": "4A4C193F4A915DDF3D5736F11816E7D36AA3E321824D23989207E6C864FC123E"
+    },
+    {
+      "Path": "research/README.md",
+      "Hash": "CDEF8732F330415C0B05AEB968044F2B7FB88A0924C74752A51EEE09E117DC95"
+    },
+    {
+      "Path": "research/09_Thiet_ke_Ky_thuat_Chi_tiet_PoC.md",
+      "Hash": "52CF46BCD4CD3F9E3233D1FEB0E8B377E2E60EA9AF9B16BF6DCE22FD308F821F"
+    }
+  ],
+  "auditOutcome": "Complete for requested BA analysis and technical proposal. No claim of implementation, benchmark, enterprise survey or approval. Existing missing source 06 is disclosed."
+}

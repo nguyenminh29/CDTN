@@ -1,0 +1,12 @@
+.venv/
+.runtime/
+.local/
+/models/
+**/node_modules/
+**/.smoke-dist/
+**/__pycache__/
+.pytest_cache/
+**/dist/
+.env
+.env.*
+!.env.example

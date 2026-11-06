@@ -1,0 +1,27 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- D:\CodexData\.chatgpt-projects\g-p-6ac071b07cb88191927555708c8dd823\helpdesk\.venv\Scripts\python.exe
+rootdir: D:\CodexData\.chatgpt-projects\g-p-6ac071b07cb88191927555708c8dd823\helpdesk
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 17 items
+
+tests/test_health.py::test_unavailable_database_does_not_break_liveness[None-unconfigured] PASSED [  5%]
+tests/test_health.py::test_unavailable_database_does_not_break_liveness[{invalid-unconfigured] PASSED [ 11%]
+tests/test_health.py::test_unavailable_database_does_not_break_liveness[configuration2-down] PASSED [ 17%]
+tests/test_health.py::test_cors_only_allows_configured_origin PASSED     [ 23%]
+tests/test_health.py::test_cors_rejects_non_origin_values[*] PASSED      [ 29%]
+tests/test_health.py::test_cors_rejects_non_origin_values[https://example.com/path] PASSED [ 35%]
+tests/test_health.py::test_config_path_is_relative_to_app_not_shell PASSED [ 41%]
+tests/test_nlp_encoder.py::test_api_import_keeps_heavy_model_libraries_unloaded PASSED [ 47%]
+tests/test_nlp_encoder.py::test_missing_cache_fails_without_download PASSED [ 52%]
+tests/test_nlp_encoder.py::test_modified_cache_is_rejected_before_model_load PASSED [ 58%]
+tests/test_nlp_encoder.py::test_real_vietnamese_encoding_is_normalized_and_repeatable PASSED [ 64%]
+tests/test_nlp_encoder.py::test_exact_sequence_limit_and_overflow_use_actual_tokenizer PASSED [ 70%]
+tests/test_nlp_encoder.py::test_invalid_input_is_rejected[texts0] PASSED [ 76%]
+tests/test_nlp_encoder.py::test_invalid_input_is_rejected[plain string] PASSED [ 82%]
+tests/test_nlp_encoder.py::test_invalid_input_is_rejected[texts2] PASSED [ 88%]
+tests/test_nlp_encoder.py::test_invalid_input_is_rejected[texts3] PASSED [ 94%]
+tests/test_nlp_encoder.py::test_invalid_input_is_rejected[texts4] PASSED [100%]
+
+============================= 17 passed in 19.21s =============================

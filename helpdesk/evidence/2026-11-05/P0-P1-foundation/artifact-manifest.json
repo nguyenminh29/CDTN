@@ -1,0 +1,192 @@
+[
+  {
+    "path": "helpdesk\\backend\\app\\schemas\\__init__.py",
+    "bytes": 84,
+    "sha256": "07acec70409eb45959a62cb060d48b33f9966d0b6d2089d91ff086f39af1d3f2"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\schemas\\configuration.py",
+    "bytes": 4821,
+    "sha256": "061c069bc88d21f6587badb80a104e7904c85760d01863d7d9ca0b15bf4ff90c"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\schemas\\contracts.py",
+    "bytes": 14955,
+    "sha256": "03e7fac5a174872cb298c229f55d422054b6ef183bcc174026dc8f886569e1e3"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\schemas\\dataset.py",
+    "bytes": 2964,
+    "sha256": "ca16920a06ab44a65c5eb0f5693b9abef6545038afddeae235fbc006448680b4"
+  },
+  {
+    "path": "helpdesk\\backend\\app\\schemas\\enums.py",
+    "bytes": 3461,
+    "sha256": "1e2cacde056ef90e0ce4d2b4f5431048a3e2a5e66b22ace568d8ed7ad5681b40"
+  },
+  {
+    "path": "helpdesk\\configs\\config-lock-v1.json",
+    "bytes": 778,
+    "sha256": "0fb42eb3067a2dcebbe2d85e06569f042f5699e9371d2982fe78e9665853b1f3"
+  },
+  {
+    "path": "helpdesk\\configs\\contracts-v1.schema.json",
+    "bytes": 154860,
+    "sha256": "fbf34bc06a72c442a1f87942d5945697f0c5f469079c8e316e43c3b4f8e678fd"
+  },
+  {
+    "path": "helpdesk\\configs\\policy-v1.json",
+    "bytes": 6923,
+    "sha256": "c68d22e49c76c9a9adbacdcc275f461c468806387ed7b205b29d264cedb29aa9"
+  },
+  {
+    "path": "helpdesk\\configs\\references-v1.json",
+    "bytes": 20620,
+    "sha256": "d135cc094092c2137ce8b8fc6dd043d4e6975d0364dcd2eaad9ac74cc13bc523"
+  },
+  {
+    "path": "helpdesk\\configs\\resources-v1.json",
+    "bytes": 5082,
+    "sha256": "b543b695a95e82e79b6f1c28468cf11044309a23bc75bc7b705bd382e67b9e15"
+  },
+  {
+    "path": "helpdesk\\configs\\taxonomy-v1.json",
+    "bytes": 1678,
+    "sha256": "ac1aef6d1fa237567339f38793f62f3634ad7843ac51c8d839c640defcb459d6"
+  },
+  {
+    "path": "helpdesk\\datasets\\foundation-v1\\dev\\inputs.jsonl",
+    "bytes": 43468,
+    "sha256": "71206ef31d601196c021441866f6dcdeb3c11fd22d435c92c983f664c9247a04"
+  },
+  {
+    "path": "helpdesk\\datasets\\foundation-v1\\dev\\labels.jsonl",
+    "bytes": 73026,
+    "sha256": "83e6e4147bafce02f8de020a6eba596d217eadffc128ee977e792add3a1e4b13"
+  },
+  {
+    "path": "helpdesk\\datasets\\foundation-v1\\manifest.json",
+    "bytes": 4263,
+    "sha256": "2a69a1dbf174933d1effdc3cad3852c82eab4093e6f8f758ed07d573913e7107"
+  },
+  {
+    "path": "helpdesk\\datasets\\foundation-v1\\README.md",
+    "bytes": 3038,
+    "sha256": "8cd617ca92c397af0ac2bd464968d3f832a9b29071164dc269b1b57ad2440aec"
+  },
+  {
+    "path": "helpdesk\\datasets\\foundation-v1\\test\\inputs.jsonl",
+    "bytes": 26675,
+    "sha256": "ffa231a20051e64e3a03c68c5c9c5d9516a227425c74c0e0ab8534247db52225"
+  },
+  {
+    "path": "helpdesk\\datasets\\foundation-v1\\test\\label-lock.json",
+    "bytes": 455,
+    "sha256": "b10d17de742a4c12eb43068064aa05106f837ce8e7ab15ad2d1d6b368b886f5f"
+  },
+  {
+    "path": "helpdesk\\datasets\\foundation-v1\\test\\labels.locked.jsonl",
+    "bytes": 44134,
+    "sha256": "f4d7f2e98ee7bb49f3f914acc0bf98ebd85feebc7f841a9c3781fc541c4cdf53"
+  },
+  {
+    "path": "helpdesk\\datasets\\foundation-v1\\validation\\inputs.jsonl",
+    "bytes": 30293,
+    "sha256": "5c738b38ac8b4811b831a421ffb90008c9c02e2119ec33e2b95ccd88afbe2953"
+  },
+  {
+    "path": "helpdesk\\datasets\\foundation-v1\\validation\\labels.jsonl",
+    "bytes": 29056,
+    "sha256": "0945375ed08e9fad43fc47123b24ae0bac4ad7b2c45849458295a784c402e116"
+  },
+  {
+    "path": "helpdesk\\datasets\\scenarios-v1\\README.md",
+    "bytes": 1692,
+    "sha256": "80836f96ce48c8ce6bc0c6b692baac6847a85098f4018bc18092a8f7c1cd84b0"
+  },
+  {
+    "path": "helpdesk\\datasets\\scenarios-v1\\scenarios.json",
+    "bytes": 112493,
+    "sha256": "3a59d59282320b0346df43d3cac1c3a3472ba550ec5b62dff0a4e5a52e67260e"
+  },
+  {
+    "path": "helpdesk\\docs\\implementation\\annotation-rubric.md",
+    "bytes": 5085,
+    "sha256": "40d79e338effc7f1e82ef47fe032c1adb3cafb00dcc2a3864082f040e556079a"
+  },
+  {
+    "path": "helpdesk\\docs\\implementation\\contracts.md",
+    "bytes": 9255,
+    "sha256": "98b801e57db423ccb633438eea42e70bd16944978cb4e9d6cbbbcfb0a9980b73"
+  },
+  {
+    "path": "helpdesk\\docs\\implementation\\policy-seed.md",
+    "bytes": 3807,
+    "sha256": "2a4c3587e2444c2c412d9adb72c085fc23766b42c2580b44a1aac67058b294c7"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P0-P1-foundation\\artifact-check.json",
+    "bytes": 6461,
+    "sha256": "643d5eab17263710962dc4fdcde005be84d9826507d47754712a467f2b62c8d1"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P0-P1-foundation\\before-hashes.json",
+    "bytes": 13377,
+    "sha256": "78c4ecac21aab5007a85ded77612640aee7f9548c26c05782a9987cdc1a6922b"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P0-P1-foundation\\pytest.log",
+    "bytes": 101,
+    "sha256": "0d0bff9a1520fd42175a9214e0dacf31a52e85ab34e9a6426330a3077116f90b"
+  },
+  {
+    "path": "helpdesk\\evidence\\2026-11-05\\P0-P1-foundation\\retained-done-check.json",
+    "bytes": 309,
+    "sha256": "290de29d3671e1272d24256bb098ed0fb463fc070ebb9c83ca5af7f046001826"
+  },
+  {
+    "path": "helpdesk\\scripts\\finalize-foundation-evidence.py",
+    "bytes": 6280,
+    "sha256": "1e0abb7766044741e692ee4b17faf1347e99900d7ed1d633f397128513a041a1"
+  },
+  {
+    "path": "helpdesk\\scripts\\foundation_common.py",
+    "bytes": 1014,
+    "sha256": "5faddf5edac1940480e4b04fad780beb7005d59c9d8eeb46f4e947cd9c808da8"
+  },
+  {
+    "path": "helpdesk\\scripts\\foundation_dataset_source.py",
+    "bytes": 30942,
+    "sha256": "5c1c9b4ba150ae6b0a5ff2f70a134bc6481c5fe078307206421e1cec8449f198"
+  },
+  {
+    "path": "helpdesk\\scripts\\prepare-foundation-config.py",
+    "bytes": 7234,
+    "sha256": "fa19385bf5da5d5071afa4cce0599e315798681b663f688088e6f306174be3ba"
+  },
+  {
+    "path": "helpdesk\\scripts\\prepare-foundation-data.py",
+    "bytes": 9110,
+    "sha256": "0a4aded8bcf4db2425e4d9ca618d323568d5c0b17fc223dbb8a2f932d4207340"
+  },
+  {
+    "path": "helpdesk\\scripts\\prepare-foundation-scenarios.py",
+    "bytes": 11977,
+    "sha256": "cb1f6db75e330bd7a1269f10cf8da93b2c23a271f34be692151aba768c3e1a7c"
+  },
+  {
+    "path": "helpdesk\\scripts\\verify-foundation.py",
+    "bytes": 12057,
+    "sha256": "d51e43f42fbecf2693bc7bf3a7c6915835c71649fa082238f1cb8b8b2a5b48bf"
+  },
+  {
+    "path": "helpdesk\\tests\\test_foundation_contracts.py",
+    "bytes": 6695,
+    "sha256": "ec3215f8038e215b566a32b2f25cd57b50cf87abdf135f4aa37f4c0bee0c4c1b"
+  },
+  {
+    "path": "research\\10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md",
+    "bytes": 81659,
+    "sha256": "577fed4424dd11e5ad07d8086a7723cecaa44effe96eee23722c5ec4e5bc08b5"
+  }
+]

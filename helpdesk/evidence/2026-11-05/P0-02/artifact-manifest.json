@@ -1,0 +1,177 @@
+[
+  {
+    "path": "helpdesk/.gitignore",
+    "bytes": 123,
+    "sha256": "385b84883fc7278c4580ff8fec4f48fbcfb3dddd4ff5b0b586e6ac2be1f3f6e0"
+  },
+  {
+    "path": "helpdesk/backend/requirements.in",
+    "bytes": 459,
+    "sha256": "589e2ba740a6dfd16e6cc765711e20bc854b73449856d18a123cbfae84c0e650"
+  },
+  {
+    "path": "helpdesk/backend/requirements.lock.txt",
+    "bytes": 1524,
+    "sha256": "c25c2d9cc3d3bfde6fd9e6180aaa864ab3d2238dc9d8c4d2ef07612dccc0a967"
+  },
+  {
+    "path": "helpdesk/docs/implementation/environment.md",
+    "bytes": 10020,
+    "sha256": "9f5a851a2a6c070c05464cb421808328f8fd58cb61ae880723f7f67815a6b1f1"
+  },
+  {
+    "path": "helpdesk/environment.txt",
+    "bytes": 2106,
+    "sha256": "fc4306cdaa91474dc3fe44339c5bc5df672dc1b78467ad6db2748c750602c733"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/db-reconnect-after-fix.json",
+    "bytes": 916,
+    "sha256": "893da6157b44ddbbe025284777c327c33b8f447d142a1af725f39f9fd12bd2f6"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/db-restart.json",
+    "bytes": 916,
+    "sha256": "893da6157b44ddbbe025284777c327c33b8f447d142a1af725f39f9fd12bd2f6"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/frontend-build.log",
+    "bytes": 111533,
+    "sha256": "ceb47d8a96199133fcb938bc5cb42962d9c14538afa45c39b6326d55f626091a"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/host-observation.json",
+    "bytes": 731,
+    "sha256": "e6cb5b981a70811a8d32711cb6a504b3d962b8d66ad97b3a0ab8d5d7c2c6c953"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/model-cache.json",
+    "bytes": 2546,
+    "sha256": "b899cdb14387e89dc3aa102a3a4761d6e39d54db6ae0af82ee17373f474a0ff5"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/model-download.log",
+    "bytes": 443,
+    "sha256": "6daff28effd521ddae3fd0cab749d7687d12a94ff364cef3e1c1422b7d0de651"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/npm-install.log",
+    "bytes": 501,
+    "sha256": "13b41c6eda8ee503bac6196cfa92d4a1e3c14e036a7296be0fdd136efecd9c37"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/pip-check.txt",
+    "bytes": 31,
+    "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/pip-install-report.json",
+    "bytes": 885879,
+    "sha256": "fef6605a7dbfcfc5e1d5873b860b37135ae079e29cc75bff69d02088bf7560c2"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/pip-install.log",
+    "bytes": 19433,
+    "sha256": "e62fc786a1f5ff4921ce59a367bd272ba023a44691ba1c49dabd77ff60cabee3"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/reference-hashes-before.json",
+    "bytes": 16784,
+    "sha256": "03583370d0fb01e3fc8b156c3dbc2c3b8e5373c038900feeaa4946d69859298f"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/runtime-downloads.json",
+    "bytes": 689,
+    "sha256": "5ed69f9e35f25a1f69ff561914162120bfe2be78b923e031d01a79e71a4c9c8a"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/smoke-results.json",
+    "bytes": 3636,
+    "sha256": "2fcb66550595dbc6c5ba1e53437c4dcd36ce17ecbbcf8a0c66d10ea5b5dc1c02"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/smoke.log",
+    "bytes": 368,
+    "sha256": "f0ca317f80cfaa9cdec52bcc27b258370ab086d232debd5043da072b76e34b83"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/verify_delivery.py",
+    "bytes": 5779,
+    "sha256": "473200a63aaf2ac6fbb16e722309d85146bfe6b384d60c56ca746945d1491494"
+  },
+  {
+    "path": "helpdesk/frontend/.node-version",
+    "bytes": 8,
+    "sha256": "9185b9f67843cabfa8054f65ce47ce0b52036b0bfe07ae5a6b834d97cc127140"
+  },
+  {
+    "path": "helpdesk/frontend/environment-smoke/index.html",
+    "bytes": 195,
+    "sha256": "031ca4da99eb938c7e3f2702644e3aff052bb59a4d786cac658f53b7977bbf0a"
+  },
+  {
+    "path": "helpdesk/frontend/environment-smoke/main.tsx",
+    "bytes": 445,
+    "sha256": "739600eb71fe2547e924c42512446dc553bbfe01039dd58851a15c9beacbe7d2"
+  },
+  {
+    "path": "helpdesk/frontend/environment-smoke/tsconfig.json",
+    "bytes": 305,
+    "sha256": "8c9c15df74a23a27eb912588c96460137742ad919187e38dd0758cb19b188482"
+  },
+  {
+    "path": "helpdesk/frontend/package-lock.json",
+    "bytes": 76070,
+    "sha256": "ba444c753cb07477dd52b0dab9a3285eab8a97d6378379c96df51d0ed34ab298"
+  },
+  {
+    "path": "helpdesk/frontend/package.json",
+    "bytes": 553,
+    "sha256": "af4d3f0a9f73fb5f2c61754ed459a8c58f531ac40ab788e4c6a38066e884ed8d"
+  },
+  {
+    "path": "helpdesk/frontend/scripts/build-environment.mjs",
+    "bytes": 464,
+    "sha256": "6f73514ffa58d91f3b8033e33b97a3b8456e0e25f029fce76bf7c3e064df334e"
+  },
+  {
+    "path": "helpdesk/scripts/cache-smoke-model.py",
+    "bytes": 2141,
+    "sha256": "6be66d31f3bfe62883ed2bcbaed418fa9290b49cac8f7a3eb1dd06618ae4a070"
+  },
+  {
+    "path": "helpdesk/scripts/download-runtimes.ps1",
+    "bytes": 2125,
+    "sha256": "0401c802f5a55c73914d9ec1665445666234c6e9927628a358643e2531f74f5e"
+  },
+  {
+    "path": "helpdesk/scripts/finalize-environment.py",
+    "bytes": 4062,
+    "sha256": "02941823c54c3827ee694dd75763a0b23de03305b0e15b7c5b11bf00f1b3b63b"
+  },
+  {
+    "path": "helpdesk/scripts/prepare-local-db.py",
+    "bytes": 1947,
+    "sha256": "99690699ee0a73859aae635ee24e29937d04170b176ea98e3ad7acc9c8ecf0e4"
+  },
+  {
+    "path": "helpdesk/scripts/smoke-environment.py",
+    "bytes": 9938,
+    "sha256": "c05b92485fdd8a6f61d0cd2c69661cadcb93a8f76fc0a15e65ef4bca07ed4c7c"
+  },
+  {
+    "path": "helpdesk/scripts/start-local-db.ps1",
+    "bytes": 915,
+    "sha256": "7e69acb741267932b6ac42a1b5b4612e764450aca7ebb28dbbe67a5c8c7c8334"
+  },
+  {
+    "path": "helpdesk/scripts/stop-local-db.py",
+    "bytes": 707,
+    "sha256": "54882dc4f87c785c1dfac0e4d48fad7b836292ce883e7e70906966739240fcc2"
+  },
+  {
+    "path": "research/10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md",
+    "bytes": 64859,
+    "sha256": "f3a79bd7bd4d0056e3127876bb28fd50ed429b06619217c942a9e487b51e722c"
+  }
+]

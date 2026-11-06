@@ -1,0 +1,80 @@
+{
+  "result": "PASS",
+  "DB_read_only": true,
+  "before": {
+    "server": {
+      "version": "8.4.13",
+      "port": 3307,
+      "db": "helpdesk_dev",
+      "timezone": "+00:00"
+    },
+    "datadir_matches_D": true,
+    "revision": "p4_002",
+    "schema_drift": [],
+    "counts": {
+      "alembic_version": 1,
+      "assignment_runs": 0,
+      "categories": 6,
+      "dispatch_state": 1,
+      "idempotency_records": 0,
+      "nlp_analyses": 0,
+      "notifications": 0,
+      "policy_versions": 1,
+      "review_cases": 0,
+      "roles": 5,
+      "skills": 12,
+      "technician_skills": 14,
+      "technicians": 5,
+      "ticket_assignments": 0,
+      "ticket_comments": 0,
+      "ticket_events": 1,
+      "ticket_required_skills": 0,
+      "tickets": 0,
+      "user_roles": 10,
+      "users": 9,
+      "worker_jobs": 0
+    },
+    "duplicate_active_owners": 0,
+    "remaining_P4_test_schemas": 0
+  },
+  "after": {
+    "server": {
+      "version": "8.4.13",
+      "port": 3307,
+      "db": "helpdesk_dev",
+      "timezone": "+00:00"
+    },
+    "datadir_matches_D": true,
+    "revision": "p4_002",
+    "schema_drift": [],
+    "counts": {
+      "alembic_version": 1,
+      "assignment_runs": 0,
+      "categories": 6,
+      "dispatch_state": 1,
+      "idempotency_records": 0,
+      "nlp_analyses": 0,
+      "notifications": 0,
+      "policy_versions": 1,
+      "review_cases": 0,
+      "roles": 5,
+      "skills": 12,
+      "technician_skills": 14,
+      "technicians": 5,
+      "ticket_assignments": 0,
+      "ticket_comments": 0,
+      "ticket_events": 1,
+      "ticket_required_skills": 0,
+      "tickets": 0,
+      "user_roles": 10,
+      "users": 9,
+      "worker_jobs": 0
+    },
+    "duplicate_active_owners": 0,
+    "remaining_P4_test_schemas": 0
+  },
+  "main_database_counts_unchanged": true,
+  "HTTP_evidence": "http-smoke.json",
+  "original_helper_unchanged": true,
+  "output_redirect_only": true
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "path": "research/00_Muc_luc_va_Doi_chieu_BM02.md",
+    "sha256": "1c98537e55f35ec7dd325134ccaa10e73aee32abb8b65b78b04651f7c8bdd830"
+  },
+  {
+    "path": "research/01_Nghiep_vu_Use_Case_UI_UX.md",
+    "sha256": "c6d25f8a36e6a67343eab824297d2e3375ab08daedaf89c71a3edfc31a32f066"
+  },
+  {
+    "path": "research/02_Kien_truc_Du_lieu_API.md",
+    "sha256": "96292a7993e82ccdcd7fd9a61aab5c34601d730e27a42298489b61ebf9b969e5"
+  },
+  {
+    "path": "research/03_NLP_Service.md",
+    "sha256": "022bee06eda7a6cda6690a73bf83641730a4a024d33f2f923fa290d89526223a"
+  },
+  {
+    "path": "research/04_Assignment_Engine_OR_Tools.md",
+    "sha256": "a3e679aa904812e49898ab601534068391b49499bfd53565a7cf6f29493e2042"
+  },
+  {
+    "path": "research/05_Kiem_thu_Thuc_nghiem_Tien_do.md",
+    "sha256": "4a4c193f4a915ddf3d5736f11816e7d36aa3e321824d23989207e6c864fc123e"
+  },
+  {
+    "path": "research/07_Phan_tich_kha_thi_NLP_OR_Tools_va_Sandbox_CHO_DUYET.md",
+    "sha256": "cee10275da041930bdb2cebce4dc5caa8bd92ec4793a1034c436c80f613ce071"
+  },
+  {
+    "path": "research/09_Thiet_ke_Ky_thuat_Chi_tiet_PoC.md",
+    "sha256": "52cf46bcd4cd3f9e3233d1feb0e8b377e2e60ea9af9b16bf6dce22fd308f821f"
+  },
+  {
+    "path": "research/10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md",
+    "sha256": "f3a79bd7bd4d0056e3127876bb28fd50ed429b06619217c942a9e487b51e722c"
+  },
+  {
+    "path": "research/README.md",
+    "sha256": "98a306cd1e029ac1504fe550475db05664b29e29c1cd08a1d0c4a9db5dde8204"
+  },
+  {
+    "path": "research/START_HERE.md",
+    "sha256": "374270ed5a6d3b1782f93314dfb23a0289470b3d40503a3e08844fc570a2d651"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/01_NEN_TANG_OR_TOOLS.md",
+    "sha256": "61d19150b960a2bd240176e91ed7db71eb922a8315e07b85172c0c48cefda027"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/02_CAU_HOI_TU_KIEM_TRA.md",
+    "sha256": "fc8c14f9bd660ddef6131a2a18e522314c19a3839938f4f6c3ae4dfa0d0f37a6"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/03_DAP_AN_TU_KIEM_TRA.md",
+    "sha256": "f1017650839864246dbc0e62ae1eee9153b05a52809041d68c33204bf4a9ead6"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/BONUS_STATUS.md",
+    "sha256": "c01f8f5b9497593f108ad53258d7c6009922b019df86eadd77c84232e09e3eff"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/bonus_status.py",
+    "sha256": "9440a4532c3d4d4d1dd90a38457003787b365bfe5cf4d22743b6a1deab187bda"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/CHAY_LABS.ps1",
+    "sha256": "36af3abdd7b5b85860a07e24278e1b1fca98ebc9f2f4030739b909153094cc17"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/KET_QUA_DA_CHAY.md",
+    "sha256": "60e889f20ecce93f13f6044f13b1506e42dbffe99e624efd5f5fce05c9c2bc71"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/MANIFEST.json",
+    "sha256": "7410a25f97fc1658f9276270c1c16ce45e7083af01edeadf193880671ebf256e"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/README.md",
+    "sha256": "c1b2d6cc8511c5de863586ce539065496bb49c5d948378aeef0694ea8f83afdb"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/requirements.txt",
+    "sha256": "672c02ea3f723bea4a8e39643caab8c57c513418c812767096ebed55224240cf"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/run_all.py",
+    "sha256": "0ceaa748280012d4e7758e907aec9418f52e58f5926966d42c2d67e2c1102ab8"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/lab_01.json",
+    "sha256": "829a36f967481f278c0f9a8abb3eb9699d21130bf0e2ca1f6ad0c7a5ac781219"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/lab_02.json",
+    "sha256": "5cf7d500caaf5f8c57b391018e34f5bc92b7f4b3d59996f6119445381af7846d"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/lab_03.json",
+    "sha256": "8cc20994bc174df3ae5c5abe471d157eba22d83420b548638fabdfd3ab45adfa"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/lab_04.json",
+    "sha256": "a8da1ad0df3572d212fe768a20ecdfcea9a49b7b4a96971f8f1e8e4257926a2f"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/lab_05.json",
+    "sha256": "731735cc65244571a11c42b0075698a0f1931d38f646092c9330c3ae2bfb3260"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/lab_06.json",
+    "sha256": "7f3a9e6860449baeb1e6f7f4748f9e48c38df30a593e5c41d435030138b6aa4f"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/lab_07.json",
+    "sha256": "208108d6e646cb679c84a90fd504170beddeef373418dca6de055b7f8b2e9124"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/lab_08.json",
+    "sha256": "acd9c10313feb87996108d2d790f9f9995d2bf82e8f81d859366a5647374375b"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/lab_09.json",
+    "sha256": "41324b0d91d628fd35bd821eef20816ae01bd272637e20aa7ac417095bfd9c8f"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/lab_10.json",
+    "sha256": "398225e815e43b80fd8e732168b3a5fbd1a836ae42205043699fa9b2cc677dcd"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/lab_bonus_status.json",
+    "sha256": "42bff86261bf43c73fc1d293c7766e4e618236d9bd529f05362bb9ba4b062002"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/summary_all.json",
+    "sha256": "8018f75b12a1ea711d83a41d3b1e4728a1e06ee8a54e84d5a2a97397a4652034"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/ket_qua/tinh_tay_tong_hop.json",
+    "sha256": "676a3f48a3590d89624ea2e19731d8ed42fd71d3525205175f723ab139c164e1"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/01_bien_nhi_phan/lab.py",
+    "sha256": "b2e235e05fd6b437563ab98e287f02a3159cf525c7c074cba4194e8427e94766"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/01_bien_nhi_phan/LOI_GIAI.md",
+    "sha256": "f9ad6f4316a1ef39639614a60a7202c7b47b43b3c492fbf6c507a24c0f217a45"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/01_bien_nhi_phan/README.md",
+    "sha256": "9ddbd83a63037c701a6c5421d7f0258ec51cab57e89dfa9e4261248e51281d8b"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/02_dieu_kien_bat_buoc/lab.py",
+    "sha256": "9b6eb11a4815e9cdb33bd011468c5dc1ecaeceb3a4b381f25e92c4c17772a1e7"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/02_dieu_kien_bat_buoc/LOI_GIAI.md",
+    "sha256": "517a0a8994e6b09cc8677e901df02eed8624daffda1bda05b139fab168e19938"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/02_dieu_kien_bat_buoc/README.md",
+    "sha256": "06fe2738fcd7761c99c4cb48cb5d1bb031707ec0570f7a818fea01a15ac36b87"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/03_phut_so_viec_va_chua_giao/lab.py",
+    "sha256": "69cbcf1f693d0c1d8b80a770a030fab0902d50dcc51bf483bb5d931441aefea5"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/03_phut_so_viec_va_chua_giao/LOI_GIAI.md",
+    "sha256": "6800f3a24fdcf32cc5e1a3ef73fbd6c44f53dcde506593c97df2fd612eb5a361"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/03_phut_so_viec_va_chua_giao/README.md",
+    "sha256": "f05a53bdf3642476a616d4030060053222aa9c9ed53211ec3eddef2a24ee3a36"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/04_batch_va_greedy/lab.py",
+    "sha256": "97c2f9091df68253edb0aaceee9ab5f06b67bb7fc0f0b835f9b72ca243b534a8"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/04_batch_va_greedy/LOI_GIAI.md",
+    "sha256": "9c03322dac15c104ce49ecda111977d178ac82b0437d0ac0a3132ec5279b9487"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/04_batch_va_greedy/README.md",
+    "sha256": "170c8c7edbf0648dd5c09fde74c7ab7f108931a5b02211443b2eafef0f0aa8fb"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/05_skill_cost_va_so_nguyen/lab.py",
+    "sha256": "03bd5567813e203f09144b6656c094447b5dcc11044631b2aef1d024f30e9740"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/05_skill_cost_va_so_nguyen/LOI_GIAI.md",
+    "sha256": "b674793c1377ebd7a946d640769a569e3cf64fa2fde419c24af93c60181aec12"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/05_skill_cost_va_so_nguyen/README.md",
+    "sha256": "77050890b65e68f34915c098768f4841ecbea3515d2550622ddc5345a56e1406"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/06_can_bang_tai/lab.py",
+    "sha256": "f47e582caf83243f8c4fd94a47a6d11a11c58a6492ca504872f574d7b342fb92"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/06_can_bang_tai/LOI_GIAI.md",
+    "sha256": "83dc56af7a293a13505a588a6280a2378bc2411396b3410de1f88f7d41ea6b5d"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/06_can_bang_tai/README.md",
+    "sha256": "b5e5b8e558e659770896726a449a3dad30783217448d5b309f5acc8dff14d78f"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/07_uu_tien_trong_so/lab.py",
+    "sha256": "422c3b925b8e01d22b91db51d292c1a52fbd8a166dfecad8264b97bd848fe212"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/07_uu_tien_trong_so/LOI_GIAI.md",
+    "sha256": "68e00d3bfc90d560bf39dd8b97e9f14deb74b4db7844fa97ad677b1ec0e0ed9e"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/07_uu_tien_trong_so/README.md",
+    "sha256": "f6884397a825ea0e1f962e0621abbdc5239b46bbcd66fb51b480a548c60ac8e7"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/08_he_so_M/lab.py",
+    "sha256": "810cab779b6f35d113f2dea1581771d7953f84848c8ff47cee60673d2603e8ac"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/08_he_so_M/LOI_GIAI.md",
+    "sha256": "fb4c6d08c2705ad375db2b12e2321639bd95100d89df3735a2d19f679f322d31"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/08_he_so_M/README.md",
+    "sha256": "310a887446f51b364d9235c29f0d9a748fc5960db0a7d09d2e527b57ffe6016f"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/09_sla_risk_proxy/lab.py",
+    "sha256": "de3edf7a0aba0bdbf21ccc60011d87525c1ddf509faf57c0b415bdc329caac93"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/09_sla_risk_proxy/LOI_GIAI.md",
+    "sha256": "03580dcb7ba10dbb1c1854743459363a5e9e44d33719025625f1d2d0c8a63999"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/09_sla_risk_proxy/README.md",
+    "sha256": "0150f55842606d51326934dd18f979eeb6cb4d112ffaf3820be46e7c6e7c2adb"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/10_deadline_theo_hang_doi/lab.py",
+    "sha256": "3c16bab248a7e0fb47638a626ddf953ad69c0263da4926fff82c851ea150a6a5"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/10_deadline_theo_hang_doi/LOI_GIAI.md",
+    "sha256": "bdcab469574842e099d5b204825660a271cb77f1e5baeee715ee7990adfcbb4f"
+  },
+  {
+    "path": "research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/labs/10_deadline_theo_hang_doi/README.md",
+    "sha256": "a51b14b76f8d992df08a1f5d50bb66b7c768d26f4cf74e1cc181059764991e70"
+  },
+  {
+    "path": "helpdesk/backend/requirements.lock.txt",
+    "sha256": "c25c2d9cc3d3bfde6fd9e6180aaa864ab3d2238dc9d8c4d2ef07612dccc0a967"
+  },
+  {
+    "path": "helpdesk/frontend/package-lock.json",
+    "sha256": "ba444c753cb07477dd52b0dab9a3285eab8a97d6378379c96df51d0ed34ab298"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/artifact-manifest.json",
+    "sha256": "7593bd0eb59366ccc1fe76f3d090626777fffa6788af92369620393c13266611"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/db-reconnect-after-fix.json",
+    "sha256": "893da6157b44ddbbe025284777c327c33b8f447d142a1af725f39f9fd12bd2f6"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/db-restart.json",
+    "sha256": "893da6157b44ddbbe025284777c327c33b8f447d142a1af725f39f9fd12bd2f6"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/frontend-build.log",
+    "sha256": "ceb47d8a96199133fcb938bc5cb42962d9c14538afa45c39b6326d55f626091a"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/host-observation.json",
+    "sha256": "e6cb5b981a70811a8d32711cb6a504b3d962b8d66ad97b3a0ab8d5d7c2c6c953"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/model-cache.json",
+    "sha256": "b899cdb14387e89dc3aa102a3a4761d6e39d54db6ae0af82ee17373f474a0ff5"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/model-download.log",
+    "sha256": "6daff28effd521ddae3fd0cab749d7687d12a94ff364cef3e1c1422b7d0de651"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/npm-install.log",
+    "sha256": "13b41c6eda8ee503bac6196cfa92d4a1e3c14e036a7296be0fdd136efecd9c37"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/pip-check.txt",
+    "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/pip-install-report.json",
+    "sha256": "fef6605a7dbfcfc5e1d5873b860b37135ae079e29cc75bff69d02088bf7560c2"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/pip-install.log",
+    "sha256": "e62fc786a1f5ff4921ce59a367bd272ba023a44691ba1c49dabd77ff60cabee3"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/reference-hashes-before.json",
+    "sha256": "03583370d0fb01e3fc8b156c3dbc2c3b8e5373c038900feeaa4946d69859298f"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/runtime-downloads.json",
+    "sha256": "5ed69f9e35f25a1f69ff561914162120bfe2be78b923e031d01a79e71a4c9c8a"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/smoke-results.json",
+    "sha256": "2fcb66550595dbc6c5ba1e53437c4dcd36ce17ecbbcf8a0c66d10ea5b5dc1c02"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/smoke.log",
+    "sha256": "f0ca317f80cfaa9cdec52bcc27b258370ab086d232debd5043da072b76e34b83"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/verification.json",
+    "sha256": "a1a7ebbb0714282ce95741c8561bae2cbda12f3baaf4261bfb90953dc9d48c45"
+  },
+  {
+    "path": "helpdesk/evidence/2026-11-05/P0-02/verify_delivery.py",
+    "sha256": "473200a63aaf2ac6fbb16e722309d85146bfe6b384d60c56ca746945d1491494"
+  }
+]

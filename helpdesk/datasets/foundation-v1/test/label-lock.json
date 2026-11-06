@@ -1,0 +1,7 @@
+{
+  "allowed_next_use": "hash integrity checks only until P9 protocol/config is frozen; no tuning or predictions in P0/P1/P2",
+  "authoring_exception": "construction script validates label structure before freeze; no model is loaded",
+  "dataset_version": "foundation-v1",
+  "inputs_sha256": "ffa231a20051e64e3a03c68c5c9c5d9516a227425c74c0e0ab8534247db52225",
+  "labels_sha256": "f4d7f2e98ee7bb49f3f914acc0bf98ebd85feebc7f841a9c3781fc541c4cdf53"
+}

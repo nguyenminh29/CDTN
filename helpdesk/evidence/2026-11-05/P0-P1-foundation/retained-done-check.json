@@ -1,0 +1,17 @@
+{
+  "P0-02": {
+    "recorded_result": "PASS",
+    "checked_files": 0,
+    "changed_files": []
+  },
+  "P0-03": {
+    "recorded_result": "PASS",
+    "checked_files": 0,
+    "changed_files": []
+  },
+  "P2-01": {
+    "recorded_result": "PASS",
+    "checked_files": 4,
+    "changed_files": []
+  }
+}

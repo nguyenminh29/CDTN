@@ -1,0 +1,24 @@
+................F.............                                           [100%]
+================================== FAILURES ===================================
+________________ test_cpsat_P1_gold_dispatch[F-S02-rare-skill] ________________
+
+case = {'covers': ['S-02'], 'expected': {'assigned_count': 2, 'assignments': [[1, 2], [2, 1]], 'description': 'Hai ticket c\u1ea1n...o 60 ph\xfat.', 'must_reject': False, ...}, 'mutation': None, 'purpose': 'development_fixture_not_experiment_result', ...}
+
+    @pytest.mark.parametrize('case', [c for c in CASES if c['expected']['stage']=='dispatch'], ids=lambda c:c['scenario_id'])
+    def test_cpsat_P1_gold_dispatch(case):
+        s = snap(case['scenario_id'])
+        assignments, costs, bound, meta = hard_solve(s)
+        assert meta['status']=='OPTIMAL'
+        p = proposal(s, [(a['ticket_id'],a['technician_id']) for a in assignments])
+        validate_proposal_independently(p,s)
+        expected = case['expected']
+        assert len(assignments)==expected['assigned_count']
+        if expected['assignments'] is not None:
+            assert sorted((a['ticket_id'],a['technician_id']) for a in assignments)==sorted(map(tuple,expected['assignments']))
+>       assert costs['F']==bound
+E       assert 2600 == 2599.999999999993
+
+tests\test_assignment.py:125: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_assignment.py::test_cpsat_P1_gold_dispatch[F-S02-rare-skill]
+1 failed, 29 passed in 1.35s

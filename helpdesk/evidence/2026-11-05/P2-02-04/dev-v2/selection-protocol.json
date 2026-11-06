@@ -1,0 +1,23 @@
+{
+  "version": "nlp-selection-v1",
+  "grid": {
+    "tau_margin": [
+      0.03,
+      0.07,
+      0.12
+    ],
+    "tau_score": [
+      0.45,
+      0.55,
+      0.65,
+      0.75
+    ]
+  },
+  "defined_before_validation": true,
+  "eligibility": "zero unsafe_auto_count and zero auto_critical_count on validation",
+  "unsafe_auto": "gold review required OR routed category wrong OR mandatory skill/min_level set wrong OR policy priority wrong",
+  "selection": "eligible max auto_count; ties higher tau_margin, then higher tau_score",
+  "no_eligible_candidate": "do not write candidate or close G1; return to dev in a new version",
+  "test_access": "No paths in test/ may be opened for content; existing hashes only",
+  "limits": "Synthetic single-author grouped validation, not an operational risk guarantee; P9 remains locked"
+}

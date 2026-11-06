@@ -1,0 +1,36 @@
+{
+  "dataset_version": "pilot-synthetic-20261017-v1",
+  "source": "author_created_synthetic",
+  "samples": 150,
+  "split": {
+    "reference": 50,
+    "validation": 40,
+    "test": 60
+  },
+  "incident_groups": 150,
+  "split_method": "pre-authored separate lists; not random paraphrases of one seed; no exact text/group overlap",
+  "label_status": "single-author prototype labels; no external adjudication; semantic template overlap may remain",
+  "test_status": "exploratory pilot; now consumed, new independent holdout required before adopting a changed method",
+  "scripts": {
+    "assignment_experiment.py": "201cfdfe3926e9a4d530f92d13ba3b02a4c8c0a2d6e99e9bece9d7e61c51e474",
+    "build_dataset.py": "65bab9b9fb7fbb8bc73ff9e59fd776d50d6dc921be15c9ea7913ced38686c5ad",
+    "build_report.py": "24b4b45ed8114fec13b011b78c97332ff8bd100a6587a22cd41e168cd4ffdd10",
+    "edge_verification.py": "ce9c0bead59cde0e4494cfca3581292c058c30c599d294450cfca47d32b85167",
+    "fetch_model.py": "e000b4c7e1f28b0b2958ceafd0a6b12ada370117e17248e30156330849f31b63",
+    "guard_experiment.py": "68a59213296ce5d57ab66c0b75290aed9105994505220f99191cd37712ddccff",
+    "nlp_experiment.py": "888be342e403764d63a53990400584e9cb67c9fe52dd2771933b94831edba3d8",
+    "pipeline_and_verify.py": "5291292dfb534bbaf0b4982f4e331b9cf852988ef9503bbd158cae62731a2580",
+    "queue_candidate_experiment.py": "61c5d14a11b29c289a29ce0aac8387154229357aeb998c63f7cb6c818cdb0229"
+  },
+  "source_files": {
+    "00_Muc_luc_va_Doi_chieu_BM02.md": "365357a1ec513624cfd03ffb0b61f30be9d41555ae6d6e5bca8bcb9388d22ec0",
+    "01_Nghiep_vu_Use_Case_UI_UX.md": "83a442c38b7e5ed898f0b21a4f15a8df4a66f44ece85d4622b03a3da5ee7ed62",
+    "02_Kien_truc_Du_lieu_API.md": "c9ead59f2930ce4d4b0f0a1bb2974404a745c939f7755ee39c5c806c2acdaf29",
+    "03_NLP_Service.md": "022bee06eda7a6cda6690a73bf83641730a4a024d33f2f923fa290d89526223a",
+    "04_Assignment_Engine_OR_Tools.md": "a3e679aa904812e49898ab601534068391b49499bfd53565a7cf6f29493e2042",
+    "05_Kiem_thu_Thuc_nghiem_Tien_do.md": "ae98275089edbce545d49f6b8a0ae90a9d554961c110148ccfc3fe44d5b83a9e",
+    "README.md": "6244a3c894dc8f4e35c307b9543e597c13ddbc720a90a999fa476d020b9dc417"
+  },
+  "recorded_at": "2026-10-17T15:08:08+07:00",
+  "official_model_hash_verified": true
+}

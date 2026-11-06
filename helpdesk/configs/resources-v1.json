@@ -1,0 +1,209 @@
+{
+  "organization_timezone": "Asia/Barnaul",
+  "rare_skill_expected": {
+    "assignments": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "tickets": [
+      {
+        "id": 1,
+        "min_level": 3,
+        "minutes": 60,
+        "skill": "NET_BASIC"
+      },
+      {
+        "id": 2,
+        "min_level": 4,
+        "minutes": 60,
+        "skill": "IDENTITY_ACCESS"
+      }
+    ]
+  },
+  "skill_rubric": "doc01-section4.2-level1-to5",
+  "source": "synthetic_role_play_not_real_staff",
+  "technicians": [
+    {
+      "account_active": true,
+      "available": true,
+      "capacity_minutes": 60,
+      "department_id": 1,
+      "max_active": 1,
+      "on_leave": false,
+      "resource_version": 1,
+      "roles": [
+        "TECHNICIAN"
+      ],
+      "shift_end": "2026-11-05T10:00:00Z",
+      "shift_start": "2026-11-05T02:00:00Z",
+      "skills": [
+        {
+          "code": "NET_BASIC",
+          "level": 3,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        },
+        {
+          "code": "LAN_TCPIP",
+          "level": 3,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        },
+        {
+          "code": "IDENTITY_ACCESS",
+          "level": 4,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        },
+        {
+          "code": "PERMISSION_SUPPORT",
+          "level": 3,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        }
+      ],
+      "technician_id": 1,
+      "user_id": 101
+    },
+    {
+      "account_active": true,
+      "available": true,
+      "capacity_minutes": 60,
+      "department_id": 1,
+      "max_active": 1,
+      "on_leave": false,
+      "resource_version": 1,
+      "roles": [
+        "TECHNICIAN"
+      ],
+      "shift_end": "2026-11-05T10:00:00Z",
+      "shift_start": "2026-11-05T02:00:00Z",
+      "skills": [
+        {
+          "code": "NET_BASIC",
+          "level": 3,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        },
+        {
+          "code": "LAN_TCPIP",
+          "level": 3,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        }
+      ],
+      "technician_id": 2,
+      "user_id": 102
+    },
+    {
+      "account_active": true,
+      "available": true,
+      "capacity_minutes": 240,
+      "department_id": 1,
+      "max_active": 4,
+      "on_leave": false,
+      "resource_version": 1,
+      "roles": [
+        "TECHNICIAN"
+      ],
+      "shift_end": "2026-11-05T10:00:00Z",
+      "shift_start": "2026-11-05T02:00:00Z",
+      "skills": [
+        {
+          "code": "PC_HARDWARE",
+          "level": 4,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        },
+        {
+          "code": "PRINTER_SUPPORT",
+          "level": 3,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        }
+      ],
+      "technician_id": 3,
+      "user_id": 103
+    },
+    {
+      "account_active": true,
+      "available": true,
+      "capacity_minutes": 240,
+      "department_id": 1,
+      "max_active": 4,
+      "on_leave": false,
+      "resource_version": 1,
+      "roles": [
+        "TECHNICIAN"
+      ],
+      "shift_end": "2026-11-05T10:00:00Z",
+      "shift_start": "2026-11-05T02:00:00Z",
+      "skills": [
+        {
+          "code": "APP_SUPPORT",
+          "level": 4,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        },
+        {
+          "code": "OS_SUPPORT",
+          "level": 3,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        }
+      ],
+      "technician_id": 4,
+      "user_id": 104
+    },
+    {
+      "account_active": true,
+      "available": true,
+      "capacity_minutes": 240,
+      "department_id": 1,
+      "max_active": 4,
+      "on_leave": false,
+      "resource_version": 1,
+      "roles": [
+        "TECHNICIAN"
+      ],
+      "shift_end": "2026-11-05T10:00:00Z",
+      "shift_start": "2026-11-05T02:00:00Z",
+      "skills": [
+        {
+          "code": "EMAIL_SUPPORT",
+          "level": 4,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        },
+        {
+          "code": "COLLAB_SUPPORT",
+          "level": 3,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        },
+        {
+          "code": "WIFI_VPN",
+          "level": 3,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        },
+        {
+          "code": "DNS_CONNECTIVITY",
+          "level": 3,
+          "verified_at": "2026-11-05T01:00:00Z",
+          "verified_by": 900
+        }
+      ],
+      "technician_id": 5,
+      "user_id": 105
+    }
+  ],
+  "verified_by_identity": "900 is a fictional Manager actor for seed only",
+  "version": "resources-v1"
+}

@@ -1,0 +1,32 @@
+{
+  "result": "PASS",
+  "checks": {
+    "P0_P2_preserved": {
+      "checked": 44,
+      "mismatches": []
+    },
+    "holdout_hashes_only": {
+      "checked": 3,
+      "mismatches": []
+    },
+    "locked_configs": {
+      "checked": 5,
+      "mismatches": []
+    },
+    "P3_dev_source": {
+      "checked": 7,
+      "mismatches": []
+    },
+    "P3_dev_outputs": {
+      "checked": 7,
+      "mismatches": []
+    },
+    "P3_original_artifacts": {
+      "checked": 48,
+      "mismatches": []
+    },
+    "artifact_manifest_binding": {
+      "matches": true
+    }
+  }
+}
