@@ -6,9 +6,9 @@
 
 ## Quy ước lưu trữ bắt buộc từ 05/11/2026
 
-Người dùng yêu cầu lưu công việc của dự án trên **ổ D** vì ổ C gần đầy. Thư mục làm việc chính hiện tại là `D:\CDTN\official project`; ứng dụng ở `helpdesk/`. Mở terminal tại `D:\CDTN\official project\helpdesk` trước khi chạy lệnh ứng dụng. Dùng đường dẫn này khi mở VS Code, ghi hướng dẫn, tạo source/dữ liệu/model/runtime/venv/evidence/output. `D:\test\official project` là junction tương thích; đường dẫn mirror trong tài liệu/evidence cũ chỉ phục vụ đối chiếu lịch sử, không dùng để chạy ứng dụng.
+Người dùng yêu cầu lưu công việc của dự án trên **ổ D** vì ổ C gần đầy. Thư mục làm việc chính hiện tại là `D:\CDTN\official project`; ứng dụng ở `helpdesk/`. Mở terminal tại `D:\CDTN\official project\helpdesk` trước khi chạy lệnh ứng dụng. Chỉ dùng đường dẫn vật lý này khi clone, mở VS Code, ghi hướng dẫn, tạo source/dữ liệu/model/runtime/venv/evidence/output; người clone không cần tạo hoặc dùng junction/đường dẫn tương thích. Cài mới theo [hướng dẫn clone](../helpdesk/docs/clone-setup.md). Đường dẫn mirror và đường dẫn cũ trong tài liệu/evidence chỉ phục vụ đối chiếu lịch sử, không dùng để chạy ứng dụng.
 
-Venv hiện tại nằm trên D nhưng vẫn dùng Python 3.12.14 gốc tại `C:\Users\AD\.cache\codex-runtimes\codex-primary-runtime\dependencies\python`. Giữ phụ thuộc này để chạy môi trường đã kiểm; cập nhật đường dẫn workspace không đồng nghĩa Python đã được chuyển sang D. Không sửa tay `pyvenv.cfg`, tải/nâng dependency hoặc tạo bản làm việc mới trên C trong đợt cập nhật đường dẫn.
+Riêng venv đã có trên máy phát triển nằm trên D nhưng vẫn dùng Python 3.12.14 gốc tại `C:\Users\AD\.cache\codex-runtimes\codex-primary-runtime\dependencies\python`. Giữ phụ thuộc này để chạy môi trường đã kiểm; cập nhật đường dẫn workspace không đồng nghĩa Python đã được chuyển sang D. Đây không phải yêu cầu cho người clone: cài mới dùng Python portable trên D theo hướng dẫn clone, không cần Codex hoặc thư mục Python của máy phát triển. Không sửa tay `pyvenv.cfg`, tải/nâng dependency hoặc tạo bản làm việc mới trên C trong đợt cập nhật đường dẫn.
 
 Trước các lệnh cài dependency, tải model, build hoặc test trong một phiên PowerShell mới, dot-source [thiết lập lưu trữ](../helpdesk/scripts/use-project-storage.ps1) để TEMP/TMP và cache Python/pip/npm/Hugging Face/PyTorch của tiến trình trỏ về `helpdesk/.local/` trên D:
 

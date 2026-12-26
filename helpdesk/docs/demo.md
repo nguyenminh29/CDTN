@@ -4,13 +4,13 @@
 
 ## Mở demo hiện hành từ D:\CDTN\official project
 
-Nhấp đúp `D:\CDTN\official project\helpdesk\scripts\MO-DEMO-5173.cmd` để mở bản chính, và `TAT-DEMO-5173.cmd` cùng thư mục để dừng đúng phiên do launcher quản lý. Bản thử độc lập dùng cặp nút 5174. Xem [hướng dẫn nhấp đúp](../scripts/DEMO-NHAP-DUP.md).
+Máy clone mới cần hoàn tất [hướng dẫn cài mới](clone-setup.md) tại `D:\CDTN\official project` trước; không cần tạo hoặc dùng junction/đường dẫn tương thích. Sau khi có instance, nhấp đúp `D:\CDTN\official project\helpdesk\scripts\MO-DEMO-5173.cmd` để mở bản chính, và `TAT-DEMO-5173.cmd` cùng thư mục để dừng đúng phiên do launcher quản lý. Bản thử độc lập dùng cặp nút 5174 trên máy đã có cấu hình trial riêng, không thuộc quy trình clone mới. Xem [hướng dẫn nhấp đúp](../scripts/DEMO-NHAP-DUP.md).
 
-Nếu dùng PowerShell, vào `D:\CDTN\official project\helpdesk`, nạp `. ./scripts/use-project-storage.ps1 | Out-Null`, rồi chạy `./scripts/demo-control.ps1 -Action start -Port 5173`. Các lệnh kiểm cấu hình và đường dẫn runtime hiện hành nằm ở đầu [runbook](runbook.md). Venv vẫn dùng Python gốc trên C như ghi trong runbook.
+Nếu dùng PowerShell, vào `D:\CDTN\official project\helpdesk`, nạp `. ./scripts/use-project-storage.ps1 | Out-Null`, rồi chạy `./scripts/demo-control.ps1 -Action start -Port 5173`. Các lệnh kiểm cấu hình và đường dẫn runtime hiện hành nằm ở đầu [runbook](runbook.md). Thông tin venv dùng Python gốc trên C trong runbook chỉ áp dụng cho môi trường đã có trên máy phát triển; máy clone dùng Python portable theo hướng dẫn cài mới.
 
 ---
 
-Phần dưới là hướng dẫn và kết quả theo mốc lịch sử; giữ nguyên đường dẫn, không dùng thay các lệnh hiện hành ở trên.
+**Hồ sơ lịch sử — không phải hướng dẫn cho người clone:** phần dưới giữ nguyên đường dẫn, lệnh và kết quả theo từng mốc. Không tạo đường dẫn cũ hoặc chạy các launcher/runner lịch sử để cài dự án; dùng hướng dẫn cài mới và các lệnh hiện hành ở trên. Rerun demo/thực nghiệm theo mốc cần phạm vi và artifact mới được duyệt riêng.
 
 # Xem sản phẩm với 10 ticket mẫu
 

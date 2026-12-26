@@ -1,8 +1,8 @@
 # Tài liệu chuyên đề tốt nghiệp
 
-Thư mục tập trung các tài liệu Markdown và bộ lab của dự án. Giữ nguyên tên và số thứ tự để dễ tra cứu và duy trì các liên kết hiện có.
+Thư mục tập trung các tài liệu thiết kế và kế hoạch triển khai của dự án. Bộ lab học riêng không thuộc phần bàn giao. Giữ nguyên tên và số thứ tự các tài liệu còn lại để duy trì các liên kết hiện có; không đánh số lại sau khi loại mục học riêng.
 
-**Lưu trữ hiện hành — cập nhật 23/12/2026:** Dùng thư mục dự án ở `D:\CDTN\official project`; ứng dụng ở `D:\CDTN\official project\helpdesk`. Code, output, model, runtime và cache/file tạm đặt trên D theo [START_HERE](START_HERE.md). Mirror và đường dẫn cũ trong evidence/nhật ký được giữ để đối chiếu lịch sử. Venv vẫn phụ thuộc Python gốc trên C như ghi trong START_HERE; không tạo bản làm việc mới trên C.
+**Lưu trữ hiện hành — cập nhật 23/12/2026:** Chỉ dùng thư mục vật lý `D:\CDTN\official project`; ứng dụng ở `D:\CDTN\official project\helpdesk`. Người clone không cần tạo hoặc dùng junction/đường dẫn tương thích; cài mới theo [hướng dẫn clone](../helpdesk/docs/clone-setup.md). Code, output, model, runtime và cache/file tạm đặt trên D theo [START_HERE](START_HERE.md). Mirror và đường dẫn cũ trong evidence/nhật ký được giữ để đối chiếu lịch sử. Thông tin venv/Python gốc trên C trong START_HERE chỉ mô tả môi trường đã có trên máy phát triển; không phải yêu cầu cho máy clone và không tạo bản làm việc mới trên C.
 
 **Mở chat triển khai mới:** Đọc [START_HERE — Bàn giao ngữ cảnh và phạm vi đã chốt](START_HERE.md), rồi giao task/chặng cụ thể. Chat mới đọc tài liệu và trạng thái code hiện tại; không cần chép lại toàn bộ lịch sử chat cũ.
 
@@ -17,7 +17,6 @@ Thư mục tập trung các tài liệu Markdown và bộ lab của dự án. Gi
 - [04 — Assignment Engine, OR-Tools](04_Assignment_Engine_OR_Tools.md)
 - [05 — Kiểm thử, thực nghiệm, tiến độ](05_Kiem_thu_Thuc_nghiem_Tien_do.md)
 - `07` — Phân tích khả thi chờ duyệt; không dùng làm căn cứ cho lần bổ sung BA/kỹ thuật ngày 17/10/2026.
-- `08_OR_Tools_Hoc_tu_goc_va_Lab_nho/` — Bộ lab học OR-Tools; lab 10 có thay đổi chờ duyệt, không nhập vào mô hình chính.
 - [09 — Thiết kế kỹ thuật chi tiết PoC](09_Thiet_ke_Ky_thuat_Chi_tiet_PoC.md)
 - [10 — Kế hoạch triển khai, workflow và theo dõi tiến độ](10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md)
 

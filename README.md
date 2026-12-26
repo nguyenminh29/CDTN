@@ -4,7 +4,7 @@
 
 ## Clone và chạy
 
-Bản cấu hình hiện tại dành cho **Windows x64**, đặt repository tại **`D:\CDTN\official project`**. Candidate đã khóa đường dẫn, schema và phiên bản runtime; chưa hỗ trợ đổi thư mục tùy ý.
+Bản cấu hình hiện tại dành cho **Windows x64**, đặt repository tại **`D:\CDTN\official project`**. Đây là đường dẫn duy nhất dùng cho clone và chạy bản hiện hành; không cần tạo hoặc dùng junction/đường dẫn tương thích của máy phát triển. Candidate đã khóa đường dẫn, schema và phiên bản runtime; chưa hỗ trợ đổi thư mục tùy ý. Đường dẫn khác trong hồ sơ theo mốc lịch sử chỉ phục vụ đối chiếu.
 
 ```powershell
 git clone https://github.com/nguyenminh29/CDTN.git 'D:\CDTN\official project'

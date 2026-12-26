@@ -2,7 +2,7 @@
 
 Rule dự án là [AGENTS.md](../AGENTS.md); research vẫn là nguồn chuẩn. File này ghi cách nạp và phạm vi khảo sát ngày **06/11/2026**, không thay bảng trạng thái file 10.
 
-**Đường dẫn hiện hành — 23/12/2026:** workspace là `D:\CDTN\official project`; chạy lệnh ứng dụng từ `D:\CDTN\official project\helpdesk`. `D:\test\official project` chỉ là junction tương thích. Dùng phần đầu [runbook](../helpdesk/docs/runbook.md) cho lệnh hiện tại; số liệu và đường dẫn trong các snapshot khảo sát bên dưới được giữ nguyên lịch sử. Venv trên D vẫn phụ thuộc Python gốc trên C theo [START_HERE](../research/START_HERE.md).
+**Đường dẫn hiện hành — 23/12/2026:** chỉ dùng workspace vật lý `D:\CDTN\official project`; chạy lệnh ứng dụng từ `D:\CDTN\official project\helpdesk`. Người clone không cần tạo hoặc dùng junction/đường dẫn tương thích. Cài mới theo [hướng dẫn clone](../helpdesk/docs/clone-setup.md); vận hành theo phần đầu [runbook](../helpdesk/docs/runbook.md). Số liệu và đường dẫn khác trong các snapshot khảo sát bên dưới được giữ nguyên để đối chiếu lịch sử, không phải vị trí clone/chạy hiện hành. Thông tin venv/Python gốc trên C trong [START_HERE](../research/START_HERE.md) chỉ áp dụng cho môi trường đã có trên máy phát triển; máy clone dùng Python portable trên D theo hướng dẫn cài mới.
 
 ## Thành phần và cách nạp
 

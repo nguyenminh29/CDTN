@@ -2,7 +2,7 @@
 
 ## Điểm vào bắt buộc cho mỗi phiên
 
-Dự án IT Helpdesk nằm trực tiếp tại `D:\CDTN\official project`; ứng dụng ở `helpdesk/`, thiết kế ở `research/`. Dùng đường dẫn vật lý này cho các lệnh hiện hành; `D:\test\official project` chỉ là junction tương thích. File này áp dụng cho toàn bộ workspace hiện tại. Trước khi làm việc, đọc cả [AGENTS của bản mirror gốc](D:/CodexData/.chatgpt-projects/g-p-6ac071b07cb88191927555708c8dd823/AGENTS.md) và AGENTS con nếu có. Mirror gốc nằm ngoài workspace này, chỉ đọc để đối chiếu; không chuyển sang sửa/chạy ứng dụng ở đó. Không cần bỏ thuộc tính chỉ đọc hoặc sửa file AGENTS do mirror sinh ra để áp dụng quy tắc này.
+Dự án IT Helpdesk nằm trực tiếp tại `D:\CDTN\official project`; ứng dụng ở `helpdesk/`, thiết kế ở `research/`. Chỉ dùng đường dẫn vật lý này cho clone, cấu hình và các lệnh hiện hành; người clone không cần tạo hoặc sử dụng junction hay đường dẫn tương thích trên máy phát triển. Cài mới theo [hướng dẫn clone](helpdesk/docs/clone-setup.md). Đường dẫn trong evidence và hồ sơ theo mốc lịch sử chỉ để đối chiếu, không phải vị trí cài đặt hiện hành. File này áp dụng cho toàn bộ workspace hiện tại. Trước khi làm việc, đọc cả [AGENTS của bản mirror gốc](D:/CodexData/.chatgpt-projects/g-p-6ac071b07cb88191927555708c8dd823/AGENTS.md) và AGENTS con nếu có. Mirror gốc nằm ngoài workspace này, chỉ đọc để đối chiếu; không chuyển sang sửa/chạy ứng dụng ở đó. Không cần bỏ thuộc tính chỉ đọc hoặc sửa file AGENTS do mirror sinh ra để áp dụng quy tắc này.
 
 ## Nguồn chuẩn và quyền sửa
 

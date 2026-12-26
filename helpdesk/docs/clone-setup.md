@@ -1,6 +1,6 @@
 # Cài CDTN từ một bản clone mới
 
-Quy trình này tạo **instance demo mới** trên Windows x64. Không dùng để nâng cấp, phục hồi hoặc reset DB đang có. Chỉ thực hiện tại `D:\CDTN\official project\helpdesk`, bằng đường dẫn vật lý, không qua junction/symlink.
+Quy trình này tạo **instance demo mới** trên Windows x64. Không dùng để nâng cấp, phục hồi hoặc reset DB đang có. Clone repository vào `D:\CDTN\official project` và chỉ chạy lệnh ứng dụng tại `D:\CDTN\official project\helpdesk`, bằng đường dẫn vật lý. Người clone không cần tạo hoặc dùng junction/symlink hay đường dẫn tương thích của máy phát triển. Đường dẫn khác trong evidence/hồ sơ theo mốc lịch sử không phải chỉ dẫn cài đặt.
 
 Candidate hiện tại khóa cổng MySQL `3307`, schema `helpdesk_p5_test_fa56dd5b850c`, migration `p4_003_intake`, phiên bản MySQL và đường dẫn trên ổ D:. Mẫu pin công khai chỉ chứa thông tin này, không chứa credential. Script chép nguyên byte để giữ nguyên candidate hash. Muốn đổi đường dẫn/schema/runtime cần trình duyệt candidate riêng trước; không tự sửa hash hoặc tắt guard.
 

@@ -4,7 +4,7 @@
 
 ## Đường dẫn và lệnh hiện hành — 23/12/2026
 
-Workspace vật lý là `D:\CDTN\official project`; ứng dụng là `D:\CDTN\official project\helpdesk`. Chạy lệnh mới từ đường dẫn này. `D:\test\official project` là junction tương thích; mirror `D:\CodexData` chỉ đọc để đối chiếu. Không chạy lại runner hoặc lệnh theo đường dẫn trong các mốc lịch sử để ghi đè evidence.
+Chỉ clone repository vào workspace vật lý `D:\CDTN\official project`; ứng dụng là `D:\CDTN\official project\helpdesk`. Mọi lệnh hiện hành dùng đường dẫn này; người clone không cần tạo hoặc dùng junction/đường dẫn tương thích. **Máy clone mới phải hoàn tất [hướng dẫn cài mới](clone-setup.md) trước khi chạy launcher bên dưới.** Mirror `D:\CodexData` chỉ đọc để đối chiếu trên máy phát triển, không phải nơi clone/chạy ứng dụng. Không chạy lại runner hoặc lệnh theo đường dẫn trong các mốc lịch sử để ghi đè evidence.
 
 Trong mỗi PowerShell mới:
 
@@ -19,11 +19,11 @@ Mở bản chính bằng `./scripts/MO-DEMO-5173.cmd`, hoặc chạy `./scripts/
 
 Launcher lấy root từ vị trí script. MySQL đọc `.local/my.ini`; API đọc cấu hình DB `.local/showcase/db.json`; worker đọc `.local/main-intake-worker.json`; model ở `models/minilm/` và toolchain ở `.runtime/`, đều dưới thư mục ứng dụng. Storage helper đặt cache/temp ở `.local/` của tiến trình.
 
-Venv `.venv/` trên D vẫn dùng Python 3.12.14 gốc tại `C:\Users\AD\.cache\codex-runtimes\codex-primary-runtime\dependencies\python`. Giữ phụ thuộc đó; không sửa tay `pyvenv.cfg` hoặc coi việc đổi workspace là đã chuyển Python. Dùng Python của venv và Node/npm portable đã pin, giữ dependency lock.
+Riêng `.venv/` đã có trên máy phát triển vẫn dùng Python 3.12.14 gốc tại `C:\Users\AD\.cache\codex-runtimes\codex-primary-runtime\dependencies\python`. Giữ phụ thuộc đó; không sửa tay `pyvenv.cfg` hoặc coi việc đổi workspace là đã chuyển Python. Máy clone mới dùng Python portable trên D theo hướng dẫn cài mới, không cần Codex hoặc đường dẫn Python của máy phát triển. Dùng Python của venv và Node/npm portable đã pin, giữ dependency lock.
 
 ---
 
-Phần lưu trữ theo các mốc triển khai bên dưới giữ nguyên đường dẫn và kết quả lịch sử.
+**Hồ sơ lịch sử — không phải hướng dẫn cho người clone:** phần theo các mốc triển khai bên dưới giữ nguyên đường dẫn, lệnh và kết quả tại thời điểm ghi nhận. Không tạo đường dẫn cũ hoặc chạy các lệnh này chỉ để cài dự án. Cài mới dùng [clone-setup.md](clone-setup.md), vận hành dùng phần hiện hành phía trên; rerun thực nghiệm cần phạm vi, guard và artifact mới được duyệt riêng.
 
 # Chạy local — Backend P4 và UI khung
 
