@@ -1,0 +1,25 @@
+flowchart TB
+    ui["React App.tsx → app/* + features/* + shared/api"]
+    api["FastAPI main.py → api/routes.py; RBAC + HTTP adapters"]
+    compatibility["core/* / services/* compatibility; models + schemas tập trung"]
+    modules["modules: identity / tickets / resources / policies / reviews / notifications"]
+    analysis["modules/analysis → nlp/* (MiniLM local)"]
+    dispatch["modules/dispatch → assignment/* (CP-SAT + validator)"]
+    platform["platform: config / database / transactions; shared: hashing / errors"]
+    worker["worker/main.py → runner / jobs / scheduler / handlers"]
+    db[("Một MySQL 8.4: ticket + job + audit + ownership")]
+    experiments["experiments/p9-evaluation-v1; ngoài app, artifacts đã seal"]
+    ui --> api
+    api --> compatibility
+    api --> modules
+    modules --> platform
+    compatibility --> platform
+    worker --> analysis
+    worker --> dispatch
+    worker --> modules
+    worker --> db
+    platform --> db
+    dispatch --> platform
+    analysis --> platform
+    experiments -.-> analysis
+    experiments -.-> dispatch

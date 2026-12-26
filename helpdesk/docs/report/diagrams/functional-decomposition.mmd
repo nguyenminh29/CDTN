@@ -1,0 +1,26 @@
+flowchart TB
+    root["Điều phối hỗ trợ CNTT nội bộ"]
+    identity["Danh tính và quyền"]
+    intake["Tiếp nhận và chuẩn hóa"]
+    dispatch["Phân bổ theo batch"]
+    lifecycle["Xử lý và xác nhận"]
+    exception["Ngoại lệ và giám sát"]
+    evaluate["Đánh giá và truy vết"]
+    auth["Login; role union; resource scope"]
+    analyze["Create + job; NLP; policy; gate"]
+    solve["Snapshot; CP-SAT; validator; atomic commit"]
+    process["Accept; start; progress; resolve; close"]
+    review["Review; Critical; unable; reassign; reopen; SLA"]
+    evidence["Audit; bốn baseline; ba tầng kết quả"]
+    root --> identity
+    root --> intake
+    root --> dispatch
+    root --> lifecycle
+    root --> exception
+    root --> evaluate
+    identity --> auth
+    intake --> analyze
+    dispatch --> solve
+    lifecycle --> process
+    exception --> review
+    evaluate --> evidence

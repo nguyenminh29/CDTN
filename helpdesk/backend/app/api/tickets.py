@@ -1,3 +1,4 @@
+from app.modules.tickets.service_filter import ServiceFilter
 """Ticket APIs up to reception/comments; worker and auto-dispatch are outside P4."""
 from fastapi import APIRouter,Depends,Request,Header,Query
 from fastapi.responses import JSONResponse
@@ -9,6 +10,7 @@ from app.schemas.enums import TicketStatus,Priority
 from app.core.auth import scope,require,get_ticket
 from app.services.commands import execute
 from app.services.tickets import *
+from app.modules.tickets.queries import list_tickets, resolved_team_history, similar_resolved
 
 def install_tickets(app,actor,engine,settings):
     r=APIRouter(prefix='/api/v1')
@@ -20,20 +22,19 @@ def install_tickets(app,actor,engine,settings):
             lambda c,current:require(current,'ticket.create'),lambda c,current,_:create_ticket(c,current,payload,request.state.correlation_id,hint)))
     @r.get('/tickets')
     def listing(p=Depends(actor),page:int=Query(1,ge=1),page_size:int=Query(20,ge=1,le=100),
-                status:TicketStatus|None=None,priority:Priority|None=None,mine:bool=False,assigned:bool=False,review:bool=False):
+                status:TicketStatus|None=None,priority:Priority|None=None,mine:bool=False,assigned:bool=False,review:bool=False,
+                q:str=Query("",max_length=200),resolved_only:bool=False,service:ServiceFilter|None=None):
         with engine().connect() as c:
-            q=select(tickets).where(scope(p))
-            if status: q=q.where(tickets.c.ticket_status==status.value)
-            if priority: q=q.where(tickets.c.priority==priority.value)
-            if mine: q=q.where(tickets.c.requester_id==p.id)
-            if assigned: q=q.where(exists(select(assignments.c.id).join(technicians,technicians.c.id==assignments.c.technician_id).where(
-                assignments.c.ticket_id==tickets.c.id,assignments.c.ended_at.is_(None),technicians.c.user_id==p.id)))
-            if review:
-                require(p,'dispatch.review')
-                q=q.where(exists(select(reviews.c.id).where(reviews.c.ticket_id==tickets.c.id,reviews.c.status.in_(('OPEN','IN_REVIEW')))))
-            total=c.execute(select(func.count()).select_from(q.subquery())).scalar_one()
-            rows=c.execute(q.order_by(tickets.c.created_at.desc(),tickets.c.id.desc()).offset((page-1)*page_size).limit(page_size)).mappings()
-            return resource_json({'items':[public_ticket(t) for t in rows],'total':total,'page':page,'page_size':page_size})
+            return resource_json(list_tickets(c,p,page,page_size,status,priority,mine,assigned,review,q,resolved_only,service))
+    @r.get('/resolved-ticket-history')
+    def team_history(p=Depends(actor),q:str=Query('',max_length=200),
+                     page:int=Query(1,ge=1),page_size:int=Query(20,ge=1,le=100),service:ServiceFilter|None=None):
+        with engine().connect() as c:
+            return resource_json(resolved_team_history(c,p,q,page,page_size,service))
+    @r.get('/tickets/{tid}/similar-resolved')
+    def similar_history(tid:int,p=Depends(actor),limit:int=Query(5,ge=1,le=10)):
+        with engine().connect() as c:
+            return resource_json(similar_resolved(c,p,tid,limit))
     @r.get('/tickets/{tid}')
     def detail(tid:int,p=Depends(actor)):
         with engine().connect() as c: return ticket_view(c,p,get_ticket(c,p,tid))

@@ -1,0 +1,52 @@
+# P6-03 — Technician workspace
+
+12/11/2026, TECHNICIAN-P6-03-20261112-v1, phạm vi người dùng duyệt và xác nhận tiếp tục sau gián đoạn. P6-03 DONE; 31/51 task lõi, theo D-21 và verification của run này. Dependency P6-01/P6-02 đã đối chiếu source/artifact P6-02 trước ghi. ARCH-01 vẫn IN_PROGRESS; chưa đóng G3 hoặc các quality blocker.
+
+## Hành vi
+
+Technician dùng API thật để xem danh sách Assigned có phân trang và chi tiết; accept lưu accepted_at, start riêng; progress cập nhật số phút nguyên không âm, cho phép tăng thực tế và hiển thị OVERLOAD từ command/workload backend. Resolve bắt buộc solution, remaining=0, thả workload/slot nhưng assignment giữ hiệu lực đến requester close. Nút chỉ bật theo trạng thái, accepted_at, quyền và owner vừa tải. Progress trong WAITING_REQUESTER giữ trạng thái/reservation/deadline; không tự resume hoặc gọi start để vượt quy trình. Request-info/confirm-information vẫn theo contract P6-01; UI ngoại lệ chưa thuộc lát cắt này.
+
+Session cho phép ticket.read_own hoặc ticket.read_assigned; tài khoản kiêm role chuyển Requester/Technician. Requester workspace hiện có giữ hoạt động. Backend tiếp tục kiểm current account/role/resource trước mutation và replay. GET detail thành công qua Own/Dept không được coi là quyền xử lý: client đối chiếu assignment.technician_id với workload row có user_id bằng principal hiện hành. Mất owner thì khóa thao tác dù vẫn xem được Own. 403/404/409 tải lại principal/detail/workload và chặn snapshot cũ; 409 yêu cầu người dùng xem lại trước lệnh mới. UI không cấp thêm permission.
+
+Token/principal/snapshot chỉ ở memory. Poll 5 giây trên màn hình hiển thị; logout/401/expiry hủy request, xóa client/snapshot và unmount dữ liệu. Provider kiểm /users/me hiện hành; quyền đổi thì dừng client cũ, bỏ snapshot và remount bằng client mới trong cùng phiên memory. Không có permission phù hợp thì không hiển thị workspace. Một slot session cho toàn bộ lifecycle của mỗi ticket giữ nguyên key/path/method/payload và assignment identity, ngăn gửi chồng lệnh. Lỗi mạng/5xx giữ retry qua điều hướng; không thay expected_version cho lần gửi cũ. Owner assignment đổi không cho replay thao tác đang giữ. Loading/error/empty, phút và Asia/Barnaul · UTC+07:00 hiển thị rõ.
+
+Ô remaining đồng bộ về giá trị vừa lưu khi chưa có chỉnh sửa; polling giữ nội dung người dùng đang nhập. Dùng API/frontend/permission/schema/P5 protocol hiện có, không sửa source backend hoặc thêm dependency.
+
+## Bằng chứng
+
+- [Focused lifecycle MySQL](../../evidence/2026-11-12/P6-03/pytest-runtime-attempt-03.xml): 84 PASS, gồm 15 ca P6-03 mới. Kiểm pagination Assigned, Technician thuần/kiêm Requester, identity workload, new/cached accept/start/progress/resolve bị từ chối sau mất owner/role/account, Own vẫn đọc được, WAITING progress giữ trạng thái.
+- [Hồi quy](../../evidence/2026-11-12/P6-03/pytest-runtime-attempt-02.xml): 535 PASS cho lifecycle/P5/P4/engine/health; [runtime/audit](../../evidence/2026-11-12/P6-03/runtime-tests-attempt-02.json). Model pin offline chỉ dùng hồi quy, không holdout.
+- 40 [Browser checks](../../evidence/2026-11-12/P6-03/browser-checks.json), [retry/hash/protocol](../../evidence/2026-11-12/P6-03/checks.json), [build cuối](../../evidence/2026-11-12/P6-03/frontend-build-final.log), [verification](../../evidence/2026-11-12/P6-03/verification.json).
+- [Cold backup mới](../../evidence/2026-11-12/P6-03/cold-backup.json), [ownership](../../evidence/2026-11-12/P6-03/ownership.json), [setup-fault cleanup](../../evidence/2026-11-12/P6-03/setup-faults.json), [DB audit](../../evidence/2026-11-12/P6-03/final-db-audit.json), [shutdown](../../evidence/2026-11-12/P6-03/shutdown.json), [sau shutdown](../../evidence/2026-11-12/P6-03/runtime-after.json).
+- Ảnh [Assigned/phân trang](../../evidence/2026-11-12/P6-03/browser-02-assigned-pagination.png), [409](../../evidence/2026-11-12/P6-03/browser-03-real-409.png), [overload](../../evidence/2026-11-12/P6-03/browser-04-overload.png), [resolve giữ owner](../../evidence/2026-11-12/P6-03/browser-05-resolved-retains-owner.png), [Own không được xử lý](../../evidence/2026-11-12/P6-03/browser-08-owner-own-blocked.png), [mobile](../../evidence/2026-11-12/P6-03/browser-07-mobile.png), [remaining hiện hành](../../evidence/2026-11-12/P6-03/browser-13-current-remaining.png).
+
+## Giới hạn và các lần lỗi được giữ
+
+Assigned rows và owner-change/account/role fixture được dựng chỉ trong exact schema run; không tuyên bố đã có P7 reassign/review UI. Browser lifecycle/create/comment/close gọi API HTTP thật. Proxy loopback làm mất phản hồi sau commit, bump version hoặc đổi owner fixture ngay trước request; status 403/404/409/401 do backend thật trả. Không dùng fixture này để đóng G3 hoặc thay số đo chất lượng/P9.
+
+CUA getState không khởi tạo được: node_repl kernel exited, windows sandbox helper_unknown_error/setup refresh had errors. Dùng Edge có sẵn/profile riêng trên D, CDP và Node built-ins đã pin; không cài công cụ mới. Giữ warning Ant Design/bundle và TestClient hiện có. Focused attempt-01 có 83 PASS/1 FAIL do subprocess thiếu backend trong PYTHONPATH; attempt-03 sửa môi trường và PASS84. Hai lượt authority đầu lỗi selector tên tiền tố và driver nhập khi input còn loading; retry02 chờ input bật và chọn tên chính xác, chạy lại đầy đủ. Sửa ô remaining bị đánh dấu touched khi setFieldsValue làm giữ giá trị cũ; kiểm riêng sau sửa. Sau kiểm freeze, CDP giữ tab hidden làm một lượt form-current không tải Assigned; xác minh visibility=hidden, đóng đúng Edge/profile run và mở lại, form-current-retry PASS2. Giữ toàn bộ log/ảnh lỗi và schema cleanup tương ứng. Live harness JSON/cleanup PASS nhưng PowerShell wrapper báo exit1 cùng stderr TestClient warning; đã kiểm độc lập main/schema/process/cổng và snapshot cuối, không lấy exit wrapper này làm chứng cứ PASS.
+
+## Kiểm cuối và quan sát ngoài source
+
+14 exact schema run đã cleanup, gồm hai setup-fault sau migration/seed thật. DB chính21 bảng/p4_002 không drift, tám snapshot READ ONLY có cùng dữ liệu/DDL. Cold204/204 còn nguyên; MySQL15628→16044 shutdown êm/3307 rảnh, process có trước5416/6996 giữ; API/frontend/proxy và hai cây Edge của run đã dừng. 1.502 file được bảo vệ và1.236 evidence lịch sử nguyên; candidate13/config5/model11/analysis fingerprint/OpenAPI23/HEAD/Git index nguyên. Không holdout, không dependency/backend source/schema/migration changes.
+
+Riêng .codegraph/codegraph.db đổi hash so baseline trong khi có graph processes chạy sẵn. Task không gọi tool graph/reindex hoặc ghi/khôi phục index; chưa xác định tác nhân. Quan sát này được loại khỏi số file khẳng định nguyên vẹn và ghi trong checks/verification, không che bằng việc sửa baseline. Không tuyên bố index còn khớp source hoặc đã audit writer; cần xác minh ownership/freshness trước khi dùng graph ở lượt sau.
+
+## Chạy lại và khôi phục
+
+Tại D:\test\official project\helpdesk, luôn `. ./scripts/use-project-storage.ps1 | Out-Null`. Lần mới dùng evidence/backup/runtime/basetemp mới, không chạy đè runner này. Đọc guard và fixture trước chạy; PYTHONPATH cần cả backend và evidence run cho subprocess/audit. Node24.22.2/npm11.19.1; build bằng npm-cli portable `--prefix frontend run build`. API qua scripts/start-api.ps1 với HELPDESK_DB_CONFIG_FILE của schema run. Proxy loopback chỉ là harness nghiệm thu, không phải API sản phẩm.
+
+Backup source `.local/backups/p6-03-20261112-01`, runtime `.local/p6-03-20261112-01`, baseline/evidence `evidence/2026-11-12/P6-03`. Chỉ CREATE/migrate/seed/ghi exact schema đã journal ownership; main helpdesk_dev chỉ READ ONLY. Cold backup chỉ khi mọi file datadir có exclusive read handle; chỉ shutdown instance/PID/tree/port/datadir đã tạo và xác minh. Cleanup finally kể cả setup lỗi. Khôi phục source từ đúng bản backup SHA256 khi được giao; loại bỏ đúng file mới trong baseline khi được duyệt, giữ evidence lỗi. Không Git reset/clean, restore datadir đang chạy, sửa DB chính, migration/candidate/lock/holdout. Không Git commit/push.
+
+## Phạm vi P6-04 đề nghị — chưa triển khai
+
+Sau khi P6-03 được xác minh DONE, P6-04 đủ dependency P6-02/P6-03/P5-05/P4-04. Đề nghị Supervisor workspace nền chỉ đọc queue/reason/blocker, detail/effective/candidates, workload và audit; chạy demo xuyên Requester → worker NLP/CP-SAT auto commit → Technician accept/start/resolve → Requester close bằng UI thật. G3 chỉ xét sau bằng chứng P6-04. Action review/correct/manual assign/reassign/reopen/escalate nâng cao vẫn ở P7.
+
+GET tickets (review filter), ticket detail/events và technicians/workload đã có; /supervisor/review-cases và /tickets/{id}/candidates chưa có trong OpenAPI23, là phần đọc còn phải triển khai cho P6-04. Không giả lập candidates hoặc suy reason từ màu trạng thái. Candidates chỉ là hiện trạng tham khảo, không gọi solver/ghi assignment trên HTTP; không sửa engine, policy hay contract mutation hiện có.
+
+Danh sách đề nghị để người dùng duyệt riêng, chưa ghi file nào của P6-04:
+
+- Tạo frontend/src/app/SupervisorApp.tsx, features/supervisor/{Workspace.tsx,TicketDetail.tsx,contracts.ts}, shared/ui/TicketStatus.tsx; sửa frontend/src/{App.tsx,api.ts,styles.css}, features/auth/session.tsx, features/{requester,technician}/{Workspace.tsx,TicketDetail.tsx} để chọn workspace theo permissions và dùng chung status component.
+- Tạo backend/app/modules/reviews/{router.py,schemas.py,queries.py} và modules/dispatch/{router.py,schemas.py,queries.py}; sửa reviews/repository.py, dispatch/repository.py và api/routes.py để cung cấp hai GET đã có trong research02, scope dispatch.review/current permission, projection riêng Supervisor, pagination, timestamp/as_of/version. DTO đọc mới additive; giữ endpoint/response cũ, không mutation mới.
+- Tạo backend/tests/unit/test_supervisor_queries.py và backend/tests/integration/test_supervisor_mysql.py; tạo docs/implementation/p6-supervisor.md; sửa runbook và đúng phần P6-04/nhật ký/decision file10. Evidence/backup/runtime/basetemp run mới, cold backup/current ownership/cleanup setup lỗi/stop riêng run/main READ ONLY; model pin offline cho demo, không holdout/dependency mới.
+- Kiểm MySQL quyền/cross-role/INTERNAL/current resources/candidate exclusions/read-only invariant, hồi quy P6/P5/P4, build Node pin, browser cả ba workspace và demo thường thật. Chỉ P6-04 DONE/32 trên51 và xét G3 nếu mọi điều kiện đúng bằng chứng; ARCH-01/quality blocker giữ đến nghiệm thu riêng. Dừng trước P7, commit/push. Nếu tiền kiểm phát hiện cần file hoặc thay baseline khác, trình riêng trước ghi.

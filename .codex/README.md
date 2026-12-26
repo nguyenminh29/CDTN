@@ -2,6 +2,8 @@
 
 Rule dự án là [AGENTS.md](../AGENTS.md); research vẫn là nguồn chuẩn. File này ghi cách nạp và phạm vi khảo sát ngày **06/11/2026**, không thay bảng trạng thái file 10.
 
+**Đường dẫn hiện hành — 23/12/2026:** workspace là `D:\CDTN\official project`; chạy lệnh ứng dụng từ `D:\CDTN\official project\helpdesk`. `D:\test\official project` chỉ là junction tương thích. Dùng phần đầu [runbook](../helpdesk/docs/runbook.md) cho lệnh hiện tại; số liệu và đường dẫn trong các snapshot khảo sát bên dưới được giữ nguyên lịch sử. Venv trên D vẫn phụ thuộc Python gốc trên C theo [START_HERE](../research/START_HERE.md).
+
 ## Thành phần và cách nạp
 
 | Thành phần | Vai trò |
@@ -14,7 +16,7 @@ Rule dự án là [AGENTS.md](../AGENTS.md); research vẫn là nguồn chuẩn.
 
 Codex đọc hướng dẫn qua AGENTS. File .rules kiểm prefix lệnh, không chứa nghiệp vụ bằng Markdown. Skill repository đặt ở .agents/skills, được khám phá từ CWD lên Git root; không cần sao chép vào .codex/skills hoặc thư mục người dùng. Hai skill có thể được chọn theo mô tả mặc định hoặc gọi bằng $helpdesk-task-preflight / $helpdesk-verify-change.
 
-Project .codex chỉ được nạp khi project trusted. Cấu hình người dùng quan sát trong phiên này đã ghi D:/test/official project là trusted; phiên này không sửa cấu hình người dùng. Khởi động lại Codex để nạp rules mới; skill thường được phát hiện tự động, khởi động lại nếu chưa xuất hiện. Tạo file chưa chứng minh phiên đang mở đã nạp lại policy.
+Project .codex chỉ được nạp khi project trusted. Ghi nhận khảo sát ngày 06/11/2026: cấu hình người dùng khi đó có D:/test/official project là trusted. Đây là ghi nhận lịch sử, không xác nhận trust cho đường dẫn D:/CDTN/official project hiện tại; đợt cập nhật đường dẫn không sửa cấu hình người dùng. Khởi động lại Codex để nạp rules mới; skill thường được phát hiện tự động, khởi động lại nếu chưa xuất hiện. Tạo file chưa chứng minh phiên đang mở đã nạp lại policy.
 
 Prefix rules chỉ bổ trợ, không bao phủ mọi git -C, executable tuyệt đối, alias/wrapper, cú pháp shell hoặc công cụ ghi khác. Approval phạm vi theo AGENTS vẫn áp dụng. Rule không chặn Python/pytest/Node và không tự cho phép DB/worker. Với git reset/clean đã được duyệt, execution policy vẫn có thể yêu cầu xác nhận riêng; không diễn giải đó thành cần chốt lại nghiệp vụ.
 

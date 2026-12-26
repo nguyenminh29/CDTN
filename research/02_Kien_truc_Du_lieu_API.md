@@ -327,6 +327,8 @@ Migration đầy đủ phải thêm FK policy/run nếu schema đã có, trườ
 
 ### 11.7. Checklist migration
 
+**Bổ sung D-50 — 02/12/2026:** Migration additive `p4_003_intake` thêm `ticket_intake_inputs` (unique ticket/revision, answers và input hash) và `intake_assessments` (proof liên kết analysis/input/policy/config/candidate/effective hashes); không sửa p4_001/p4_002/schema_v1. Thử trước trên bản sao của schema main12 ticket, giữ dữ liệu/DDL cũ ngoài Alembic marker. Không seed lại hoặc chép DB trial80 ticket lên main. Ticket cũ giữ policy/owner/revision/deadline. Migration không có destructive downgrade; rollback phải đồng bộ source/config/DB và không xóa write phát sinh.
+
 1. Đọc schema thực và dữ liệu demo; mapping các entity hiện có; xác định các assignment trùng trước khi tạo guard.
 2. Backup và clone DB; ghi phiên bản MySQL/driver/SQLAlchemy thực.
 3. Thêm bảng/cột nullable tương thích; backfill theo dữ liệu có thật.
@@ -366,6 +368,8 @@ Dashboard vận hành demo và bảng thực nghiệm phải được phân bi�
 ## 13. REST API và hợp đồng thao tác
 
 ### 13.1. Quy ước
+
+**Bổ sung D-50:** CreateTicket và bổ sung đầu vào có thể nhận `intake_answers={service,symptom}`; không nhận owner, task kết luận hay score do client áp đặt. Hai câu trả lời bắt buộc ở form web mới/OPEN; không biến chúng thành breaking requirement cho payload API v1 cũ. Sau giao vẫn theo public comment/review, giữ owner. Projection intake chỉ theo quyền ticket hiện hành, không lộ INTERNAL hoặc credential. Phạm vi hiện tại là rehearsal, chưa cutover main.
 
 Prefix `/api/v1`. ID định danh tài nguyên; thời gian ISO 8601 UTC; enum và field thống nhất với data dictionary. Pagination dạng page/page_size hoặc cursor, chọn một trong code và OpenAPI; mẫu v1 page/page_size, max 100. Không trả toàn bộ comment nội bộ hoặc thông tin technician không cần thiết cho requester.
 
@@ -410,6 +414,7 @@ Error envelope:
 | POST `/tickets/{id}/start` | Assigned | Chuyển IN_PROGRESS từ ASSIGNED đã accept |
 | POST `/tickets/{id}/progress` | Assigned | remaining_minutes, note; state/capacity protocol |
 | POST `/tickets/{id}/request-info` | Assigned hoặc Supervisor | WAITING_REQUESTER nếu đang xử lý; review nếu chưa giao |
+| POST `/tickets/{id}/confirm-information` | Assigned | Chỉ technician đang owner; WAITING_REQUESTER → IN_PROGRESS; expected_version, reason không rỗng và Idempotency-Key; giữ assignment/accepted_at/remaining/reservation/deadline; kiểm account/quyền/ownership hiện hành trước replay; mutation mới kiểm trạng thái nguồn |
 | POST `/tickets/{id}/unable` | Assigned | Lý do không thể xử lý; tạo review, giữ owner |
 | POST `/tickets/{id}/resolve` | Assigned | Solution bắt buộc; release load |
 | POST `/tickets/{id}/confirm-close` | Own, hoặc quyền đóng thay | Chỉ từ RESOLVED; close event |

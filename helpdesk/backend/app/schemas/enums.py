@@ -72,6 +72,7 @@ class ReviewStatus(StrEnum):
 
 
 class Reason(StrEnum):
+    INQUIRY_OR_HYPOTHETICAL = 'INQUIRY_OR_HYPOTHETICAL'
     INCOMPLETE_INFO = 'INCOMPLETE_INFO'
     AMBIGUOUS = 'AMBIGUOUS'
     OTHER = 'OTHER'

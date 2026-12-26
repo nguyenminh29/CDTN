@@ -10,7 +10,7 @@ description: "Kiểm tra task, dependency, baseline research và phạm vi file 
 ## Xác định đúng bản làm việc
 
 - Tìm repository bằng git rev-parse --show-toplevel; kiểm tra đường dẫn thực trên D: và thay đổi hiện có, kể cả file untracked. Đọc [AGENTS](../../../AGENTS.md) và thực hiện checklist đọc đầu phiên trong đó.
-- Workspace hiện tại có research/ và helpdesk/ trực tiếp ở root. START_HERE/runbook còn dẫn mirror gốc trên D:/CodexData; dùng ứng dụng trong workspace đang được giao. Không chuyển sang bản gốc để né lỗi đường dẫn hoặc thiếu artifact.
+- Workspace hiện hành là D:/CDTN/official project, có research/ và helpdesk/ trực tiếp ở root. Chạy lệnh ứng dụng từ D:/CDTN/official project/helpdesk. Mirror gốc trên D:/CodexData chỉ đọc để đối chiếu; các đường dẫn cũ trong evidence/nhật ký là lịch sử. Không chuyển sang bản gốc để né lỗi đường dẫn hoặc thiếu artifact.
 - [Bản đồ khảo sát](../../../.codex/README.md) chỉ giúp tìm source. Kiểm lại đường dẫn bằng rg --files; không coi bản đồ hoặc snapshot ngày cũ là trạng thái hiện tại.
 
 ## Lấy trạng thái và căn cứ

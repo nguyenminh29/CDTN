@@ -4,16 +4,16 @@ import hashlib,json,uuid
 from sqlalchemy import select,insert,update,func
 from app.models import *
 from app.core.config import APP_ROOT
-from app.core.auth import require,get_ticket,is_staff,DomainError
+from app.core.auth import require,get_ticket,is_staff
+from app.shared.errors import DomainError
 from app.services.commands import expected,event,notify
-from app.services.resources import active_policy,resource_json
-from app.services.seed import canonical_hash
+from app.services.resources import resource_json
+from app.modules.policies.service import active_policy
+from app.modules.analysis.configuration import analysis_hash
+from app.shared.hashing import canonical_hash
+from app.modules.tickets.queries import public_ticket, requester_progress
+from app.modules.tickets.repository import public_assignment
 from app.schemas.enums import Priority
-
-# Immutable config fingerprints only; no model or solver is imported.
-def analysis_hash(policy_hash):
-    files=['configs/nlp-candidate-v1.json','configs/nlp-rules-v1.json','configs/references-v1.json','configs/taxonomy-v1.json','backend/app/nlp/model-lock.json']
-    return canonical_hash({'files':{f:hashlib.sha256((APP_ROOT/f).read_bytes()).hexdigest() for f in files},'policy':policy_hash})
 
 def preliminary_hint(title,description):
     # UC-02 preliminary Critical rules, outside the write transaction; no inference.
@@ -34,18 +34,17 @@ def open_review(c,tid,revision,reason,blocker,event_id):
     c.execute(insert(reviews).values(ticket_id=tid,input_revision=revision,reason_code=reason,blocker=blocker,dedupe_key=f'ticket:{tid}:reason:{reason}:revision:{revision}'))
     for uid in supervisors(c): notify(c,uid,tid,event_id,reason,'Ticket cần IT xem xét: '+reason)
 
-def public_ticket(t):
-    fields=('id','code','requester_id','title','description','impact','urgency','input_revision','row_version','ticket_status','dispatch_status','priority',
-        'estimated_minutes','remaining_minutes','due_at','solution','created_at','updated_at','resolved_at','closed_at')
-    return {k:t[k] for k in fields}
 
 def ticket_view(c,p,t):
     staff=is_staff(c,p,t)
     body=public_ticket(t)
     if staff:
         body.update({k:t[k] for k in ('current_analysis_id','category_id','policy_version_id','information_source','validated_revision','validated_by','validated_at','effective_data_hash')})
-    owner=c.execute(select(assignments.c.id,assignments.c.technician_id,assignments.c.assigned_at).where(assignments.c.ticket_id==t['id'],assignments.c.ended_at.is_(None))).mappings().first()
+    from app.modules.analysis.intake.repository import public as intake_public
+    body['intake_status']=intake_public(c,t['id'],t['input_revision'])
+    owner=public_assignment(c,t['id'])
     body['assignment']=dict(owner) if owner else None
+    body['requester_progress']=requester_progress(c,p,t,owner)
     body['comments']=comment_page(c,p,t,1,100)['items']
     return resource_json(body)
 
@@ -55,9 +54,11 @@ def create_ticket(c,p,payload,correlation,hint):
     critical=hint or priority==Priority.P1_CRITICAL
     if critical: priority=Priority.P1_CRITICAL
     due=at+timedelta(minutes=policy.resolution_sla_minutes[priority])
-    values=dict(code='HD-'+uuid.uuid4().hex[:20].upper(),requester_id=p.id,**payload.model_dump(mode='json'),
+    values=dict(code='HD-'+uuid.uuid4().hex[:20].upper(),requester_id=p.id,**payload.model_dump(mode='json',exclude={'intake_answers'}),
         priority=priority.value,priority_rank=list(Priority).index(priority),policy_version_id=pr['id'],due_at=due,created_at=at,updated_at=at)
     tid=c.execute(insert(tickets).values(**values)).inserted_primary_key[0]
+    from app.modules.analysis.intake.repository import store_input
+    store_input(c,{'id':tid,'input_revision':1,**values},payload.intake_answers)
     e=event(c,p.id,'CREATED',correlation,tid,after={'input_revision':1,'ticket_status':'OPEN','dispatch_status':'PENDING_ANALYSIS','critical_hint':critical})
     jid=add_analysis_job(c,tid,1,analysis_hash(pr['config_hash']))
     notify(c,p.id,tid,e,'CREATED','Ticket đã được ghi nhận, đang chờ phân tích.')
@@ -80,13 +81,15 @@ def supplement(c,p,t,payload,correlation,hint):
     changes={k:getattr(payload,k) for k in ('title','description','impact','urgency') if getattr(payload,k) is not None}
     if mode=='COMMENT':
         body='\n'.join(f'{k}: {v}' for k,v in changes.items())
+        if payload.intake_answers:
+            body+='\n'+payload.intake_answers.service+' — '+payload.intake_answers.symptom
         cid=c.execute(insert(comments).values(ticket_id=t['id'],author_id=p.id,body=body,visibility='PUBLIC_TO_REQUESTER')).inserted_primary_key[0]
         c.execute(update(tickets).where(tickets.c.id==t['id']).values(row_version=t['row_version']+1,updated_at=now()))
         event(c,p.id,'SUPPLEMENT_COMMENTED',correlation,t['id'],after={'comment_id':cid},reason=payload.reason)
         return 200,{'id':t['id'],'mode':'COMMENT','comment_id':cid,'row_version':t['row_version']+1,'input_revision':t['input_revision']}
     if t['ticket_status'] in ('RESOLVED','CLOSED'): raise DomainError(409,'INPUT_CHANGE_NOT_ALLOWED')
     changes={k:(v.value if hasattr(v,'value') else v) for k,v in changes.items() if v!=t[k]}
-    if not changes: raise DomainError(422,'NO_INPUT_CHANGE')
+    if not changes and payload.intake_answers is None: raise DomainError(422,'NO_INPUT_CHANGE')
     revision=t['input_revision']+1
     pr=c.execute(select(policies).where(policies.c.id==t['policy_version_id'])).mappings().one()
     from app.schemas.configuration import Policy
@@ -104,6 +107,8 @@ def supplement(c,p,t,payload,correlation,hint):
         # Previous effective snapshot is retained in immutable event/analysis history.
         c.execute(required_skills.delete().where(required_skills.c.ticket_id==t['id']))
     c.execute(update(tickets).where(tickets.c.id==t['id']).values(**values))
+    from app.modules.analysis.intake.repository import store_input
+    store_input(c,{**dict(t),**values,'id':t['id']},payload.intake_answers)
     e=event(c,p.id,'INPUT_SUPPLEMENTED',correlation,t['id'],before={'input_revision':t['input_revision'],'input':{k:t[k] for k in changes},
         'required_skills':old_requirements,'effective':{k:t[k] for k in ('category_id','priority','estimated_minutes','remaining_minutes','effective_data_hash','current_analysis_id')}},
         after={'input_revision':revision,'input':changes,'owner_preserved':owned},reason=payload.reason)

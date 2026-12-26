@@ -5,8 +5,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
-from app.core.config import Settings
-from app.core.database import Database
+from app.platform.config import Settings
+from app.platform.database import Database
 from app.api.routes import install_api
 
 

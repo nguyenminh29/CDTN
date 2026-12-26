@@ -132,8 +132,7 @@ def main():
     presence = {name: (ROOT / name).exists() for name in required}
 
     searches = []
-    roots = [WORKSPACE, Path("D:/cđtn"), Path("C:/Users/AD/source/repos"),
-             Path("C:/Users/AD/Documents/Codex"), Path("C:/Users/AD/.codex/worktrees")]
+    roots = [WORKSPACE]
     marker = re.compile(r"(contract|policy|snapshot|assignment|10_Ke_|START_HERE|P[345][-_]|alembic\.ini)", re.I)
     for root in roots:
         print(f"Searching selected source location: {root}", flush=True)

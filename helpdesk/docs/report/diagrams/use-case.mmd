@@ -1,0 +1,32 @@
+flowchart LR
+    requester["Requester — Own"]
+    technician["Technician — Assigned / bản thân"]
+    supervisor["Helpdesk / Supervisor — Dept theo capability"]
+    manager["IT Manager — nguồn lực / policy / report.read"]
+    admin["System Administrator — cấu hình kỹ thuật"]
+    subgraph system["IT Helpdesk — ranh giới hệ thống"]
+        create(["Tạo / theo dõi / bổ sung / comment công khai"])
+        close(["Confirm-close / yêu cầu reopen"])
+        work(["Accept / start / progress / resolve / unable"])
+        availability(["Availability bản thân"])
+        review(["Review / correct / validate / request-info"])
+        reassign(["Manual assign / reassign / escalation"])
+        resource(["Quản lý nguồn lực"])
+        policy(["Quản lý policy version"])
+        report(["Báo cáo SLA / dispatch tổng hợp"])
+        config(["Tài khoản / role / taxonomy"])
+        auto(["Nội bộ: NLP → policy/gate → auto batch"])
+    end
+    requester --> create
+    requester --> close
+    technician --> work
+    technician --> availability
+    supervisor --> review
+    supervisor --> reassign
+    supervisor --> resource
+    manager --> resource
+    manager --> policy
+    manager --> report
+    admin --> resource
+    admin --> config
+    create -.-> auto

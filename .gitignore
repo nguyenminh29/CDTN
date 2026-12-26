@@ -12,6 +12,8 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .cache/
+.vite/
+.vite-temp/
 .smoke-dist/
 dist/
 build/
@@ -32,6 +34,37 @@ coverage/
 /outputs/bm03-work/*.png
 /outputs/bm03-work/reference.docx
 /finish-drive-migration.ps1
+
+# Release preparation copies and downloadable bundles; keep originals on disk.
+# Final source/offline ZIPs belong in a release, not in the Git source history.
+/outputs/P10-03-20261120-01/staging/
+/outputs/P10-03-20261120-01/*.zip
+/outputs/P10-04-20261121-01/extracted/
+/outputs/P10-04-20261121-01/build-*/
+/outputs/P10-04-20261121-01/preview/
+/outputs/P10-04-20261121-01/preview-02/
+# Keep final slides, preview-03, manifests, authoring scripts and final documents.
+
+# Document review intermediates only; do not hide report figures or UI evidence.
+/outputs/report-*/page-*.png
+/outputs/report-*/sheet-*.png
+/outputs/report-*/contact-*.png
+/outputs/report-*/final-contact-*.png
+/outputs/report-*/list-page-*.png
+/outputs/report-*/stage-*.docx
+/outputs/report-*/source.txt
+/outputs/report-*/pdf-text.txt
+/outputs/report-*/review.pdf
+/outputs/*/qa/**/page-*.png
+/outputs/*/qa/**/page-*.jpg
+/outputs/*/qa/**/contact-*.png
+/outputs/*/qa/**/contact-*.jpg
+/outputs/*/qa/**/sheet-*.png
+/outputs/*/qa/**/sheet-*.jpg
+
+# Immutable raw failure evidence contains bearer JWTs: retain locally only.
+# Its public redacted counterpart under evidence/2026-11-21/P10-03 stays eligible.
+/helpdesk/evidence/2026-11-13/P7-03/pytest-runtime-attempt-01.xml
 
 # Synced, read-only originals; curated research and deliverables stay versioned
 /sources/

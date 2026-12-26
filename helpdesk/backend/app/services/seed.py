@@ -1,5 +1,5 @@
 """Non-destructive synthetic seed. Existing records, hashes and history are preserved."""
-import hashlib,json,secrets
+import json,secrets
 from datetime import datetime,timezone
 from sqlalchemy import select,insert
 from pwdlib import PasswordHash
@@ -7,10 +7,8 @@ from app.core.config import APP_ROOT
 from app.models import *
 from app.schemas.configuration import load_configuration
 from app.schemas.enums import Role
+from app.shared.hashing import canonical_hash
 
-
-def canonical_hash(data):
-    return hashlib.sha256(json.dumps(data,sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
 
 def seed(connection, password):
     if connection.execute(select(events.c.id).where(events.c.type=='SEED_INITIALIZED',events.c.source=='SEED')).first(): return

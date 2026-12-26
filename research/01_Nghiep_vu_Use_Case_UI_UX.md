@@ -318,12 +318,14 @@ Ticket vào batch tự động khi đồng thời:
 
 1. OPEN, chưa có assignment đang hiệu lực; input revision đã được phân tích hoặc xác thực thủ công.
 2. Category xác định trong taxonomy; mandatory skills hợp lệ; estimate dương; priority và deadline đã tính.
-3. Gate NLP đạt score/margin và completeness, **hoặc** Supervisor đã manual validate dữ liệu cho đúng revision.
+3. Gate NLP đạt score/margin và completeness, **hoặc** Supervisor đã manual validate dữ liệu cho đúng revision. Với policy intake được kích hoạt theo D-50, có thể dùng nguồn `STRUCTURED_INTAKE` có bằng chứng tiếp nhận hợp lệ như phần bổ sung dưới đây.
 4. Không phải P1; không có Critical signal chưa giải quyết; không có review blocker còn mở.
 5. Không có SLA risk blocker theo policy đã chọn.
 6. Được đưa vào batch nguồn lực hiện hành; chỉ thực sự giao nếu solver tìm được phương án hợp lệ và commit revalidation thành công.
 
 Manual validation thay phần kiểm tra độ tin cậy thông tin bằng quyết định có trách nhiệm của Supervisor, không sửa score lên 1.0. P1 được giao thủ công có kiểm tra nguồn lực; không dùng manual validation để cho P1 vào luồng auto thông thường.
+
+**Bổ sung D-50 — 02/12/2026, trước hết nghiệm thu trên bản sao DB chính:** `STRUCTURED_INTAKE` dùng thiết bị/dịch vụ và hiện tượng gắn với đúng input revision để xác định task/skill tiếp nhận theo policy immutable. Phải kiểm candidate/config/input/policy/effective hashes và tái kiểm proof tại snapshot/commit; không sửa cosine hoặc giả nhãn manual validation. Inquiry/giả định, đã hết lỗi, mâu thuẫn/đa vấn đề và thông tin chưa rõ tiếp tục review. Các điều kiện 1–2 và 4–6 vẫn bắt buộc. Policy v1 và ticket cũ giữ hành vi/fingerprint cũ; không chuyển policy hay reanalyze hàng loạt. Đây chưa phải quyết định cutover bản chính hoặc đóng quality gate.
 
 ### 5.4. Review blocker và queue có thể thử lại
 
@@ -383,6 +385,8 @@ Khi vẽ Use Case Diagram, đặt auto analysis/assignment là hành vi bên tro
 **Ngoại lệ:** Dữ liệu không hợp lệ trả 422; không có quyền 403; key lặp cùng payload trả kết quả trước; key lặp khác payload trả 409. Không trả “đã phân công” chỉ vì đã tạo job.
 
 ### 6.3. UC-03 — NLP và route
+
+**Bổ sung D-50:** Form mới/OPEN luôn hiện hai câu hỏi thiết bị/dịch vụ và hiện tượng, có lựa chọn chưa rõ; API cũ vẫn nhận payload không có `intake_answers`. Với policy intake, lưu câu trả lời/proof immutable và source `STRUCTURED_INTAKE` riêng, vẫn giữ raw NLP/model metadata. Khi đầu vào mới có proof hợp lệ, chỉ tự kết thúc review thông tin ở revision cũ chưa được Supervisor nhận xử lý, thuộc tập reason được version hóa (AMBIGUOUS, LOW_SCORE, LOW_MARGIN, OTHER, INCOMPLETE_INFO, UNKNOWN_SKILL, POSSIBLE_MULTI_ISSUE), trong cùng transaction có audit. Không tự đóng inquiry/Critical/SLA/exception hoặc review có người phụ trách.
 
 **Tiền điều kiện:** Có job NLP chưa xử lý cho đúng input revision.  
 **Hậu điều kiện:** Lưu analysis, effective structured ticket data và route; hoặc review case lỗi phân tích.

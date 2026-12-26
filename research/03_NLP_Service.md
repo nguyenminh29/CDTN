@@ -67,6 +67,8 @@ Urgency suggestion dùng rule dễ kiểm tra: đang bị chặn, không có wor
 
 ### 8.5. Gate và chọn ngưỡng
 
+**Bổ sung D-50 — 02/12/2026:** Với policy intake đã kích hoạt, nguồn `STRUCTURED_INTAKE` có thể đáp ứng gate thông tin bằng proof revision-bound được xác minh độc lập với raw cosine; tiếp tục mọi blocker Critical/P1/độ dài/lỗi NLP/urgency conflict và gate nguồn lực/SLA. Raw NLP v1 vẫn chạy và được lưu nguyên, không nâng score hoặc tạo marker `MANUAL_VALIDATED`. Công thức v1 dưới đây tiếp tục áp dụng nguyên cho policy/ticket v1. Hash v1 không phụ thuộc version intake; chỉ policy hash intake chính xác mới thêm identity candidate. Nghiệm thu trước trên bản sao; chưa kết luận tăng chất lượng NLP hoặc cho phép chuyển main chỉ từ fixture PASS.
+
 ```text
 manual_validated_for_current_revision = xác thực bởi Supervisor có audit
 nlp_pass = score >= tau_score AND margin >= tau_margin

@@ -106,6 +106,8 @@ Khởi đầu khoảng 20–25 test cases có expected outcome rõ, nhiều case
 
 ### 16.4. Metrics NLP
 
+**Bổ sung D-50 — 02/12/2026:** Khi thử structured intake, báo riêng source/policy/candidate, số tiếp nhận thông tin đúng, số đủ điều kiện tự động, số AUTO đã commit và lỗi trong từng nhóm. Không gọi coverage của rule/câu hỏi là accuracy embedding, không cộng test chức năng vào mẫu đánh giá chất lượng. Giữ nguyên số đo P9/v1 và các kết quả synthetic đã công bố; chưa có nhãn mù độc lập nên NLP-QUAL-01/ENGINE-QUAL-01 tiếp tục OPEN. Lượt rehearsal không mở holdout hoặc tune model/reference/threshold.
+
 | Metric | Định nghĩa/denominator |
 | --- | --- |
 | Category accuracy | Số category đúng / toàn bộ test samples; nêu cách tính OTHER/abstain |

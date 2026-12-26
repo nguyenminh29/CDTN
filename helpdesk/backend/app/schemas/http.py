@@ -49,7 +49,10 @@ class PolicyCreate(Contract):
 class Activate(VersionedCommand):
     reason:Annotated[str,Field(min_length=1,max_length=2000)]
 
+from app.modules.analysis.intake.contracts import IntakeAnswers
+
 class Supplement(VersionedCommand):
+    intake_answers:IntakeAnswers|None=None
     mode:Literal['AUTO','INPUT','COMMENT']='AUTO'
     title:Annotated[str,Field(min_length=1,max_length=255)]|None=None
     description:Annotated[str,Field(min_length=1,max_length=20000)]|None=None
@@ -58,7 +61,7 @@ class Supplement(VersionedCommand):
     reason:Annotated[str,Field(min_length=1,max_length=2000)]
     @model_validator(mode='after')
     def changed(self):
-        if all(getattr(self,k) is None for k in ('title','description','impact','urgency')): raise ValueError('Input fields required')
+        if self.intake_answers is None and all(getattr(self,k) is None for k in ('title','description','impact','urgency')): raise ValueError('Input fields required')
         return self
 
 class Comment(Contract):

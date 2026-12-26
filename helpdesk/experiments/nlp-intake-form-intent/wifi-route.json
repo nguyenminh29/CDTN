@@ -1,0 +1,9 @@
+{
+  "scope": "EXPERIMENT_ONLY_NOT_PRODUCTION_POLICY",
+  "task": "WIFI_CONNECTION",
+  "label": "Kết nối Wi-Fi",
+  "category": "NETWORK",
+  "required_skills": [{"code":"WIFI_VPN","skill_id":3,"min_level":3,"mandatory":true,"importance":1.0,"source":"EXPERIMENT_WIFI_MAPPING","evidence":null}],
+  "estimated_minutes": 45,
+  "provenance": "Existing taxonomy WIFI_VPN id3; min_level and estimate borrowed from VPN_ACCESS as explicit demo assumptions, not measured Wi-Fi policy. User approved isolated Wi-Fi branch in chat 2026-11-29."
+}

@@ -2,7 +2,7 @@
 
 Thư mục tập trung các tài liệu Markdown và bộ lab của dự án. Giữ nguyên tên và số thứ tự để dễ tra cứu và duy trì các liên kết hiện có.
 
-**Lưu trữ từ 05/11/2026:** Dùng thư mục dự án ở `D:\CodexData\.chatgpt-projects\g-p-6ac071b07cb88191927555708c8dd823`. Code, output, model, runtime và cache/file tạm của công việc dự án đặt trên D theo [START_HERE](START_HERE.md); không tạo bản làm việc mới trên C.
+**Lưu trữ hiện hành — cập nhật 23/12/2026:** Dùng thư mục dự án ở `D:\CDTN\official project`; ứng dụng ở `D:\CDTN\official project\helpdesk`. Code, output, model, runtime và cache/file tạm đặt trên D theo [START_HERE](START_HERE.md). Mirror và đường dẫn cũ trong evidence/nhật ký được giữ để đối chiếu lịch sử. Venv vẫn phụ thuộc Python gốc trên C như ghi trong START_HERE; không tạo bản làm việc mới trên C.
 
 **Mở chat triển khai mới:** Đọc [START_HERE — Bàn giao ngữ cảnh và phạm vi đã chốt](START_HERE.md), rồi giao task/chặng cụ thể. Chat mới đọc tài liệu và trạng thái code hiện tại; không cần chép lại toàn bộ lịch sử chat cũ.
 

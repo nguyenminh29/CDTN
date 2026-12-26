@@ -1,0 +1,18 @@
+sequenceDiagram
+    participant R as Requester / UI
+    participant A as API / auth
+    participant S as Ticket + transaction service
+    participant D as MySQL
+    R->>A: POST /api/v1/tickets + key + title/description/impact/urgency
+    A->>S: current principal; preliminary Critical hint ngoài write
+    S->>D: BEGIN; lock dispatch_state; current quyền trước replay
+    S->>D: Idempotency record: user + operation + key / payload hash
+    alt Cùng key / payload đã DONE
+        D-->>S: response cũ sau current authorization
+    else Mutation mới
+        S->>D: Ticket OPEN/PENDING_ANALYSIS + CREATED + NLP_ANALYZE job
+        S->>D: Notification; Critical review/alert nếu phát hiện; receipt + version
+    end
+    S->>D: COMMIT (hoặc rollback toàn bộ nếu lỗi)
+    S-->>A: status / body sau commit; không encode/solve trong HTTP
+    A-->>R: 201 ticket + job_id; retry key khác payload → 409

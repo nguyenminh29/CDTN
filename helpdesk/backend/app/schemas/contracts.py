@@ -40,7 +40,10 @@ class Contract(BaseModel):
     model_config = ConfigDict(extra='forbid', frozen=True, str_strip_whitespace=True)
 
 
+from app.modules.analysis.intake.contracts import IntakeAnswers
+
 class CreateTicket(Contract):
+    intake_answers: IntakeAnswers | None = None
     title: Annotated[str, Field(min_length=1, max_length=255)]
     description: Annotated[str, Field(min_length=1, max_length=20000)]
     impact: Level
@@ -149,7 +152,7 @@ class EffectiveTicketData(Contract):
     input_revision: PositiveInt
     row_version: PositiveInt
     effective_data_hash: Hash
-    information_source: Literal['NLP_POLICY', 'MANUAL_VALIDATED']
+    information_source: Literal['NLP_POLICY', 'MANUAL_VALIDATED', 'STRUCTURED_INTAKE']
     validation: ValidationMarker | None = None
 
     @model_validator(mode='after')

@@ -1,11 +1,14 @@
 # Bắt đầu một chat triển khai IT Helpdesk
 
 **Cập nhật:** 05/11/2026.  
+**Đường dẫn hiện hành cập nhật:** 23/12/2026 — `D:\CDTN\official project`.
 **Mục đích:** Bàn giao ngữ cảnh cho chat mới trong dự án “Chuyên đề tốt nghiệp”, để không phải kể lại toàn bộ lịch sử thảo luận. Đây là chỉ dẫn đọc tài liệu; không thay thế đặc tả hoặc tạo thêm một bảng tiến độ.
 
 ## Quy ước lưu trữ bắt buộc từ 05/11/2026
 
-Người dùng yêu cầu lưu công việc của dự án trên **ổ D** vì ổ C gần đầy. Thư mục làm việc chính là `D:\CodexData\.chatgpt-projects\g-p-6ac071b07cb88191927555708c8dd823`; ứng dụng ở `helpdesk/`. Dùng đường dẫn D khi mở VS Code, ghi hướng dẫn, tạo source/dữ liệu/model/runtime/venv/evidence/output hoặc chạy lệnh dự án. Đường dẫn C cũ chỉ là junction chuyển hướng sang cùng dữ liệu trên D; không tạo bản sao mới trên C.
+Người dùng yêu cầu lưu công việc của dự án trên **ổ D** vì ổ C gần đầy. Thư mục làm việc chính hiện tại là `D:\CDTN\official project`; ứng dụng ở `helpdesk/`. Mở terminal tại `D:\CDTN\official project\helpdesk` trước khi chạy lệnh ứng dụng. Dùng đường dẫn này khi mở VS Code, ghi hướng dẫn, tạo source/dữ liệu/model/runtime/venv/evidence/output. `D:\test\official project` là junction tương thích; đường dẫn mirror trong tài liệu/evidence cũ chỉ phục vụ đối chiếu lịch sử, không dùng để chạy ứng dụng.
+
+Venv hiện tại nằm trên D nhưng vẫn dùng Python 3.12.14 gốc tại `C:\Users\AD\.cache\codex-runtimes\codex-primary-runtime\dependencies\python`. Giữ phụ thuộc này để chạy môi trường đã kiểm; cập nhật đường dẫn workspace không đồng nghĩa Python đã được chuyển sang D. Không sửa tay `pyvenv.cfg`, tải/nâng dependency hoặc tạo bản làm việc mới trên C trong đợt cập nhật đường dẫn.
 
 Trước các lệnh cài dependency, tải model, build hoặc test trong một phiên PowerShell mới, dot-source [thiết lập lưu trữ](../helpdesk/scripts/use-project-storage.ps1) để TEMP/TMP và cache Python/pip/npm/Hugging Face/PyTorch của tiến trình trỏ về `helpdesk/.local/` trên D:
 

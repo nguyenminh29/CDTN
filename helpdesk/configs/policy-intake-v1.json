@@ -1,0 +1,310 @@
+{
+  "category_defaults": {
+    "ACCOUNT_ACCESS": "IDENTITY_LOGIN",
+    "EMAIL_COLLAB": "EMAIL_SERVICE",
+    "HARDWARE": "PC_CHECK",
+    "NETWORK": "NETWORK_BASIC",
+    "SOFTWARE": "APP_SUPPORT"
+  },
+  "horizon_minutes": 240,
+  "nlp_threshold_grid": {
+    "tau_margin": [
+      0.03,
+      0.07,
+      0.12
+    ],
+    "tau_score": [
+      0.45,
+      0.55,
+      0.65,
+      0.75
+    ]
+  },
+  "organization_timezone": "Asia/Barnaul",
+  "priority_matrix": {
+    "HIGH": {
+      "HIGH": "P1_CRITICAL",
+      "LOW": "P2_HIGH",
+      "MEDIUM": "P2_HIGH"
+    },
+    "LOW": {
+      "HIGH": "P2_HIGH",
+      "LOW": "P4_LOW",
+      "MEDIUM": "P3_MEDIUM"
+    },
+    "MEDIUM": {
+      "HIGH": "P2_HIGH",
+      "LOW": "P3_MEDIUM",
+      "MEDIUM": "P2_HIGH"
+    }
+  },
+  "resolution_sla_minutes": {
+    "P1_CRITICAL": 120,
+    "P2_HIGH": 480,
+    "P3_MEDIUM": 1440,
+    "P4_LOW": 2880
+  },
+  "resource_review_non_blockers": [
+    "NO_SKILL_CANDIDATE",
+    "NO_AVAILABLE_TECH",
+    "NO_CAPACITY",
+    "NO_ACTIVE_SLOT",
+    "DEFERRED_BY_BATCH"
+  ],
+  "review_blockers": [
+    "INCOMPLETE_INFO",
+    "AMBIGUOUS",
+    "OTHER",
+    "UNKNOWN_SKILL",
+    "TEXT_TOO_LONG",
+    "POSSIBLE_MULTI_ISSUE",
+    "URGENCY_CONFLICT",
+    "CRITICAL",
+    "LOW_SCORE",
+    "LOW_MARGIN",
+    "NLP_ERROR",
+    "SLA_RISK",
+    "SLA_BREACHED",
+    "REOPEN_REQUEST",
+    "TECHNICIAN_UNABLE",
+    "DATA_CHANGED_AFTER_ASSIGNMENT",
+    "INQUIRY_OR_HYPOTHETICAL"
+  ],
+  "selected_nlp_thresholds": null,
+  "solver": {
+    "M_rule": "bounded_V_max_plus_one",
+    "alpha": 1,
+    "beta": 2,
+    "block_sla_risk": true,
+    "deadline_hard_constraint": false,
+    "gamma": 2,
+    "max_rebuilds_per_wakeup": 2,
+    "objective": "M*U+V",
+    "priority_weights": {
+      "P2_HIGH": 9,
+      "P3_MEDIUM": 3,
+      "P4_LOW": 1
+    },
+    "ratio_scale_Q": 1000,
+    "risk_scale_minutes_H": 240,
+    "risk_threshold": 250,
+    "search_workers": 1,
+    "seed": 20261105,
+    "time_limit_seconds": 2.0
+  },
+  "source": "synthetic_initial_configuration_not_enterprise_policy",
+  "tasks": {
+    "ACCESS_PERMISSION": {
+      "category": "ACCOUNT_ACCESS",
+      "estimated_minutes": 30,
+      "required_skills": [
+        {
+          "code": "PERMISSION_SUPPORT",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 3,
+          "skill_id": 10,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "APP_SUPPORT": {
+      "category": "SOFTWARE",
+      "estimated_minutes": 45,
+      "required_skills": [
+        {
+          "code": "APP_SUPPORT",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 3,
+          "skill_id": 8,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "COLLAB_SERVICE": {
+      "category": "EMAIL_COLLAB",
+      "estimated_minutes": 30,
+      "required_skills": [
+        {
+          "code": "COLLAB_SUPPORT",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 3,
+          "skill_id": 12,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "DNS_RESOLUTION": {
+      "category": "NETWORK",
+      "estimated_minutes": 45,
+      "required_skills": [
+        {
+          "code": "DNS_CONNECTIVITY",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 3,
+          "skill_id": 4,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "EMAIL_SERVICE": {
+      "category": "EMAIL_COLLAB",
+      "estimated_minutes": 30,
+      "required_skills": [
+        {
+          "code": "EMAIL_SUPPORT",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 3,
+          "skill_id": 11,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "IDENTITY_LOGIN": {
+      "category": "ACCOUNT_ACCESS",
+      "estimated_minutes": 20,
+      "required_skills": [
+        {
+          "code": "IDENTITY_ACCESS",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 3,
+          "skill_id": 9,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "LAN_CONNECTION": {
+      "category": "NETWORK",
+      "estimated_minutes": 45,
+      "required_skills": [
+        {
+          "code": "LAN_TCPIP",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 3,
+          "skill_id": 2,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "NETWORK_BASIC": {
+      "category": "NETWORK",
+      "estimated_minutes": 30,
+      "required_skills": [
+        {
+          "code": "NET_BASIC",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 3,
+          "skill_id": 1,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "OS_SUPPORT": {
+      "category": "SOFTWARE",
+      "estimated_minutes": 60,
+      "required_skills": [
+        {
+          "code": "OS_SUPPORT",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 3,
+          "skill_id": 7,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "PC_CHECK": {
+      "category": "HARDWARE",
+      "estimated_minutes": 45,
+      "required_skills": [
+        {
+          "code": "PC_HARDWARE",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 3,
+          "skill_id": 5,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "PRINT_DEVICE": {
+      "category": "HARDWARE",
+      "estimated_minutes": 30,
+      "required_skills": [
+        {
+          "code": "PRINTER_SUPPORT",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 2,
+          "skill_id": 6,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "VPN_ACCESS": {
+      "category": "NETWORK",
+      "estimated_minutes": 45,
+      "required_skills": [
+        {
+          "code": "WIFI_VPN",
+          "evidence": null,
+          "importance": 1.0,
+          "mandatory": true,
+          "min_level": 3,
+          "skill_id": 3,
+          "source": "TASK_POLICY"
+        }
+      ]
+    },
+    "WIFI_CONNECTION": {
+      "category": "NETWORK",
+      "estimated_minutes": 45,
+      "required_skills": [
+        {
+          "code": "WIFI_VPN",
+          "skill_id": 3,
+          "min_level": 3,
+          "mandatory": true,
+          "importance": 1.0,
+          "source": "TASK_POLICY",
+          "evidence": null
+        }
+      ]
+    }
+  },
+  "taxonomy_version": "taxonomy-v1",
+  "validation_status": "NOT_VALIDATED",
+  "version": "policy-intake-v1",
+  "worker": {
+    "batch_window_seconds": 5,
+    "job_lease_seconds": 120,
+    "job_max_attempts": 3,
+    "job_poll_seconds": 1,
+    "max_batch_size": 20,
+    "resource_rescan_seconds": 30,
+    "retry_backoff_seconds": [
+      5,
+      15,
+      45
+    ],
+    "sla_scan_seconds": 60
+  }
+}

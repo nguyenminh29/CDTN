@@ -1,0 +1,22 @@
+flowchart TB
+    ui["Frontend đích: app / pages / features / shared / test"]
+    boot["main.py + bootstrap.py: chỉ wiring"]
+    api["api: router / dependencies / middleware / HTTP errors"]
+    modules["modules: identity / tickets / resources / policies / reviews / notifications"]
+    analysis["modules/analysis: service / encoder / preprocess / ranking / rules / gate"]
+    dispatch["modules/dispatch: snapshot_builder / service / commit / repository"]
+    engine["modules/dispatch/engine: engine / snapshot / CP-SAT / baselines / validator"]
+    platform["platform + shared contracts / errors / hashing / clock"]
+    worker["worker: entrypoint / runner / job_repository / scheduler / handlers"]
+    db[("Một MySQL; một metadata registry / model theo module")]
+    ui --> api
+    boot --> api
+    api --> modules
+    worker --> analysis
+    worker --> dispatch
+    worker --> modules
+    dispatch --> engine
+    modules --> platform
+    analysis --> platform
+    dispatch --> platform
+    platform --> db

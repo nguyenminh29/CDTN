@@ -1,0 +1,22 @@
+sequenceDiagram
+    participant W as Worker / lease
+    participant A as Analysis service / NLP
+    participant D as MySQL
+    participant E as Dispatch / engine
+    W->>D: Claim NLP_ANALYZE; owner / attempt / lease fence
+    W->>A: Đọc revision/policy; encode + policy/gate ngoài write
+    A->>D: Lock/fence/revision/effective guard; immutable analysis + route atomic
+    Note over A,D: Low information / P1 / blocker → REVIEW_REQUIRED; không auto
+    W->>E: READY/QUEUED timer; dispatch key
+    E->>D: Consistent READ ONLY snapshot/version; kết thúc read
+    E->>E: CP-SAT + independent validator + SLA projection/rebuild ngoài write
+    E->>D: Lưu run COMPUTED + canonical snapshot/proposal/hash
+    E->>D: BEGIN; lock state → tickets tăng → technicians tăng → assignments
+    E->>D: Fresh clock/revision/gate/owner/policy/skill/ca/tổng phút/slots/SLA
+    alt Stale / không hợp lệ
+        E->>D: Không ghi assignment từ proposal; bỏ batch / retry snapshot mới hữu hạn
+    else Proposal hợp lệ
+        E->>D: AUTO assignments + tickets + review/queue + event/notify + run COMMITTED + version
+    end
+    E->>D: COMMIT / rollback theo outcome
+    W->>D: ACK sau commit; mất ACK → durable replay không nhân đôi

@@ -1,0 +1,21 @@
+sequenceDiagram
+    participant S as Supervisor / UI
+    participant A as API / ReassignmentService
+    participant D as MySQL
+    participant T as Technician mới
+    S->>A: POST /api/v1/tickets/{id}/reassign; key / expected_version / remaining>0 / reason
+    A->>D: BEGIN; lock state; current dispatch.reassign + resource scope
+    A->>D: Lock toàn workload tickets tăng → technicians tăng → assignments
+    A->>D: Current owner / receipt binding trước idempotent replay
+    A->>D: Version/state/policy/effective/skill/role/ca/phút/slots; clock sau lock
+    Note over A,D: Cùng technician: trừ reservation cũ; exception risk cần acknowledgement
+    alt Không đủ điều kiện
+        A->>D: ROLLBACK; giữ old owner/reservation/pending/attempt/deadline
+        A-->>S: 403 / 409 / 422 theo lỗi; refetch/review
+    else Hợp lệ
+        A->>D: Nếu pending reopen: archive attempt cũ một lần; giữ requested_at/hạn
+        A->>D: old ended_at + new MANUAL + ASSIGNED + remaining + review/event/notify/receipt/version
+        A->>D: COMMIT
+        A-->>S: 200 new assignment; accepted_at chưa có
+        T->>A: Accept rồi start riêng theo current ownership
+    end

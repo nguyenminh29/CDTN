@@ -84,3 +84,5 @@ idempotency = table('idempotency_records',pk(),ref('user_id','users.id'),C('oper
     stamp(),C('expires_at',DT,nullable=False),U('user_id','operation','key'),Index('ix_idempotency_expiry','expires_at'))
 
 
+
+from app.modules.analysis.intake.models import ticket_intake_inputs,intake_assessments

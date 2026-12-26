@@ -1,0 +1,35 @@
+flowchart TB
+    create(["Requester: POST tickets + Idempotency-Key"])
+    stored["Commit ticket OPEN / PENDING_ANALYSIS + job + audit; trả 201"]
+    nlp["Worker claim; NLP ngoài write transaction; policy + gate"]
+    gate{"Đủ thông tin; không P1 / blocker?"}
+    review["REVIEW_REQUIRED → Activity ngoại lệ (Hình 3.4)"]
+    ready["OPEN / READY hoặc QUEUED; chưa owner"]
+    solve["Snapshot consistent read → đóng read → solve + validate / projection"]
+    valid{"Nghiệm dùng được + revalidation đạt?"}
+    queue["Queue / review / stale retry theo reason; chưa assignment"]
+    committed["Atomic AUTO COMMITTED → ASSIGNED; giữ phút + slot"]
+    accept["Technician accept: accepted_at; vẫn ASSIGNED"]
+    start["Start → IN_PROGRESS; progress / remaining"]
+    waiting{"Cần thông tin sau start?"}
+    ask["WAITING_REQUESTER; giữ reservation + SLA clock"]
+    confirm["Requester comment; technician confirm-information"]
+    resolve["Resolve + solution → RESOLVED; remaining=0; owner còn"]
+    close["Requester confirm-close → CLOSED / FINISHED; end assignment"]
+    create --> stored
+    stored --> nlp
+    nlp --> gate
+    gate -->|Không| review
+    gate -->|Có| ready
+    ready --> solve
+    solve --> valid
+    valid -->|Không| queue
+    valid -->|Có| committed
+    committed --> accept
+    accept --> start
+    start --> waiting
+    waiting -->|Có| ask
+    ask --> confirm
+    confirm --> start
+    waiting -->|Không| resolve
+    resolve --> close

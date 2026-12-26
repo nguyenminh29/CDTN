@@ -83,6 +83,8 @@ Eligibility dùng một định nghĩa nghiệp vụ thống nhất; validator k
 
 ## 5. Contract dữ liệu xuyên suốt
 
+**Bổ sung D-50 — 02/12/2026:** Input `intake_answers` là câu trả lời của requester, không phải kết luận kỹ thuật. Lưu immutable theo ticket/input_revision, liên kết assessment với analysis và các hashes. Effective data có thể mang source `STRUCTURED_INTAKE`; source này đòi proof gắn đúng phiên bản và không giả cosine/manual validation. API payload cũ tương thích; tính bắt buộc hai câu hỏi nằm ở form mới/OPEN. Không thay lifecycle, quyền, priority matrix hoặc SLA. Chỉ ứng viên rehearsal đã duyệt, cutover main còn chốt riêng.
+
 | Contract | Nội dung bắt buộc | Điều kiện chấp nhận |
 | --- | --- | --- |
 | CreateTicket | title, description, impact, urgency; requester từ token | Chuỗi không rỗng, enum hợp lệ, idempotency; không cho client áp đặt owner/score |
@@ -138,6 +140,8 @@ Horizon tối đa thử ban đầu có thể là 240 phút; các số capacity/e
 Technician tăng remaining để phản ánh đúng việc thực tế có thể tạo overload hiện hữu: vẫn lưu giá trị đúng và mở warning, residual mới bằng 0. Không chặn cập nhật thực tế chỉ để báo cáo tải luôn đẹp. Đây khác với tạo assignment mới: assignment mới không được tạo overload. Cuối ca cũng có thể làm h nhỏ hơn backlog; giữ owner và không nhận thêm.
 
 ## 7. Quy trình NLP và policy
+
+**Bổ sung D-50:** Policy intake immutable bổ sung tiếp nhận theo thiết bị/dịch vụ + hiện tượng, kiểm phủ định/đã hết lỗi/inquiry/đa vấn đề/mâu thuẫn trước khi chấp nhận. Mapping demo Wi-Fi: WIFI_CONNECTION → NETWORK, WIFI_VPN level3, 45phút; không tự nâng skill technician. NLP v1 vẫn chạy/lưu nguyên và áp dụng cho ticket policy v1. Job v1 giữ dedupe/config hash cũ; không rewrite immutable analysis hoặc job keys khi thay version intake. Proof mới được kiểm ở snapshot và dưới lock trước commit. Ticket cũ không bị tự chuyển policy hoặc reset deadline; bài kiểm dữ liệu main12 phải chạy trên bản sao trước.
 
 1. API ghi ticket + CREATED + job NLP cùng transaction, trả 201. Nếu phát hiện Critical từ form/rule sơ bộ thì tạo notification/review ngay trong transaction; không chờ solver.
 2. Worker nạp model một lần; chuẩn hóa Unicode/khoảng trắng, giữ phủ định và thuật ngữ. Tokenize template title/description với revision thực, kiểm tra giới hạn có tính special tokens; vượt giới hạn thì TEXT_TOO_LONG và review, không cắt âm thầm để auto.

@@ -20,19 +20,25 @@ def mysql():
     assert admin.engine is not None
     name='helpdesk_p4_test_'+uuid.uuid4().hex[:12]
     assert re.fullmatch(r'helpdesk_p4_test_[a-f0-9]{12}',name)
-    with admin.engine.connect() as c:
-        assert c.exec_driver_sql('SELECT VERSION()').scalar_one().startswith('8.4.')
-        c.exec_driver_sql('CREATE DATABASE `'+name+'` CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci')
-    engine=create_engine(admin.engine.url.set(database=name),pool_size=6,max_overflow=0,hide_parameters=True)
-    with engine.connect() as c:
-        cfg=Config(str(APP_ROOT/'alembic.ini')); cfg.attributes['connection']=c
-        command.upgrade(cfg,'head'); c.commit()
-    with engine.begin() as c: seed(c,'acceptance-password-local-only')
-    yield engine
-    engine.dispose()
-    with admin.engine.connect() as c:
-        c.exec_driver_sql('DROP DATABASE `'+name+'`')
-    admin.close()
+    created, engine = False, None
+    try:
+        with admin.engine.connect() as c:
+            assert c.exec_driver_sql('SELECT VERSION()').scalar_one().startswith('8.4.')
+            c.exec_driver_sql('CREATE DATABASE `'+name+'` CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci')
+            created = True
+        engine=create_engine(admin.engine.url.set(database=name),pool_size=6,max_overflow=0,hide_parameters=True)
+        with engine.connect() as c:
+            cfg=Config(str(APP_ROOT/'alembic.ini')); cfg.attributes['connection']=c
+            command.upgrade(cfg,'head'); c.commit()
+        with engine.begin() as c: seed(c,'acceptance-password-local-only')
+        yield engine
+    finally:
+        if engine is not None:
+            engine.dispose()
+        if created:
+            with admin.engine.connect() as c:
+                c.exec_driver_sql('DROP DATABASE `'+name+'`')
+        admin.close()
 
 @pytest.fixture
 def conn(mysql):
