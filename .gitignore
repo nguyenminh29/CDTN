@@ -72,6 +72,14 @@ coverage/
 # Personal OR-Tools study labs are outside the project handoff
 /research/08_OR_Tools_Hoc_tu_goc_va_Lab_nho/
 
+# Personal progress form and study-material tools: retain locally, exclude from Git
+/outputs/BM-03_Bao_cao_tien_do_da_dien.docx
+/outputs/bm03-work/fill.py
+/work/or-tools-learning-20261017/build_material.py
+/work/or-tools-learning-20261017/export_pack.py
+/work/or-tools-learning-20261017/finalize_local.py
+/work/or-tools-learning-20261017/original_hashes.json
+
 # Credentials and private environment files
 .env
 .env.*
