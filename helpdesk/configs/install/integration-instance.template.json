@@ -1,0 +1,13 @@
+{
+  "version": "intake-main-pin-20261202-01",
+  "port": 3307,
+  "schemas": [
+    "helpdesk_p5_test_fa56dd5b850c"
+  ],
+  "datadir": "D:\\CDTN\\official project\\helpdesk\\.local\\mysql-data",
+  "executable": "D:\\CDTN\\official project\\helpdesk\\.runtime\\mysql-8.4.13-winx64\\bin\\mysqld.exe",
+  "executable_sha256": "7a976874ef3974d612081960b1c193c663b4434692b6257382352c587e367ad6",
+  "migration": "p4_003_intake",
+  "server_version": "8.4.13",
+  "production_cutover_approved": true
+}

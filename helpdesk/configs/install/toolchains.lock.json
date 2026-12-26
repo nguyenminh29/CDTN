@@ -1,0 +1,23 @@
+{
+  "version": "clone-toolchains-1",
+  "source": "ENV-20261105-v1/runtime-downloads.json; exact pins retained",
+  "python_version": "3.12.14",
+  "node_version": "v24.22.2",
+  "npm_version": "11.19.1",
+  "archives": [
+    {
+      "file": "node-v24.22.2-win-x64.zip",
+      "url": "https://nodejs.org/dist/v24.22.2/node-v24.22.2-win-x64.zip",
+      "bytes": 37754834,
+      "sha256": "ca1bff5d8ead13c9f2ea404a176db46bd430704d5b5113734049fa365e7799e2"
+    },
+    {
+      "file": "mysql-8.4.13-winx64.zip",
+      "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13-winx64.zip",
+      "bytes": 281154912,
+      "sha256": "e9cd98b1d23f122987b1afca26ad942efec5891481103d48ae3cde237fa3ea54"
+    }
+  ],
+  "node_executable_sha256": "1c331340fa6cac5e4294725959070a143fa0507195a78ad77eed7943f719aac9",
+  "mysql_executable_sha256": "7a976874ef3974d612081960b1c193c663b4434692b6257382352c587e367ad6"
+}

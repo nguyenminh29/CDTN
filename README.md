@@ -1,0 +1,38 @@
+# CDTN — IT Helpdesk
+
+Ứng dụng quản lý yêu cầu hỗ trợ IT, phân tích nội dung yêu cầu và hỗ trợ phân công kỹ thuật viên. Backend dùng FastAPI/SQLAlchemy/MySQL; frontend dùng React/TypeScript/Vite; worker xử lý phân tích và phân công.
+
+## Clone và chạy
+
+Bản cấu hình hiện tại dành cho **Windows x64**, đặt repository tại **`D:\CDTN\official project`**. Candidate đã khóa đường dẫn, schema và phiên bản runtime; chưa hỗ trợ đổi thư mục tùy ý.
+
+```powershell
+git clone https://github.com/nguyenminh29/CDTN.git 'D:\CDTN\official project'
+Set-Location 'D:\CDTN\official project\helpdesk'
+```
+
+Làm tiếp theo [hướng dẫn cài mới](helpdesk/docs/clone-setup.md): kiểm tra môi trường → cài dependency theo lock → tải model theo hash → sinh cấu hình riêng và khởi tạo DB mới → mở ứng dụng.
+
+Runtime được khóa: Python **3.12.14 x64**, Node **24.22.2**, npm **11.19.1**, MySQL **8.4.13**. Runtime, thư viện và model binary không nằm trong Git; cần tải riêng hoặc chuẩn bị bộ cài offline đúng hash.
+
+**Máy đã có dữ liệu/cấu hình:** không chạy lại bước khởi tạo. Script mới từ chối ghi đè instance hiện hữu. Dùng [runbook vận hành](helpdesk/docs/runbook.md) và launcher đang có.
+
+## Cấu hình và dữ liệu riêng
+
+- Cấu hình công khai không chứa mật khẩu nằm trong `helpdesk/configs/`.
+- Cài mới sinh mật khẩu DB, mật khẩu tài khoản demo và JWT ngẫu nhiên trong `helpdesk/.local/`; không có mật khẩu mặc định công khai.
+- `.local/`, `.env`, runtime, dependency và model cache được Git bỏ qua. Không đưa credential, log chứa token hoặc bản sao DB lên GitHub.
+- DB mới chỉ có tài khoản/taxonomy/tài nguyên mẫu và policy; không sao chép ticket, credential hoặc dữ liệu riêng từ máy phát triển.
+
+## Tài liệu và source
+
+| Đường dẫn | Nội dung |
+| --- | --- |
+| [Hướng dẫn cài mới](helpdesk/docs/clone-setup.md) | Cấu hình từ một bản clone sạch |
+| [Runbook](helpdesk/docs/runbook.md) | Vận hành và kiểm chứng theo từng phạm vi |
+| [Research](research/START_HERE.md) | Đặc tả và tài liệu thiết kế |
+| [Kế hoạch triển khai](research/10_Ke_hoach_Trien_khai_Workflow_Theo_doi_Tien_do.md) | Trạng thái task, dependency và quyết định đã duyệt |
+| [Backend](helpdesk/backend/) / [Frontend](helpdesk/frontend/) | Source ứng dụng |
+| [Scripts](helpdesk/scripts/) | Launcher, cài đặt và kiểm tra |
+
+Repository đang trong quá trình hoàn thiện/nghiệm thu theo kế hoạch nghiên cứu. Khởi động thành công không thay thế các gate nghiệm thu. Evidence và migration lịch sử được bảo toàn; hướng dẫn cài mới không yêu cầu chạy lại các script ghi evidence cũ.
