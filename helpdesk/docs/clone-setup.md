@@ -6,29 +6,90 @@ Candidate hiện tại khóa cổng MySQL `3307`, schema `helpdesk_p5_test_fa56d
 
 ## 1. Chuẩn bị và clone
 
-Cần Git, PowerShell, Python **3.12.14 x64** và kết nối tải dependency/model. Python phải có `venv` và `pip`. Node **24.22.2**, npm **11.19.1** và MySQL **8.4.13** được chuẩn bị bằng script bên dưới; không dùng MySQL service có sẵn làm DB thay thế. Cổng `3307`, `8000`, `5173` phải trống khi cài mới. Không dừng tiến trình lạ để chiếm cổng.
+Cần Windows 10/11 x64 có Git, Windows PowerShell 5.1 hoặc PowerShell 7, `curl.exe`, `tar.exe` và kết nối tải dependency/model. Python **3.12.14 x64** được chuẩn bị ở mục 1.2, không cần cài Python sẵn hoặc có Codex. Node **24.22.2**, npm **11.19.1** và MySQL **8.4.13** được chuẩn bị bằng script bên dưới; không dùng MySQL service có sẵn làm DB thay thế. Cổng `3307`, `8000`, `5173` phải trống khi cài mới. Không dừng tiến trình lạ để chiếm cổng.
 
 ```powershell
 New-Item -ItemType Directory -Path 'D:\CDTN' -Force | Out-Null
 git clone https://github.com/nguyenminh29/CDTN.git 'D:\CDTN\official project'
 Set-Location 'D:\CDTN\official project\helpdesk'
+```
 
-# Thay bằng đường dẫn thật của Python 3.12.14 x64 trên máy bạn.
-$clonePython = 'D:\Tools\Python312\python.exe'
-& $clonePython --version
+### 1.1. Nếu PowerShell chặn script
+
+Nếu gặp `running scripts is disabled`, xem policy bằng lệnh dưới. Trên máy cá nhân, sau khi xem nội dung script từ repo đã clone, có thể cho phép script cục bộ **chỉ trong cửa sổ PowerShell hiện tại**:
+
+```powershell
+Get-ExecutionPolicy -List
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned -ErrorAction Stop
+Get-ExecutionPolicy
+```
+
+Không cần mở PowerShell bằng Administrator; thiết lập `Process` hết hiệu lực khi đóng cửa sổ. Không đổi `LocalMachine`/`CurrentUser` và không dùng `Unrestricted` hoặc tắt policy toàn máy. Nếu `MachinePolicy`/`UserPolicy` do tổ chức quản lý vẫn chặn script, dừng và nhờ quản trị viên cho phép đúng repo; không cố vượt Group Policy. Với `RemoteSigned`, file tải từ Internet có thể vẫn cần chữ ký: dùng `git clone` như trên, không giải quyết bằng cách bỏ chặn hàng loạt file không rõ nguồn. Xem [tài liệu execution policy của Microsoft](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-5.1).
+
+### 1.2. Cài Python 3.12.14 x64 có checksum
+
+[Python.org](https://www.python.org/downloads/release/python-31214/) chỉ phát hành source cho 3.12.14, không có bộ cài Windows chính thức. Dùng bản portable **Python Build Standalone do Astral phát hành**, không phải installer của Python.org; bản `install_only_stripped` có Python, thư viện chuẩn và công cụ tạo venv/pip. Tham khảo [tài liệu nhà phát hành](https://docs.astral.sh/python-build-standalone/).
+
+| Thuộc tính | Giá trị cố định |
+| --- | --- |
+| Release | [Astral `20260901`](https://github.com/astral-sh/python-build-standalone/releases/tag/20260901) |
+| Artifact Windows x64 | [`cpython-3.12.14+20260901-x86_64-pc-windows-msvc-install_only_stripped.tar.gz`](https://github.com/astral-sh/python-build-standalone/releases/download/20260901/cpython-3.12.14%2B20260901-x86_64-pc-windows-msvc-install_only_stripped.tar.gz) |
+| Kích thước | `21980728` byte |
+| SHA-256 | `7c45c9622400d578709a9b2cddbe8124cc21d382409d9f13406d706d28e31b14` |
+| Nguồn checksum | Trường `digest` của asset trong [GitHub Release API](https://api.github.com/repos/astral-sh/python-build-standalone/releases/tags/20260901) |
+
+Chạy từ `helpdesk/`, sau bước xử lý policy nếu cần. Lệnh sau chỉ dùng vùng `.runtime/` bị Git bỏ qua; không đổi PATH hệ thống hoặc thay interpreter của venv hiện hữu. Bản Python này phải được giữ nguyên vị trí sau khi tạo `.venv` ở mục 2.
+
+```powershell
+$ErrorActionPreference = 'Stop'
+. ./scripts/use-project-storage.ps1 | Out-Null
+$env:PYTHONDONTWRITEBYTECODE = '1'
+$clonePythonName = 'cpython-3.12.14+20260901-x86_64-pc-windows-msvc-install_only_stripped.tar.gz'
+$clonePythonUrl = 'https://github.com/astral-sh/python-build-standalone/releases/download/20260901/cpython-3.12.14%2B20260901-x86_64-pc-windows-msvc-install_only_stripped.tar.gz'
+$clonePythonSha256 = '7c45c9622400d578709a9b2cddbe8124cc21d382409d9f13406d706d28e31b14'
+$clonePythonArchive = Join-Path $PWD ('.runtime/downloads/' + $clonePythonName)
+$clonePythonPart = $clonePythonArchive + '.part'
+$clonePythonRoot = Join-Path $PWD '.runtime/python-3.12.14-20260901'
+if (Test-Path -LiteralPath $clonePythonRoot) { throw 'Python target already exists; preserve it and inspect before continuing.' }
+New-Item -ItemType Directory -Path (Split-Path -Parent $clonePythonArchive) -Force | Out-Null
+if (-not (Test-Path -LiteralPath $clonePythonArchive)) {
+  if (Test-Path -LiteralPath $clonePythonPart) { throw 'Partial Python download exists; inspect it before retrying.' }
+  curl.exe --fail --location --proto '=https' --proto-redir '=https' --output $clonePythonPart $clonePythonUrl
+  if ($LASTEXITCODE -ne 0) { throw 'Python download failed; do not extract the partial file.' }
+  if ((Get-Item -LiteralPath $clonePythonPart).Length -ne 21980728 -or
+      (Get-FileHash -LiteralPath $clonePythonPart -Algorithm SHA256).Hash -ine $clonePythonSha256) {
+    throw 'Python archive checksum/size mismatch; stop without extracting.'
+  }
+  Move-Item -LiteralPath $clonePythonPart -Destination $clonePythonArchive
+}
+if ((Get-Item -LiteralPath $clonePythonArchive).Length -ne 21980728 -or
+    (Get-FileHash -LiteralPath $clonePythonArchive -Algorithm SHA256).Hash -ine $clonePythonSha256) {
+  throw 'Existing Python archive checksum/size mismatch; preserve it for inspection.'
+}
+New-Item -ItemType Directory -Path $clonePythonRoot -ErrorAction Stop | Out-Null
+tar.exe -xzf $clonePythonArchive -C $clonePythonRoot
+if ($LASTEXITCODE -ne 0) { throw 'Python extraction failed; preserve the target for inspection.' }
+$clonePython = Join-Path $clonePythonRoot 'python/python.exe'
+& $clonePython -B -c "import sys,struct,ssl,sqlite3,venv,ensurepip; assert sys.version_info[:3] == (3,12,14); assert struct.calcsize('P') == 8; print('Python 3.12.14 x64: bootstrap OK')"
+if ($LASTEXITCODE -ne 0) { throw 'Python version/architecture/bootstrap check failed; stop here.' }
+
 ./scripts/setup-clone.ps1 -Action plan -PythonExe $clonePython
 ```
+
+Nếu tải offline, đặt nguyên artifact vào `.runtime/downloads/` với tên đúng ở bảng rồi chạy cùng khối lệnh; kích thước/hash vẫn được kiểm. Không thay URL bằng `latest`, không dùng bản Python embedded thiếu venv/pip và không sửa candidate để vượt kiểm phiên bản. Nếu target Python đã tồn tại hoặc giải nén lỗi, giữ lại để xem xét, không giải nén đè. Nếu dùng Python 3.12.14 x64 đã được tổ chức kiểm chứng thay cho nguồn trên, đặt `$clonePython` thành đường dẫn executable thật và chạy cùng kiểm tra version/architecture cùng `plan`.
 
 `plan` chỉ đọc. Bản clone mới phải trả `FRESH_INSTALL_ALLOWED`, `candidate_changes: 0` và exit code `0`. `EXISTING_INSTANCE_PRESERVED`/exit code `2` nghĩa là đã có cấu hình hoặc dữ liệu: dừng quy trình cài mới, giữ nguyên chúng. Không xóa `.local/` để vượt kiểm tra.
 
 ## 2. Cài dependency và runtime đúng lock
 
-Các lệnh còn lại chạy từ `helpdesk/`. Trong **mỗi cửa sổ PowerShell mới**, nạp storage trước khi cài/build/test/tải:
+Các lệnh còn lại chạy từ `helpdesk/`. Trong **mỗi cửa sổ PowerShell mới**, xử lý policy nếu cần, nạp storage và đặt lại đường dẫn Python trước khi cài/build/test/tải:
 
 ```powershell
 . ./scripts/use-project-storage.ps1 | Out-Null
 $env:PYTHONDONTWRITEBYTECODE = '1'
+$clonePython = Join-Path $PWD '.runtime/python-3.12.14-20260901/python/python.exe'
 & $clonePython -m venv .venv
+if ($LASTEXITCODE -ne 0) { throw 'Venv creation failed; stop here.' }
 ./.venv/Scripts/python.exe -m pip install --only-binary=:all: -r backend/requirements.lock.txt
 if ($LASTEXITCODE -ne 0) { throw 'Backend dependency installation failed; stop here.' }
 ./.venv/Scripts/python.exe -m pip check
