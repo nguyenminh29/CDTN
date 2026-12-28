@@ -6,7 +6,7 @@ Candidate hiện tại khóa cổng MySQL `3307`, schema `helpdesk_p5_test_fa56d
 
 ## 1. Chuẩn bị và clone
 
-Cần Windows 10/11 x64 có Git, Windows PowerShell 5.1 hoặc PowerShell 7, `curl.exe`, `tar.exe` và kết nối tải dependency/model. Python **3.12.14 x64** được chuẩn bị ở mục 1.2, không cần cài Python sẵn hoặc có Codex. Node **24.22.2**, npm **11.19.1** và MySQL **8.4.13** được chuẩn bị bằng script bên dưới; không dùng MySQL service có sẵn làm DB thay thế. Cổng `3307`, `8000`, `5173` phải trống khi cài mới. Không dừng tiến trình lạ để chiếm cổng.
+Cần Windows 10/11 x64 có Git, Windows PowerShell 5.1 hoặc PowerShell 7, `curl.exe`, `tar.exe` và kết nối tải dependency/model. Python **3.12.14 x64** được chuẩn bị ở mục 1.2, không cần cài Python sẵn hoặc có Codex. Cài **Microsoft Visual C++ Redistributable x64** theo mục 1.3 trước khi khởi tạo MySQL. Node **24.22.2**, npm **11.19.1** và MySQL **8.4.13** được chuẩn bị bằng script bên dưới; không dùng MySQL service có sẵn làm DB thay thế. Cổng `3307`, `8000`, `5173` phải trống khi cài mới. Không dừng tiến trình lạ để chiếm cổng.
 
 ```powershell
 New-Item -ItemType Directory -Path 'D:\CDTN' -Force | Out-Null
@@ -79,6 +79,26 @@ if ($LASTEXITCODE -ne 0) { throw 'Python version/architecture/bootstrap check fa
 Nếu tải offline, đặt nguyên artifact vào `.runtime/downloads/` với tên đúng ở bảng rồi chạy cùng khối lệnh; kích thước/hash vẫn được kiểm. Không thay URL bằng `latest`, không dùng bản Python embedded thiếu venv/pip và không sửa candidate để vượt kiểm phiên bản. Nếu target Python đã tồn tại hoặc giải nén lỗi, giữ lại để xem xét, không giải nén đè. Nếu dùng Python 3.12.14 x64 đã được tổ chức kiểm chứng thay cho nguồn trên, đặt `$clonePython` thành đường dẫn executable thật và chạy cùng kiểm tra version/architecture cùng `plan`.
 
 `plan` chỉ đọc. Bản clone mới phải trả `FRESH_INSTALL_ALLOWED`, `candidate_changes: 0` và exit code `0`. `EXISTING_INSTANCE_PRESERVED`/exit code `2` nghĩa là đã có cấu hình hoặc dữ liệu: dừng quy trình cài mới, giữ nguyên chúng. Không xóa `.local/` để vượt kiểm tra.
+
+### 1.3. Cài Microsoft Visual C++ Redistributable x64
+
+[MySQL 8.4 yêu cầu Visual C++ 2019 Redistributable trên Windows](https://dev.mysql.com/doc/refman/8.4/en/windows-installation.html). Microsoft hiện khuyến nghị gói **Visual C++ v14 Redistributable** cho ứng dụng xây dựng bằng MSVC 2017/2019/2022/2026; chọn kiến trúc **X64** cho demo này. Xem [trang tải và thông tin tương thích chính thức](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/).
+
+1. Tải [**vc_redist.x64.exe từ Microsoft**](https://aka.ms/vc14/vc_redist.x64.exe). Có thể lưu tại `D:\CDTN-install-media\vc_redist.x64.exe` để dùng lại khi cài offline.
+2. Trước khi chạy, mở **Properties → Digital Signatures** của file, chọn chữ ký **Microsoft Corporation → Details** và kiểm tra Windows báo chữ ký hợp lệ. Nếu chữ ký thiếu hoặc không hợp lệ, dừng và tải lại từ trang Microsoft.
+3. Mở file, chấp nhận điều khoản và chọn **Install**. Windows có thể yêu cầu quyền Administrator qua UAC cho bộ cài này; nếu máy do tổ chức quản lý, nhờ quản trị viên cài. Các lệnh dự án vẫn chạy trong PowerShell thông thường.
+4. Nếu bộ cài báo đã có phiên bản tương đương hoặc mới hơn, giữ nguyên bản đó; dùng **Repair** khi cần sửa runtime. Hoàn tất bộ cài và khởi động lại Windows nếu được yêu cầu, rồi mở lại PowerShell, về `D:\CDTN\official project\helpdesk` và nạp lại storage theo mục 2.
+
+Gói này cài thư viện dùng chung của Windows. Link Microsoft trỏ tới bản v14 được cập nhật theo thời gian, nên hướng dẫn xác minh bằng chữ ký nhà phát hành thay vì gán một checksum cố định cho link đó. Không sửa runtime lock hoặc candidate hash của dự án khi cài gói này; không tải DLL rời từ trang khác để chữa lỗi `VCRUNTIME140.dll`/`MSVCP140.dll`.
+
+Sau khi hoàn tất bước `setup-clone.ps1 -Action tools` ở mục 2, có thể kiểm tra MySQL nạp được runtime bằng lệnh sau từ `helpdesk/`. Lệnh chỉ in phiên bản, không khởi động server hoặc tạo/ghi database:
+
+```powershell
+& './.runtime/mysql-8.4.13-winx64/bin/mysqld.exe' --version
+if ($LASTEXITCODE -ne 0) { throw 'MySQL runtime check failed; inspect the Visual C++ x64 installation before configuring the database.' }
+```
+
+Kết quả phải hiển thị MySQL **8.4.13**. Nếu còn báo thiếu DLL hoặc chạy lỗi, dừng trước mục 4 để kiểm tra/Repair gói x64 từ Microsoft; giữ nguyên DB/config/log hiện hữu.
 
 ## 2. Cài dependency và runtime đúng lock
 

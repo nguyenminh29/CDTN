@@ -19,6 +19,8 @@ Runtime được khóa: Python **3.12.14 x64**, Node **24.22.2**, npm **11.19.1*
 
 [Hướng dẫn cài mới](helpdesk/docs/clone-setup.md#12-cài-python-31214-x64-có-checksum) đã pin nguồn Python portable của Astral, release `20260901`, kèm SHA-256 và lệnh kiểm tra trước khi giải nén. Nếu PowerShell chặn `.ps1`, xem [cách xử lý trong phiên hiện tại](helpdesk/docs/clone-setup.md#11-nếu-powershell-chặn-script); không cần đổi policy toàn máy.
 
+Windows cần [Microsoft Visual C++ Redistributable x64](helpdesk/docs/clone-setup.md#13-cài-microsoft-visual-c-redistributable-x64) để chạy MySQL. Hướng dẫn có nguồn tải chính thức của Microsoft, cách kiểm tra chữ ký và cài đặt; hoàn tất trước khi khởi tạo DB demo.
+
 **Máy đã có dữ liệu/cấu hình:** không chạy lại bước khởi tạo. Script mới từ chối ghi đè instance hiện hữu. Dùng [runbook vận hành](helpdesk/docs/runbook.md) và launcher đang có.
 
 ## Cấu hình và dữ liệu riêng
