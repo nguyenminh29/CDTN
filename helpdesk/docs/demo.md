@@ -4,7 +4,7 @@
 
 ## Mở demo hiện hành từ D:\CDTN\official project
 
-Máy clone mới cần hoàn tất [hướng dẫn cài mới](clone-setup.md) tại `D:\CDTN\official project` trước; không cần tạo hoặc dùng junction/đường dẫn tương thích. Sau khi có instance, nhấp đúp `D:\CDTN\official project\helpdesk\scripts\MO-DEMO-5173.cmd` để mở bản chính, và `TAT-DEMO-5173.cmd` cùng thư mục để dừng đúng phiên do launcher quản lý. Bản thử độc lập dùng cặp nút 5174 trên máy đã có cấu hình trial riêng, không thuộc quy trình clone mới. Xem [hướng dẫn nhấp đúp](../scripts/DEMO-NHAP-DUP.md).
+Máy clone mới cần hoàn tất [hướng dẫn cài mới](clone-setup.md) tại `D:\CDTN\official project` trước; không cần tạo hoặc dùng junction/đường dẫn tương thích. Sau khi có instance, nhấp đúp `D:\CDTN\official project\helpdesk\scripts\MO-DEMO-5173.cmd` để mở bản chính, và `TAT-DEMO-5173.cmd` cùng thư mục để dừng đúng phiên do launcher quản lý. Repo bàn giao chỉ hướng dẫn bản chính; các nút bản thử được giữ riêng trên máy phát triển và không cần cho người clone. Xem [hướng dẫn nhấp đúp](../scripts/DEMO-NHAP-DUP.md).
 
 Nếu dùng PowerShell, vào `D:\CDTN\official project\helpdesk`, nạp `. ./scripts/use-project-storage.ps1 | Out-Null`, rồi chạy `./scripts/demo-control.ps1 -Action start -Port 5173`. Các lệnh kiểm cấu hình và đường dẫn runtime hiện hành nằm ở đầu [runbook](runbook.md). Thông tin venv dùng Python gốc trên C trong runbook chỉ áp dụng cho môi trường đã có trên máy phát triển; máy clone dùng Python portable theo hướng dẫn cài mới.
 

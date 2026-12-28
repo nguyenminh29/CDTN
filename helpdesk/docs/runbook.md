@@ -12,10 +12,9 @@ Trong mỗi PowerShell mới:
 Set-Location -LiteralPath 'D:\CDTN\official project\helpdesk'
 . ./scripts/use-project-storage.ps1 | Out-Null
 ./scripts/demo-control.ps1 -Action check -Port 5173
-./scripts/demo-control.ps1 -Action check -Port 5174
 ```
 
-Mở bản chính bằng `./scripts/MO-DEMO-5173.cmd`, hoặc chạy `./scripts/demo-control.ps1 -Action start -Port 5173`. Giao diện ở `http://127.0.0.1:5173`, API ở cổng 8000 và MySQL ở cổng 3307. Dừng phiên do launcher quản lý bằng `./scripts/TAT-DEMO-5173.cmd`. Bản thử 5174 dùng nút tương ứng, API 53898 và MySQL 50273; xem [hướng dẫn nhấp đúp](../scripts/DEMO-NHAP-DUP.md).
+Mở bản chính bằng `./scripts/MO-DEMO-5173.cmd`, hoặc chạy `./scripts/demo-control.ps1 -Action start -Port 5173`. Giao diện ở `http://127.0.0.1:5173`, API ở cổng 8000 và MySQL ở cổng 3307. Dừng phiên do launcher quản lý bằng `./scripts/TAT-DEMO-5173.cmd`; xem [hướng dẫn nhấp đúp](../scripts/DEMO-NHAP-DUP.md). Các nút bản thử được giữ riêng trên máy phát triển, không thuộc repo bàn giao hoặc quy trình clone mới. Controller dùng chung không thay đổi.
 
 Launcher lấy root từ vị trí script. MySQL đọc `.local/my.ini`; API đọc cấu hình DB `.local/showcase/db.json`; worker đọc `.local/main-intake-worker.json`; model ở `models/minilm/` và toolchain ở `.runtime/`, đều dưới thư mục ứng dụng. Storage helper đặt cache/temp ở `.local/` của tiến trình.
 

@@ -80,6 +80,10 @@ coverage/
 /work/or-tools-learning-20261017/finalize_local.py
 /work/or-tools-learning-20261017/original_hashes.json
 
+# Optional trial-only desktop buttons: retain locally, exclude from project handoff
+/helpdesk/scripts/MO-DEMO-5174.cmd
+/helpdesk/scripts/TAT-DEMO-5174.cmd
+
 # Credentials and private environment files
 .env
 .env.*

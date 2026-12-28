@@ -164,7 +164,7 @@ Hoặc mở `scripts/MO-DEMO-5173.cmd`. Frontend ở `http://127.0.0.1:5173`, AP
 
 Đăng nhập bằng email demo (`requester@helpdesk.demo`, `requester2@helpdesk.demo`, `tech2@helpdesk.demo` đến `tech5@helpdesk.demo`, `manager@helpdesk.demo`, `supervisor@helpdesk.demo`, `admin@helpdesk.demo`) và mật khẩu vừa sinh trong `.local/demo-auth.json`. Chưa có ticket sau cài mới; tạo một yêu cầu qua UI để thử luồng nghiệp vụ. Lịch làm việc, kỹ năng và capacity vẫn theo config mẫu; ngoài giờ hoặc không đủ điều kiện có thể chờ/review đúng policy.
 
-Health API/DB thành công chỉ xác nhận phạm vi API/DB. Kiểm thêm trạng thái worker trong kết quả launcher và thao tác qua UI; không coi health là bằng chứng toàn bộ pipeline/nghiệm thu. Launcher `5174` dùng cấu hình trial riêng, không thuộc quy trình clone mới này.
+Health API/DB thành công chỉ xác nhận phạm vi API/DB. Kiểm thêm trạng thái worker trong kết quả launcher và thao tác qua UI; không coi health là bằng chứng toàn bộ pipeline/nghiệm thu. Hai nút mở/tắt bản thử 5174 chỉ được giữ riêng trên máy phát triển, không thuộc repo bàn giao; bản clone không cần chúng và chỉ chạy theo hướng dẫn bản chính 5173 ở trên.
 
 Đóng demo bằng `scripts/TAT-DEMO-5173.cmd` hoặc:
 
