@@ -13,6 +13,8 @@ Set-Location 'D:\CDTN\official project\helpdesk'
 
 Làm tiếp theo [hướng dẫn cài mới](helpdesk/docs/clone-setup.md): kiểm tra môi trường → cài dependency theo lock → tải model theo hash → sinh cấu hình riêng và khởi tạo DB mới → mở ứng dụng.
 
+Để thầy/người xem có sẵn **10 ticket giả lập** trên bản 5173, chọn `-WithDemoTickets` ở bước cấu hình mới. Gói [demo-5173-v1](helpdesk/datasets/demo-5173-v1/README.md) tạo ticket qua service nghiệp vụ hiện hữu, không lấy dữ liệu từ DB đang dùng. Mật khẩu vẫn được sinh riêng trên máy cài.
+
 Runtime được khóa: Python **3.12.14 x64**, Node **24.22.2**, npm **11.19.1**, MySQL **8.4.13**. Runtime, thư viện và model binary không nằm trong Git; cần tải riêng hoặc chuẩn bị bộ cài offline đúng hash.
 
 [Hướng dẫn cài mới](helpdesk/docs/clone-setup.md#12-cài-python-31214-x64-có-checksum) đã pin nguồn Python portable của Astral, release `20260901`, kèm SHA-256 và lệnh kiểm tra trước khi giải nén. Nếu PowerShell chặn `.ps1`, xem [cách xử lý trong phiên hiện tại](helpdesk/docs/clone-setup.md#11-nếu-powershell-chặn-script); không cần đổi policy toàn máy.
@@ -24,7 +26,7 @@ Runtime được khóa: Python **3.12.14 x64**, Node **24.22.2**, npm **11.19.1*
 - Cấu hình công khai không chứa mật khẩu nằm trong `helpdesk/configs/`.
 - Cài mới sinh mật khẩu DB, mật khẩu tài khoản demo và JWT ngẫu nhiên trong `helpdesk/.local/`; không có mật khẩu mặc định công khai.
 - `.local/`, `.env`, runtime, dependency và model cache được Git bỏ qua. Không đưa credential, log chứa token hoặc bản sao DB lên GitHub.
-- DB mới chỉ có tài khoản/taxonomy/tài nguyên mẫu và policy; không sao chép ticket, credential hoặc dữ liệu riêng từ máy phát triển.
+- DB mới có tài khoản/taxonomy/tài nguyên mẫu và policy; lựa chọn `-WithDemoTickets` bổ sung 10 ticket giả lập. Không sao chép ticket, credential hoặc dữ liệu riêng từ máy phát triển.
 
 ## Tài liệu và source
 

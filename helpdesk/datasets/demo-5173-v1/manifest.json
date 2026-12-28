@@ -1,0 +1,7 @@
+{
+  "version": "demo-5173-v1",
+  "synthetic": true,
+  "data_file": "tickets.json",
+  "ticket_count": 10,
+  "sha256": "36762f5ad93b83331fbfaae94659990965298ef073290742f70a495c2614b15e"
+}

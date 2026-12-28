@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import importlib.util
 from importlib import metadata as package_metadata
 import json
 import os
@@ -294,7 +295,16 @@ def verify_server(connection, root: Path, pin: dict) -> None:
         raise SetupError("NEW_SERVER_IDENTITY_MISMATCH")
 
 
-def initialize_schema(root: Path, documents: dict[str, bytes]) -> None:
+def load_demo_module(root: Path):
+    name = "_clone_demo_seed"
+    spec = importlib.util.spec_from_file_location(name, root / "scripts/data/seed-clone-demo.py")
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+def initialize_schema(root: Path, documents: dict[str, bytes], *, demo: dict | None = None) -> dict | None:
     from alembic import command
     from alembic.config import Config
     from sqlalchemy import URL, create_engine, inspect, select
@@ -341,11 +351,18 @@ def initialize_schema(root: Path, documents: dict[str, bytes]) -> None:
             active = connection.execute(select(policies.c.version).where(policies.c.status == "ACTIVE")).scalar_one()
             if version != "p4_003_intake" or active != payload.config.version:
                 raise SetupError("NEW_SCHEMA_VERIFICATION_FAILED")
+        if demo is not None:
+            module = load_demo_module(root)
+            try:
+                return module.seed_fresh_clone(engine, settings, **demo)
+            except module.DemoSeedError as error:
+                raise SetupError(str(error)) from None
+        return None
     finally:
         engine.dispose()
 
 
-def configure(root: Path, pin: dict, pin_raw: bytes, lock: dict) -> None:
+def configure(root: Path, pin: dict, pin_raw: bytes, lock: dict, *, with_demo_tickets: bool = False) -> None:
     assert_fresh(root)
     assert_ports_clear()
     verify_tools(root, pin, lock)
@@ -355,6 +372,12 @@ def configure(root: Path, pin: dict, pin_raw: bytes, lock: dict) -> None:
     sys.path.insert(0, str(root / "backend"))
     from app.nlp.encoder import verify_cache
     verify_cache()
+    if with_demo_tickets:
+        module = load_demo_module(root)
+        try:
+            module.load_dataset()
+        except module.DemoSeedError as error:
+            raise SetupError(str(error)) from None
     directory = root / ".local/clone-setup" / uuid.uuid4().hex
     directory.mkdir(parents=True, exist_ok=False)
     write_new(root / ".local/clone-install-owner.json", json_bytes({"run": directory.name}))
@@ -388,7 +411,8 @@ def configure(root: Path, pin: dict, pin_raw: bytes, lock: dict) -> None:
                 if time.monotonic() >= deadline:
                     raise SetupError("NEW_MYSQL_START_TIMEOUT") from None
                 time.sleep(0.5)
-        initialize_schema(root, documents)
+        demo = {"root": root, "pin": pin, "process": process, "run_dir": directory} if with_demo_tickets else None
+        demo_result = initialize_schema(root, documents, demo=demo)
         with connect_admin(documents) as connection:
             verify_server(connection, root, pin)
             if process.poll() is not None:
@@ -400,12 +424,24 @@ def configure(root: Path, pin: dict, pin_raw: bytes, lock: dict) -> None:
         normal_shutdown = True
         # This file was created by this call only; it is not historical evidence.
         sql_file.unlink()
-        write_new(directory / "result.json", json_bytes({"status": "CONFIGURED", "secret_values": "not logged"}))
+        write_new(directory / "result.json", json_bytes({"status": "CONFIGURED", "secret_values": "not logged",
+            "demo_ticket_count": demo_result["ticket_count"] if demo_result else 0}))
     finally:
         if process is not None and process.poll() is None:
-            # Uses the original Popen process handle, never a name-based kill.
-            process.terminate()
-            process.wait(timeout=30)
+            # Windows MySQL may own a monitored child. Prefer shutdown of the
+            # exact newly created server, including when demo creation failed.
+            try:
+                with connect_admin(documents) as connection:
+                    verify_server(connection, root, pin)
+                    with connection.cursor() as cursor:
+                        cursor.execute("SHUTDOWN")
+                process.wait(timeout=45)
+            except Exception:
+                pass
+            if process.poll() is None:
+                # Original Popen handle only, never a name/port-based kill.
+                process.terminate()
+                process.wait(timeout=30)
         if not normal_shutdown:
             write_new(directory / "failed.json", json_bytes({"status": "FAILED_PRESERVED_FOR_REVIEW"}))
 
@@ -415,8 +451,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--action", choices=("plan", "tools", "configure"), default="plan")
     parser.add_argument("--archive-directory", type=Path)
     parser.add_argument("--initialize-new-instance", action="store_true")
+    parser.add_argument("--with-demo-tickets", action="store_true")
     args = parser.parse_args(argv)
     try:
+        if args.with_demo_tickets and (args.action != "configure" or not args.initialize_new_instance):
+            raise SetupError("DEMO_REQUIRES_EXPLICIT_FRESH_CONFIGURE")
         if os.name != "nt" or sys.version_info[:3] != (3, 12, 14) or struct.calcsize("P") != 8:
             raise SetupError("WINDOWS_X64_PYTHON_3_12_14_REQUIRED")
         pin, raw = load_pin(APP_ROOT)
@@ -434,7 +473,10 @@ def main(argv: list[str] | None = None) -> int:
         else:
             if not args.initialize_new_instance:
                 raise SetupError("EXPLICIT_NEW_INSTANCE_FLAG_REQUIRED")
-            configure(APP_ROOT, pin, raw, lock)
+            if args.with_demo_tickets:
+                configure(APP_ROOT, pin, raw, lock, with_demo_tickets=True)
+            else:
+                configure(APP_ROOT, pin, raw, lock)
             print('New instance configured and stopped. Credentials: .local/demo-auth.json (values not printed).')
         return 0
     except Exception as error:

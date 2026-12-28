@@ -127,12 +127,18 @@ Lệnh tải các file được khóa trong `backend/app/nlp/model-lock.json`, k
 
 **Bước này tạo DB mới**, chạy migration hiện hữu đến `p4_003_intake`, seed tài khoản/taxonomy/tài nguyên tổng hợp rồi kích hoạt `policy-intake-v1` qua service hiện hữu. Không đọc/tạo ticket từ tập thực nghiệm, không dùng holdout và không chạy worker trong lúc khởi tạo.
 
+Để có sẵn 10 ticket trình diễn cho bản 5173, chọn lệnh có `-WithDemoTickets` dưới đây. Gói [demo-5173-v1](../datasets/demo-5173-v1/README.md) hoàn toàn giả lập, gồm sáu sự cố, hai mô tả thiếu thông tin, một câu hỏi và một ca HIGH/HIGH. Nó không phải dữ liệu benchmark hoặc kết quả nghiệm thu. Manifest khóa checksum của JSON trước khi nạp.
+
 ```powershell
-./scripts/setup-clone.ps1 -Action configure -InitializeNewInstance
+./scripts/setup-clone.ps1 -Action configure -InitializeNewInstance -WithDemoTickets
 if ($LASTEXITCODE -ne 0) { throw 'Fresh instance configuration failed; stop and inspect private logs.' }
 ```
 
-Script từ chối `.env`, datadir hoặc cấu hình instance có sẵn trước khi ghi. Chỉ khởi động tiến trình MySQL do chính lần cài này tạo, xác minh danh tính server rồi dừng nó sau khi hoàn tất. Không reset schema, không sửa migration, không ghi evidence lịch sử. Kết quả/log mới nằm trong `.local/clone-setup/<run-id>/`.
+Nếu muốn DB mới chưa có ticket, dùng cùng lệnh nhưng bỏ `-WithDemoTickets`. **Chỉ chọn một lần khởi tạo.** Không chạy lại configure để thêm demo vào instance đã có. Cờ demo chỉ hợp lệ với `-Action configure -InitializeNewInstance`; không dùng script seed trực tiếp.
+
+Script từ chối `.env`, datadir hoặc cấu hình instance có sẵn trước khi ghi. Chỉ khởi động tiến trình MySQL do chính lần cài này tạo, xác minh danh tính server rồi dừng nó sau khi hoàn tất. Nạp demo còn kiểm marker sở hữu, process/PID, cổng, datadir, server UUID, schema, migration, policy và các bảng nghiệp vụ phải trống. Mỗi ticket được tạo qua cùng transaction/service mà API dùng, với event, notification và job thật; không ép phân loại, assignment hay trạng thái bằng SQL. Không reset schema, không sửa migration, không ghi evidence lịch sử. Kết quả/log mới nằm trong `.local/clone-setup/<run-id>/`.
+
+`demo-tickets.json` trong thư mục run riêng ghi ID của 10 ticket được tạo; không chứa credential. `demo-attempt.json` đánh dấu đã bắt đầu: chạy lại sẽ bị từ chối để tránh tạo trùng. Nếu lỗi giữa chừng, các command đã commit và log được giữ; command đang lỗi rollback theo transaction hiện hữu. Không tự xóa ticket hoặc chạy đè để thử lại.
 
 | File riêng được sinh | Vai trò |
 | --- | --- |
@@ -162,7 +168,7 @@ Hoặc mở `scripts/MO-DEMO-5173.cmd`. Frontend ở `http://127.0.0.1:5173`, AP
 ./scripts/demo-control.ps1 -Action status -Port 5173
 ```
 
-Đăng nhập bằng email demo (`requester@helpdesk.demo`, `requester2@helpdesk.demo`, `tech2@helpdesk.demo` đến `tech5@helpdesk.demo`, `manager@helpdesk.demo`, `supervisor@helpdesk.demo`, `admin@helpdesk.demo`) và mật khẩu vừa sinh trong `.local/demo-auth.json`. Chưa có ticket sau cài mới; tạo một yêu cầu qua UI để thử luồng nghiệp vụ. Lịch làm việc, kỹ năng và capacity vẫn theo config mẫu; ngoài giờ hoặc không đủ điều kiện có thể chờ/review đúng policy.
+Đăng nhập bằng email demo (`requester@helpdesk.demo`, `requester2@helpdesk.demo`, `tech2@helpdesk.demo` đến `tech5@helpdesk.demo`, `manager@helpdesk.demo`, `supervisor@helpdesk.demo`, `admin@helpdesk.demo`) và mật khẩu vừa sinh trong `.local/demo-auth.json`. Nếu đã chọn `-WithDemoTickets`, đăng nhập `requester@helpdesk.demo` để xem đủ 10 ticket có tiêu đề `[DEMO 01]` đến `[DEMO 10]`. Ban đầu chúng OPEN/PENDING_ANALYSIS; worker bắt đầu xử lý khi launcher mở bản 5173. Trạng thái sau đó phụ thuộc nội dung, policy và thời điểm chạy, không bảo đảm mọi ca được auto-assign. Nếu không chọn demo, DB mới chưa có ticket và có thể tạo qua UI. Lịch làm việc, kỹ năng và capacity vẫn theo config mẫu; ngoài giờ hoặc không đủ điều kiện có thể chờ/review đúng policy.
 
 Health API/DB thành công chỉ xác nhận phạm vi API/DB. Kiểm thêm trạng thái worker trong kết quả launcher và thao tác qua UI; không coi health là bằng chứng toàn bộ pipeline/nghiệm thu. Hai nút mở/tắt bản thử 5174 chỉ được giữ riêng trên máy phát triển, không thuộc repo bàn giao; bản clone không cần chúng và chỉ chạy theo hướng dẫn bản chính 5173 ở trên.
 
@@ -182,6 +188,8 @@ $env:PYTHONDONTWRITEBYTECODE = '1'
 $cloneTestRun = '.local/clone-setup-tests-' + [guid]::NewGuid().ToString('N')
 ./.venv/Scripts/python.exe -B -m pytest scripts/test_setup_clone.py -p no:cacheprovider --basetemp $cloneTestRun
 ```
+
+Có thể thêm `scripts/test_clone_demo.py` vào lệnh trên để kiểm tra manifest, payload và guard demo mà không mở DB. Kiểm thử MySQL của demo nằm ở `backend/tests/integration/test_clone_demo_mysql.py`, chỉ chạy khi đặt `HELPDESK_CLONE_DEMO_MYSQL_TESTS=1`; test tự tạo instance/cổng/datadir/credential riêng trong `.local/`, không dùng DB chính và dừng process do chính test tạo. Test cần runtime MySQL đã chuẩn bị; không chạy cả bộ integration ngoài phạm vi chỉ để thử gói demo.
 
 Không dùng các script cũ `download-runtimes.ps1` hoặc `migrate-and-seed.py` để thay quy trình này: chúng gắn với đợt chuẩn bị/evidence lịch sử. Không chạy lại thực nghiệm để cài ứng dụng. Giữ nguyên `evidence/`, `outputs/`, `sources/`, candidate và migration cũ.
 
